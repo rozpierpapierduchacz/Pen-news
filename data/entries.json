@@ -1,5 +1,54 @@
 [
  {
+  "uid": "49aa6f3bffcba814",
+  "source": "epiora.pl (PL)",
+  "title": "Pióro kulkowe Montblanc Writers Edition Homage to Robert Louis Stevenson 1883 edycja limitowana",
+  "link": "https://epiora.pl/pl/p/Pioro-kulkowe-Montblanc-Writers-Edition-Homage-to-Robert-Louis-Stevenson-1883-edycja-limitowana/4025",
+  "summary": "",
+  "image": "https://epiora.pl/environment/cache/images/productGfx_9203_300_300/Pioro-kulkowe-Montblanc-Writers-Edition-Homage-to-Robert-Louis-Stevenson-1883-edycja-limitowana.webp?overlay=1",
+  "published": "2026-11-28T14:10:50.595353+00:00",
+  "date_kind": "detected",
+  "snippet": "Pióro kulkowe Montblanc Writers Edition Homage to Robert Louis Stevenson 1883 edycja limitowana",
+  "hl": [
+   "edycja limitowana"
+  ],
+  "first_seen": "2026-11-28T14:10:50.595353+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Montblanc"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "a5dfcfd8a2f2984a",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Zek Pens Tezhip Fountain Pen - Evil Eye",
+  "link": "https://www.penboutique.com/products/zek-pens-tezhip-fountain-pen-evil-eye",
+  "summary": "Vendor: Zek Pens Type: Fountain Price: 530.00 Zek Pens Fountain Pen | Tezhip - Evil Eye Bring centuries-old illumination artistry and protective symbolism to your desk with the Zek Pens Tezhip Fountain Pen in Evil Eye . Inspired by traditional Tezhip —the intricate art of…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Zek-Pens-Tezhip-Fountain-Pen-Evil-Eye-Fountain-Zek-Pens-Extra-Fine.jpg?v=1795819596",
+  "published": "2026-11-28T02:12:02+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-11-28T14:10:50.595353+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
   "uid": "1da2438aa51b7e05",
   "source": "Stilo e Stile (limited edition)",
   "title": "Opus 88 Mini Pocket Fountain Pen Autumn Fairy Tale",
