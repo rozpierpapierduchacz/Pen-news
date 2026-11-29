@@ -1,5 +1,27 @@
 [
  {
+  "uid": "d13708d2ff040671",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Dominant Industry Ink Muddler - Glass - Dip Pen",
+  "link": "https://www.penboutique.com/products/dominant-industry-ink-muddler-glass-dip-pen",
+  "summary": "Vendor: Dominant Industry Type: Dip Pen Price: 6.00 Stir, Swatch, and Write with a Touch of Glass Elegance. Description The Dominant Industry Ink Muddler - Glass - Dip Pen is a versatile writing accessory designed for fountain pen enthusiasts who enjoy shimmer and glitter inks.…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Dominant-Industry-Ink-Muddler-Glass-Dip-Pen-Dip-Pen-Dominant-Industry.png?v=1795128384",
+  "published": "2026-11-28T21:08:11+00:00",
+  "date_kind": "published",
+  "snippet": "Whether preparing shimmer ink for your fountain pen or testing new colors, this practical accessory brings greater versatility and enjoyment to your writing routine.",
+  "hl": [
+   "new colors"
+  ],
+  "first_seen": "2026-11-29T14:13:10.271128+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "upcoming": false
+ },
+ {
   "uid": "49aa6f3bffcba814",
   "source": "epiora.pl (PL)",
   "title": "Pióro kulkowe Montblanc Writers Edition Homage to Robert Louis Stevenson 1883 edycja limitowana",
@@ -389,6 +411,30 @@
    "Pelikan"
   ],
   "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "780d1490c0c51863",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Montblanc 149 Meisterstuck Solitaire Fountain Pen - Blue Hour Skeleton",
+  "link": "https://www.penboutique.com/products/montblanc-meisterstuck-149-blue-hour-skeleton-fountain-pen",
+  "summary": "Vendor: Montblanc Type: Fountain Price: 16500.00 BRAND NEW - SEALED PEN. SEE THE PICTURES. Caught Between Dusk and Darkness There's a brief hush in a city right before night settles in. Daylight fades into deep twilight, streetlamps flicker on, and glass towers catch the last…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Montblanc-149-Meisterstuck-Solitaire-Fountain-Pen-Blue-Hour-Skeleton-Fountain-Montblanc-Extra-Fine.png?v=1795734066",
+  "published": "2026-11-26T06:51:29+00:00",
+  "date_kind": "published",
+  "snippet": "BRAND NEW - SEALED PEN. SEE THE PICTURES.",
+  "hl": [
+   "BRAND NEW"
+  ],
+  "first_seen": "2026-11-29T14:13:10.271128+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Montblanc"
+  ],
   "upcoming": false
  },
  {
