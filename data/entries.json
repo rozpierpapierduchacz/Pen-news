@@ -1,5 +1,79 @@
 [
  {
+  "uid": "64b3c8c9dfb07231",
+  "source": "Goulet: New Arrivals",
+  "title": "Visconti Homo Sapiens Fountain Pen - Crystal Magma",
+  "link": "https://www.gouletpens.com/products/visconti-homo-sapiens-fountain-pen-crystal-magma",
+  "summary": "Vendor: Visconti Type: Fountain Pens Price: 1276.00 Visconti is proud to unveil the latest evolution of its iconic Homo Sapiens collection: the Homo Sapiens Crystal Magma, an exceptional new fountain pen created exclusively for the US market. Combining the striking red accents…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/ViscontiHomoSapiensCrystalMagmastock-1.jpg?v=1795182966",
+  "published": "2026-11-30T14:59:36+00:00",
+  "date_kind": "published",
+  "snippet": "Visconti is proud to unveil the latest evolution of its iconic Homo Sapiens collection: the Homo Sapiens Crystal Magma, an exceptional new fountain pen created exclusively for the US market.",
+  "hl": [
+   "unveil"
+  ],
+  "first_seen": "2026-11-30T16:53:10.025307+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Visconti"
+  ],
+  "upcoming": false,
+  "dup_of": "3fc89cff1162d4b5"
+ },
+ {
+  "uid": "02dc4add087ae010",
+  "source": "Goulet: New Arrivals",
+  "title": "Conklin Duragraph Fountain Pen - Primary Manipulation 4.0 Nights (Limited Edition)",
+  "link": "https://www.gouletpens.com/products/conklin-duragraph-fountain-pen-primary-manipulation-4-0-nights-limited-edition",
+  "summary": "Vendor: Conklin Type: Fountain Pens Price: 116.00 This limited edition Conklin Duragraph fountain pen has the stunning Primary Manipulation 4.0 resin from Jonathon Brooks (of the Carolina Pen Company) with a sleek black cap and comes with your choice of a reliable,…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Conklin_Duragraph_-_Primary_Manipulation_4.0_Nights_stock-3.jpg?v=1794942481",
+  "published": "2026-11-30T14:59:12+00:00",
+  "date_kind": "published",
+  "snippet": "This limited edition Conklin Duragraph fountain pen has the stunning Primary Manipulation 4.0 resin from Jonathon Brooks (of the Carolina Pen Company) with a sleek black cap and comes with your choice of a reliable, smooth-writing German made JoWo #6 silver steel nib.",
+  "hl": [
+   "limited edition"
+  ],
+  "first_seen": "2026-11-30T16:53:10.025307+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Conklin"
+  ],
+  "upcoming": false,
+  "dup_of": "6cbd2d5b581fd0be"
+ },
+ {
+  "uid": "84bd8c33706841c0",
+  "source": "Goulet: New Arrivals",
+  "title": "Esterbrook Estie Fountain Pen - Amber Tortoise",
+  "link": "https://www.gouletpens.com/products/esterbrook-estie-fountain-pen-amber-tortoise",
+  "summary": "Vendor: Esterbrook Type: Fountain Pens Price: 175.50 - 229.50 (8 variants) This comfortably balanced Esterbrook Estie Amber Tortoise is offered in a fountain pen with gold-plated trim. The tones of homey amber and deep brown in the material is made of blended and turned acrylic…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/EsterbrookEstieAmberTortoisestock-4.jpg?v=1795548933",
+  "published": "2026-11-30T14:58:39+00:00",
+  "date_kind": "published",
+  "snippet": "Price: 175.50 - 229.50 (8 variants)",
+  "hl": [],
+  "first_seen": "2026-11-30T16:53:10.025307+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Esterbrook"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "1c3647dec41cadc0"
+ },
+ {
   "uid": "d13708d2ff040671",
   "source": "Pen Boutique: New Arrivals",
   "title": "Dominant Industry Ink Muddler - Glass - Dip Pen",
@@ -1417,6 +1491,10 @@
    {
     "source": "Goulet: Limited & Special Edition",
     "link": "https://www.gouletpens.com/products/visconti-homo-sapiens-fountain-pen-crystal-magma"
+   },
+   {
+    "source": "Goulet: New Arrivals",
+    "link": "https://www.gouletpens.com/products/visconti-homo-sapiens-fountain-pen-crystal-magma"
    }
   ]
  },
@@ -2058,6 +2136,10 @@
    {
     "source": "Goldspot: New Releases",
     "link": "https://goldspot.com/products/esterbrook-estie-fountain-pen-in-amber-tortoise-gold-trim"
+   },
+   {
+    "source": "Goulet: New Arrivals",
+    "link": "https://www.gouletpens.com/products/esterbrook-estie-fountain-pen-amber-tortoise"
    }
   ]
  },
@@ -2436,6 +2518,10 @@
    },
    {
     "source": "Goulet: Coming Soon",
+    "link": "https://www.gouletpens.com/products/conklin-duragraph-fountain-pen-primary-manipulation-4-0-nights-limited-edition"
+   },
+   {
+    "source": "Goulet: New Arrivals",
     "link": "https://www.gouletpens.com/products/conklin-duragraph-fountain-pen-primary-manipulation-4-0-nights-limited-edition"
    }
   ]
