@@ -1,5 +1,723 @@
 [
  {
+  "uid": "c60f7f06533a4024",
+  "source": "Stilo e Stile (limited edition)",
+  "title": "Nahvalur Nautilus Fountain Pen 5th Anniversary",
+  "link": "https://www.stiloestile.com/en/fountain-pens/special-limited-edition/nahvalur-nautilus-fountain-pen-5th-anniversary",
+  "summary": "",
+  "image": "https://www.stiloestile.com/71921-large_default/nahvalur-nautilus-fountain-pen-5th-anniversary.jpg",
+  "published": "2026-12-01T23:50:05.203183+00:00",
+  "date_kind": "detected",
+  "snippet": "The Nahvalur Nautilus 5th Anniversary is a limited edition fountain pen celebrating the fifth anniversary of one of the brand's most iconic models, returning to the origins of a journey that began in 2020.",
+  "hl": [
+   "Anniversary",
+   "limited edition"
+  ],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Nahvalur"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "e5a90bbd1599c927",
+  "source": "epiora.pl (PL)",
+  "title": "Pióro wieczne Montblanc Masters of Art Gustav Klimt 4810 edycja limitowana",
+  "link": "https://epiora.pl/pl/p/Pioro-wieczne-Montblanc-Masters-of-Art-Gustav-Klimt-4810-edycja-limitowana/4383",
+  "summary": "",
+  "image": "https://epiora.pl/environment/cache/images/productGfx_10436_300_300/Pioro-wieczne-Montblanc-Masters-of-Art-Gustav-Klimt-4810-edycja-limitowana.webp?overlay=1",
+  "published": "2026-12-01T23:50:05.203183+00:00",
+  "date_kind": "detected",
+  "snippet": "Pióro wieczne Montblanc Masters of Art Gustav Klimt 4810 edycja limitowana",
+  "hl": [
+   "edycja limitowana"
+  ],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Montblanc"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "239c8b4c72dfb4b4",
+  "source": "epiora.pl (PL)",
+  "title": "Pióro kulkowe Montblanc Masters of Art Pierre-Auguste Renoir 4810 edycja limitowana",
+  "link": "https://epiora.pl/pl/p/Pioro-kulkowe-Montblanc-Masters-of-Art-Pierre-Auguste-Renoir-4810-edycja-limitowana/5319",
+  "summary": "",
+  "image": "https://epiora.pl/environment/cache/images/productGfx_13981_300_300/Pioro-kulkowe-Montblanc-Masters-of-Art-Pierre-Auguste-Renoir-4810-edycja-limitowana.webp?overlay=1",
+  "published": "2026-12-01T23:50:05.203183+00:00",
+  "date_kind": "detected",
+  "snippet": "Pióro kulkowe Montblanc Masters of Art Pierre-Auguste Renoir 4810 edycja limitowana",
+  "hl": [
+   "edycja limitowana"
+  ],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Montblanc"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "ddad3302a9c6e421",
+  "source": "epiora.pl (PL)",
+  "title": "Pióro kulkowe Montblanc Writers Edition Homage to Jane Austen 1813 edycja limitowana",
+  "link": "https://epiora.pl/pl/p/Pioro-kulkowe-Montblanc-Writers-Edition-Homage-to-Jane-Austen-1813-edycja-limitowana-/4857",
+  "summary": "",
+  "image": "https://epiora.pl/environment/cache/images/productGfx_12638_300_300/Pioro-kulkowe-Montblanc-Writers-Edition-Homage-to-Jane-Austen-1813-edycja-limitowana.webp?overlay=1",
+  "published": "2026-12-01T23:50:05.203183+00:00",
+  "date_kind": "detected",
+  "snippet": "Pióro kulkowe Montblanc Writers Edition Homage to Jane Austen 1813 edycja limitowana",
+  "hl": [
+   "edycja limitowana"
+  ],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Montblanc"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "4a1143164f38a3c0",
+  "source": "epiora.pl (PL)",
+  "title": "Pióro wieczne Platinum #3776 Century Travia edycja specjalna",
+  "link": "https://epiora.pl/pl/p/Pioro-wieczne-Platinum-3776-Century-Travia-edycja-specjalna/5806",
+  "summary": "",
+  "image": "https://epiora.pl/environment/cache/images/productGfx_15259_300_300/Pioro-wieczne-Platinum-3776-Century-Travia-edycja-specjalna.webp?overlay=1",
+  "published": "2026-12-01T23:50:05.203183+00:00",
+  "date_kind": "detected",
+  "snippet": "Pióro wieczne Platinum #3776 Century Travia edycja specjalna",
+  "hl": [
+   "edycja specjalna"
+  ],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Platinum"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "ca19900872b15416",
+  "source": "Goulet: New Arrivals",
+  "title": "Wearingeul Gulliver's Travels - 30ml Bottled Ink",
+  "link": "https://www.gouletpens.com/products/wearingeul-gullivers-travels-30ml-bottled-ink",
+  "summary": "Vendor: Wearingeul Type: Bottled Ink Price: 28.00 This deep olive green 30ml glass bottle of Wearingeul Guilliver's Travels has shimmering gold pearl in it. It captures Gulliver's long journey through a mysterious world filled with unfamiliar landscapes and extraordinary beings.…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Waeringeul-Gulliver_sTravels-BS-SwabText.jpg?v=1796139831",
+  "published": "2026-12-01T19:16:51+00:00",
+  "date_kind": "published",
+  "snippet": "This deep olive green 30ml glass bottle of Wearingeul Guilliver's Travels has shimmering gold pearl in it. It captures Gulliver's long journey through a mysterious world filled with unfamiliar landscapes and extraordinary beings.",
+  "hl": [],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "8138e2709cda0101"
+ },
+ {
+  "uid": "c11735ac6e8d2b4f",
+  "source": "Goulet: New Arrivals",
+  "title": "Wearingeul The Night Before Christmas - 30ml Bottled Ink (Limited Edition)",
+  "link": "https://www.gouletpens.com/products/wearingeul-the-night-before-christmas-30ml-bottled-ink-limited-edition",
+  "summary": "Vendor: Wearingeul Type: Bottled Ink Price: 28.00 This dark midnight blue/teal 30ml glass bottle of Wearingeul The Night Before Christmas has shimmering violet pearl in it. It captures the mystery of a moonless night and the flutter of love that blossoms even in the darkness.…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Waeringeul-TheNightBeforeChristmas-BS-SwabText.jpg?v=1796140144",
+  "published": "2026-12-01T19:16:51+00:00",
+  "date_kind": "published",
+  "snippet": "This dark midnight blue/teal 30ml glass bottle of Wearingeul The Night Before Christmas has shimmering violet pearl in it.",
+  "hl": [],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "086cca42b1cb96a6"
+ },
+ {
+  "uid": "da6cb9e6cb9b2305",
+  "source": "Goulet: New Arrivals",
+  "title": "Wearingeul Gulliver's Travels - Ink Sample",
+  "link": "https://www.gouletpens.com/products/wearingeul-gullivers-travels-ink-sample",
+  "summary": "Vendor: Wearingeul Type: Ink Samples Price: 3.50 2ml fountain pen ink sample of Wearingeul Gulliver's Travels in a labeled plastic vial. This dark olive green fountain pen ink has added gold shimmer. Wearingeul inks are made in South Korea.",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Waeringeul-Gulliver_sTravels-SwabText.jpg?v=1796139831",
+  "published": "2026-12-01T19:16:21+00:00",
+  "date_kind": "published",
+  "snippet": "2ml fountain pen ink sample of Wearingeul Gulliver's Travels in a labeled plastic vial. This dark olive green fountain pen ink has added gold shimmer.",
+  "hl": [],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "8138e2709cda0101"
+ },
+ {
+  "uid": "65236193b30be5ea",
+  "source": "Goulet: New Arrivals",
+  "title": "Wearingeul The Night Before Christmas - Ink Sample (Limited Edition)",
+  "link": "https://www.gouletpens.com/products/wearingeul-the-night-before-christmas-ink-sample-limited-edition",
+  "summary": "Vendor: Wearingeul Type: Ink Samples Price: 3.50 2ml fountain pen ink sample of Wearingeul The Night Before Christmas in a labeled plastic vial. This dark blue fountain pen ink has added violet shimmer. Wearingeul inks are made in South Korea.",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Waeringeul-TheNightBeforeChristmas-SwabText.jpg?v=1796140144",
+  "published": "2026-12-01T19:16:20+00:00",
+  "date_kind": "published",
+  "snippet": "2ml fountain pen ink sample of Wearingeul The Night Before Christmas in a labeled plastic vial. This dark blue fountain pen ink has added violet shimmer.",
+  "hl": [],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "086cca42b1cb96a6"
+ },
+ {
+  "uid": "21b718a365cc696e",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Sailor Tuzu Adjust Furin Fountain Pen - Kingyo (Goldfish) - (Limited Edition)",
+  "link": "https://www.penboutique.com/products/sailor-tuzu-adjust-fountain-pen-furin-limited-edition",
+  "summary": "Vendor: Sailor Pens Type: Fountain Price: 52.00 A Refreshing Touch of Japanese Summer in Every Stroke Inspired by Furin , the traditional Japanese wind chime symbolizing summer, the Sailor TUZU Adjust Fountain Pen features a beautiful translucent body decorated with delicate…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Sailor-Tuzu-Adjust-Furin-Fountain-Pen-Kingyo-Goldfish-Limited-Edition-Fountain-Sailor-Pens-Fine.png?v=1796165234",
+  "published": "2026-12-01T17:45:41+00:00",
+  "date_kind": "published",
+  "snippet": "The Sailor TUZU Adjust Furin Limited Edition combines thoughtful Japanese design with practical writing innovation. Its adjustable nib helps accommodate individual writing habits, while the naturally contoured grip supports comfortable handling.",
+  "hl": [
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "upcoming": true
+ },
+ {
+  "uid": "6889f6161e17c313",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Sailor Tuzu Adjust Furin Fountain Pen - Hanabi (Fireworks) - (Limited Edition)",
+  "link": "https://www.penboutique.com/products/sailor-tuzu-adjust-furin-limited-edition-fireworks-design",
+  "summary": "Vendor: Sailor Pens Type: Fountain Price: 52.00 A Celebration of Japanese Summer Captured in Every Stroke Inspired by Furin , the traditional Japanese wind chime symbolizing summer, the Sailor TUZU Adjust Fountain Pen features a beautiful translucent body adorned with colorful…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Sailor-Tuzu-Adjust-Furin-Fountain-Pen-Hanabi-Fireworks-Limited-Edition-Fountain-Sailor-Pens-Fine.png?v=1796165231",
+  "published": "2026-12-01T17:45:27+00:00",
+  "date_kind": "published",
+  "snippet": "The Sailor TUZU Adjust Furin Limited Edition combines functional innovation with the refreshing charm of Japanese summer design.",
+  "hl": [
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "upcoming": true
+ },
+ {
+  "uid": "066395d2e319a4e7",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Zek Pens Tezhip Fountain Pen - Koi Fish",
+  "link": "https://www.penboutique.com/products/zek-pens-tezhip-fountain-pen-koi-fish",
+  "summary": "Vendor: Zek Pens Type: Fountain Price: 530.00 Zek Pens Fountain Pen | Turkish Handpainted - Koi Fish Bring serene aquatic grace and expressive hand-painted artistry to your desk with the Zek Pens Turkish Handpainted Fountain Pen in Koi Fish . Hand-painted by skilled artisans…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Zek-Pens-Tezhip-Fountain-Pen-Koi-Fish-Fountain-Zek-Pens-Extra-Fine.jpg?v=1796165226",
+  "published": "2026-12-01T16:07:30+00:00",
+  "date_kind": "published",
+  "snippet": "\"Seeing the Zek Pens Turkish Handpainted Koi Fish in person reveals how atmospheric the mottled aqua and soft golden-cream background looks beneath the glossy clear coat—almost like sunlight filtering through pond water .",
+  "hl": [
+   "reveals"
+  ],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "upcoming": true
+ },
+ {
+  "uid": "71fa1f1030453c8a",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Zek Pens Tezhip Fountain Pen - Mushroom",
+  "link": "https://www.penboutique.com/products/zek-pens-tezhip-fountain-pen-mushroom",
+  "summary": "Vendor: Zek Pens Type: Fountain Price: 530.00 Zek Pens Fountain Pen | Turkish Handpainted - Mushroom Step into an enchanted woodland floor with the Zek Pens Turkish Handpainted Fountain Pen in Mushroom . Hand-painted by skilled artisans onto a deep midnight-forest black…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Zek-Pens-Tezhip-Fountain-Pen-Mushroom-Fountain-Zek-Pens-Extra-Fine.jpg?v=1796165220",
+  "published": "2026-12-01T14:55:47+00:00",
+  "date_kind": "published",
+  "snippet": "Zek Pens Fountain Pen | Turkish Handpainted - Mushroom",
+  "hl": [],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
+  "uid": "5dd883f330e56624",
+  "source": "The Gentleman Stationer",
+  "title": "Introducing Lennon Tool Bar, a New Ink Line from Taiwan!",
+  "link": "https://www.gentlemanstationer.com/blog/2026/12/1/introducing-lennon-tool-bar-a-new-ink-line-from-taiwan",
+  "summary": "When it comes to fountain pen ink, I prefer subtler, more muted color palettes. While I personally don’t chase shading, given my color preferences I end up with a lot more shading inks since that’s a property muted, murkier inks tend to exhibit. Lennon Tool Bar is a brand out of…",
+  "image": "https://images.squarespace-cdn.com/content/v1/5349ba13e4b095a3fb0ba65c/1898ddd9-2b41-478f-99d8-1213b5469f5c/Lennon-Tool-Bar-Pretty-Series.jpeg?format=1000w",
+  "published": "2026-12-01T14:39:54+00:00",
+  "date_kind": "published",
+  "snippet": "When it comes to fountain pen ink, I prefer subtler, more muted color palettes. While I personally don’t chase shading, given my color preferences I end up with a lot more shading inks since that’s a property muted, murkier inks tend to exhibit.",
+  "hl": [],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "18e6191bd4dbcf2b",
+  "source": "Goulet: New Arrivals",
+  "title": "Sailor 1911 Casual L Basis Fountain Pen - 12am",
+  "link": "https://www.gouletpens.com/products/sailor-1911-casual-l-basis-fountain-pen-12am",
+  "summary": "Vendor: Sailor Type: Fountain Pens Price: 200.00 We’ve all been there—staring at the clock at 12am, wondering where the day went or realizing our brain has finally decided to wake up. That exact feeling is the inspiration behind Sailor's newest release: the Sailor Casual L Basis…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Sailor_1911L_Casual_-_12am_stock-3.jpg?v=1795551728",
+  "published": "2026-12-01T14:34:16+00:00",
+  "date_kind": "published",
+  "snippet": "We’ve all been there—staring at the clock at 12am, wondering where the day went or realizing our brain has finally decided to wake up.",
+  "hl": [],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "aace13fcad79aecf"
+ },
+ {
+  "uid": "cbef3a41f33fdae5",
+  "source": "Goulet: New Arrivals",
+  "title": "Sailor TUZU Adjust Fountain Pen - Crystal Mint",
+  "link": "https://www.gouletpens.com/products/sailor-tuzu-adjust-fountain-pen-crystal-mint",
+  "summary": "Vendor: Sailor Type: Fountain Pens Price: 39.50 Introducing the Sailor TUZU Adjust fountain pen, designed for all writing styles and habits. With two innovative features, this pen dispels the belief that fountain pens are complex and difficult to use. Experience effortless…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Sailor_TUZU_FP_Glassy_2_Crystal_Mint_posted_Stock.jpg?v=1795190052",
+  "published": "2026-12-01T14:33:05+00:00",
+  "date_kind": "published",
+  "snippet": "Introducing the Sailor TUZU Adjust fountain pen, designed for all writing styles and habits. With two innovative features, this pen dispels the belief that fountain pens are complex and difficult to use.",
+  "hl": [
+   "Introducing"
+  ],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "upcoming": false,
+  "dup_of": "35af95ab60dfdb40"
+ },
+ {
+  "uid": "4e1b6a28c2c4e2d1",
+  "source": "Goulet: New Arrivals",
+  "title": "Sailor TUZU Adjust Fountain Pen - Crystal Violet",
+  "link": "https://www.gouletpens.com/products/sailor-tuzu-adjust-fountain-pen-crystal-violet",
+  "summary": "Vendor: Sailor Type: Fountain Pens Price: 39.50 Introducing the Sailor TUZU Adjust fountain pen, designed for all writing styles and habits. With two innovative features, this pen dispels the belief that fountain pens are complex and difficult to use. Experience effortless…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Sailor_TUZU_FP_Glassy_2_Crystal_Violet_posted_Stock.jpg?v=1795189387",
+  "published": "2026-12-01T14:33:05+00:00",
+  "date_kind": "published",
+  "snippet": "Introducing the Sailor TUZU Adjust fountain pen, designed for all writing styles and habits. With two innovative features, this pen dispels the belief that fountain pens are complex and difficult to use.",
+  "hl": [
+   "Introducing"
+  ],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "upcoming": false,
+  "dup_of": "35af95ab60dfdb40"
+ },
+ {
+  "uid": "c8c9a6c28edaca6b",
+  "source": "Goulet: New Arrivals",
+  "title": "Delta Duna Fountain Pen - House Under The Lake (Limited Edition)",
+  "link": "https://www.gouletpens.com/products/delta-duna-fountain-pen-house-under-the-lake-limited-edition",
+  "summary": "Vendor: Delta Type: Fountain Pens Price: 220.00 Delta, the renowned Italian pen brand revived by co-founder Nino Marino, continues its legacy of distinctive Italian writing instruments with the Duna. Combining a vintage-inspired silhouette with modern functionality, the Duna…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/DeltaDunaHouseUndertheLakestock-1.jpg?v=1795446372",
+  "published": "2026-12-01T14:32:12+00:00",
+  "date_kind": "published",
+  "snippet": "The House Under The Lake Limited Edition brings a unique character to the Duna through a custom resin created by renowned resin artist Kristen Brooks of Fountain Telling Company.",
+  "hl": [
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Delta"
+  ],
+  "upcoming": false,
+  "dup_of": "757eb48cdd111028"
+ },
+ {
+  "uid": "7460b039d7b4db93",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Zek Pens Tezhip Fountain Pen - Secret Garden Miniatures",
+  "link": "https://www.penboutique.com/products/zek-pens-tezhip-fountain-pen-secret-garden-miniatures",
+  "summary": "Vendor: Zek Pens Type: Fountain Price: 530.00 Zek Pens Fountain Pen | Turkish Handpainted - Secret Garden Miniatures Step into a whimsical storybook world with the Zek Pens Turkish Handpainted Fountain Pen in Secret Garden Miniatures . Hand-painted by skilled artisans across a…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Zek-Pens-Tezhip-Fountain-Pen-Secret-Garden-Miniatures-Fountain-Zek-Pens-Extra-Fine.jpg?v=1796165215",
+  "published": "2026-12-01T14:24:14+00:00",
+  "date_kind": "published",
+  "snippet": "Zek Pens Fountain Pen | Turkish Handpainted - Secret Garden Miniatures",
+  "hl": [],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
+  "uid": "0d0ffa750dc8bed5",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Zek Pens Tezhip Fountain Pen - Cubist-style Facial Elements",
+  "link": "https://www.penboutique.com/products/zek-pens-tezhip-fountain-pen-cubist-style-facial-elements",
+  "summary": "Vendor: Zek Pens Type: Fountain Price: 530.00 Zek Pens Fountain Pen | Turkish Handpainted - Cubist-style Facial Elements Bring bold modernist expression and contemporary street-pop energy to your desk with the Zek Pens Turkish Handpainted Fountain Pen in Cubist-style Facial…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Zek-Pens-Tezhip-Fountain-Pen-Cubist-style-Facial-Elements-Fountain-Zek-Pens-Extra-Fine.jpg?v=1796165209",
+  "published": "2026-12-01T12:29:44+00:00",
+  "date_kind": "published",
+  "snippet": "Zek Pens Fountain Pen | Turkish Handpainted - Cubist-style Facial Elements",
+  "hl": [],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
+  "uid": "a8da871846073e93",
+  "source": "Cult Pens: What's New",
+  "title": "Nahvalur Explorer Ink 15ml Beacon Gold",
+  "link": "https://cultpens.com/products/nahvalur-explorer-ink-15ml-beacon-gold",
+  "summary": "Vendor: Nahvalur Type: Fountain Pen Ink Price: 13.00 Beacon Gold is a special non-shimmer ink for Fountain Pen Day 2026, inspired by the warmth of autumn. It's a golden hue that captures the gentle glow of the season. It joins the Nahvalur Explorer Ink Collection, and it's…",
+  "image": "https://cdn.shopify.com/s/files/1/0659/6388/4787/files/NW00010-BG-01.jpg?v=1794997721",
+  "published": "2026-12-01T12:23:29+00:00",
+  "date_kind": "published",
+  "snippet": "It joins the Nahvalur Explorer Ink Collection, and it's designed to go with the Original Plus Fountain Pen Day 2026 edition.",
+  "hl": [
+   "2026 edition"
+  ],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Nahvalur"
+  ],
+  "upcoming": false
+ },
+ {
+  "uid": "d19b83ec414e0a8c",
+  "source": "Cult Pens: What's New",
+  "title": "Nahvalur Original Plus Fountain Pen FPD 2026",
+  "link": "https://cultpens.com/products/nahvalur-original-plus-fountain-pen-fpd-2026",
+  "summary": "Vendor: Nahvalur Type: Fountain Pens Price: 60.00 Inspired by the golden light of autumn, this Fountain Pen Day 2026 edition has a cap and accents in Italian-made acrylic, in warm amber tones that turn to gold as they catch the light. They're paired with gold-plated trim and a…",
+  "image": "https://cdn.shopify.com/s/files/1/0659/6388/4787/files/NW00120-01.jpg?v=1794997273",
+  "published": "2026-12-01T12:23:28+00:00",
+  "date_kind": "published",
+  "snippet": "Inspired by the golden light of autumn, this Fountain Pen Day 2026 edition has a cap and accents in Italian-made acrylic, in warm amber tones that turn to gold as they catch the light.",
+  "hl": [
+   "2026 edition"
+  ],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Nahvalur"
+  ],
+  "upcoming": false
+ },
+ {
+  "uid": "8f3e3e57a00f6ba1",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Zek Pens Tezhip Fountain Pen - Beanie",
+  "link": "https://www.penboutique.com/products/zek-pens-tezhip-fountain-pen-beanie",
+  "summary": "Vendor: Zek Pens Type: Fountain Price: 530.00 Zek Pens Fountain Pen | Turkish Handpainted - Beanie Bring whimsical character illustration and vibrant, storybook charm to your daily writing with the Zek Pens Turkish Handpainted Fountain Pen in Beanie . Hand-painted by skilled…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Zek-Pens-Tezhip-Fountain-Pen-Beanie-Fountain-Zek-Pens-Extra-Fine.jpg?v=1796165202",
+  "published": "2026-12-01T11:57:26+00:00",
+  "date_kind": "published",
+  "snippet": "Zek Pens Fountain Pen | Turkish Handpainted - Beanie",
+  "hl": [],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
+  "uid": "c1f90a6ebd043ff4",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Zek Pens Tezhip Fountain Pen - Flora And Fauna",
+  "link": "https://www.penboutique.com/products/zek-pens-tezhip-fountain-pen-flora-and-fauna",
+  "summary": "Vendor: Zek Pens Type: Fountain Price: 530.00 Zek Pens Fountain Pen | Turkish Handpainted - Flora and Fauna Celebrate traditional Turkish miniature artistry and the timeless harmony of the natural world with the Zek Pens Turkish Handpainted Fountain Pen in Flora and Fauna .…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Zek-Pens-Tezhip-Fountain-Pen-Flora-And-Fauna-Fountain-Zek-Pens-Extra-Fine.jpg?v=1796165195",
+  "published": "2026-12-01T11:13:36+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
+  "uid": "2732d6306a0b94af",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Zek Pens Tezhip Fountain Pen - Classical Ottoman Floral",
+  "link": "https://www.penboutique.com/products/zek-pens-tezhip-fountain-pen-classical-ottoman-floral",
+  "summary": "Vendor: Zek Pens Type: Fountain Price: 530.00 Zek Pens Fountain Pen | Turkish Handpainted - Classical Ottoman Floral Celebrate centuries of Turkish miniature artistry and regal heritage with the Zek Pens Turkish Handpainted Fountain Pen in Classical Ottoman Floral . Hand-painted…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Zek-Pens-Tezhip-Fountain-Pen-Classical-Ottoman-Floral-Fountain-Zek-Pens-Extra-Fine.jpg?v=1796165189",
+  "published": "2026-12-01T10:33:15+00:00",
+  "date_kind": "published",
+  "snippet": "Zek Pens Fountain Pen | Turkish Handpainted - Classical Ottoman Floral",
+  "hl": [],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
+  "uid": "ed19577c38a8f9dd",
+  "source": "Cult Pens: What's New",
+  "title": "Pilot Custom NS Fountain Pen Adventure Brown",
+  "link": "https://cultpens.com/products/pilot-custom-ns-fountain-pen-adventure-brown",
+  "summary": "Vendor: Pilot Type: Fountain Pens Price: 222.00 The Pilot Custom NS range features a subtly transparent body with deep colours that are offset by gold trim. The gold clip's raindrop-inspired shape gives it a distinctive look. The design draws on the concept of voyages, including…",
+  "image": "https://cdn.shopify.com/s/files/1/0659/6388/4787/files/PL00115-01.jpg?v=1792660242",
+  "published": "2026-12-01T09:27:08+00:00",
+  "date_kind": "published",
+  "snippet": "The Pilot Custom NS range features a subtly transparent body with deep colours that are offset by gold trim. The gold clip's raindrop-inspired shape gives it a distinctive look.",
+  "hl": [],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Pilot"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "a3eb3cf2ba75d7ff",
+  "source": "Cult Pens: What's New",
+  "title": "Pilot Custom NS Fountain Pen Ruby Red",
+  "link": "https://cultpens.com/products/pilot-custom-ns-fountain-pen-ruby-red",
+  "summary": "Vendor: Pilot Type: Fountain Pens Price: 222.00 The Pilot Custom NS range features a subtly transparent body with deep colours that are offset by gold trim. The gold clip's raindrop-inspired shape gives it a distinctive look. The design draws on the concept of voyages, including…",
+  "image": "https://cdn.shopify.com/s/files/1/0659/6388/4787/files/PL00114-01.jpg?v=1792660215",
+  "published": "2026-12-01T09:27:07+00:00",
+  "date_kind": "published",
+  "snippet": "The Pilot Custom NS range features a subtly transparent body with deep colours that are offset by gold trim. The gold clip's raindrop-inspired shape gives it a distinctive look.",
+  "hl": [],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Pilot"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "ad68e89d10ed3dee",
+  "source": "Cult Pens: What's New",
+  "title": "Pilot Custom NS Fountain Pen Nature Green",
+  "link": "https://cultpens.com/products/pilot-custom-ns-fountain-pen-nature-green",
+  "summary": "Vendor: Pilot Type: Fountain Pens Price: 222.00 The Pilot Custom NS range features a subtly transparent body with deep colours that are offset by gold trim. The gold clip's raindrop-inspired shape gives it a distinctive look. The design draws on the concept of voyages, including…",
+  "image": "https://cdn.shopify.com/s/files/1/0659/6388/4787/files/PL00113-01.jpg?v=1792660188",
+  "published": "2026-12-01T09:27:05+00:00",
+  "date_kind": "published",
+  "snippet": "The Pilot Custom NS range features a subtly transparent body with deep colours that are offset by gold trim. The gold clip's raindrop-inspired shape gives it a distinctive look.",
+  "hl": [],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Pilot"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "17a23e89f16bca44",
+  "source": "Cult Pens: What's New",
+  "title": "Pilot Custom NS Fountain Pen Mystery Blue",
+  "link": "https://cultpens.com/products/pilot-custom-ns-fountain-pen-mystery-blue",
+  "summary": "Vendor: Pilot Type: Fountain Pens Price: 222.00 The Pilot Custom NS range features a subtly transparent body with deep colours that are offset by gold trim. The gold clip's shape is inspired by a raindrop, which gives it a distinctive shape. The design is inspired by the concept…",
+  "image": "https://cdn.shopify.com/s/files/1/0659/6388/4787/files/PL00112-01.jpg?v=1792660154",
+  "published": "2026-12-01T09:27:04+00:00",
+  "date_kind": "published",
+  "snippet": "The Pilot Custom NS range features a subtly transparent body with deep colours that are offset by gold trim. The gold clip's shape is inspired by a raindrop, which gives it a distinctive shape.",
+  "hl": [],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Pilot"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "d913317a254c4b32",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Zek Pens Tezhip Fountain Pen - Botanical Citrus And Floral",
+  "link": "https://www.penboutique.com/products/zek-pens-tezhip-fountain-pen-botanical-citrus-and-floral",
+  "summary": "Vendor: Zek Pens Type: Fountain Price: 530.00 Zek Pens Fountain Pen | Turkish Handpainted - Botanical Citrus and Floral Celebrate traditional Turkish miniature artistry and vibrant Mediterranean charm with the Zek Pens Turkish Handpainted Fountain Pen in Botanical Citrus and…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Zek-Pens-Tezhip-Fountain-Pen-Botanical-Citrus-And-Floral-Fountain-Zek-Pens-Extra-Fine.jpg?v=1796165184",
+  "published": "2026-12-01T08:43:23+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
+  "uid": "1ea6132721ad467d",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Zek Pens Tezhip Fountain Pen - Botanical Sunflower",
+  "link": "https://www.penboutique.com/products/zek-pens-tezhip-fountain-pen-botanical-sunflower",
+  "summary": "Vendor: Zek Pens Type: Fountain Price: 530.00 Zek Pens Fountain Pen | Turkish Handpainted - Botanical Sunflower Product Overview: Celebrate traditional Turkish miniature artistry and warm, organic beauty with the Zek Pens Turkish Handpainted Fountain Pen in Botanical Sunflower .…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Zek-Pens-Tezhip-Fountain-Pen-Botanical-Sunflower-Fountain-Zek-Pens-Extra-Fine.jpg?v=1796165175",
+  "published": "2026-12-01T08:08:52+00:00",
+  "date_kind": "published",
+  "snippet": "Zek Pens Fountain Pen | Turkish Handpainted - Botanical Sunflower",
+  "hl": [],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
   "uid": "64b3c8c9dfb07231",
   "source": "Goulet: New Arrivals",
   "title": "Visconti Homo Sapiens Fountain Pen - Crystal Magma",
@@ -645,7 +1363,8 @@
    "Sailor"
   ],
   "enrich_tries": 9,
-  "upcoming": true
+  "upcoming": true,
+  "dup_of": "aace13fcad79aecf"
  },
  {
   "uid": "b69703618040265f",
@@ -809,6 +1528,30 @@
   ],
   "upcoming": true,
   "dup_of": "757eb48cdd111028"
+ },
+ {
+  "uid": "6950a95c28d1fdc6",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Ebonite Fountain Pen in Eternal Flow - 14K Gold",
+  "link": "https://goldspot.com/products/sailor-ebonite-fountain-pen-in-eternal-flow-14k-gold",
+  "summary": "Vendor: Sailor Pens Type: Fountain Pen Price: 960.00 Inspired by the endless movement of ocean waves, the Sailor Ebonite Eternal Flow Fountain Pen captures the beauty and tranquility of the sea through deeply engraved, flowing wave patterns. The rich navy blue ebonite body…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/4f702d98-3f0f-455c-9ed9-8e960d68d2f2.jpg?v=1795539517",
+  "published": "2026-11-24T16:58:39+00:00",
+  "date_kind": "published",
+  "snippet": "Edition: Limited Edition",
+  "hl": [
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "upcoming": false
  },
  {
   "uid": "720b7c6ad52bc94f",
@@ -1755,7 +2498,8 @@
   "brands": [
    "Sailor"
   ],
-  "upcoming": false
+  "upcoming": false,
+  "dup_of": "aace13fcad79aecf"
  },
  {
   "uid": "fffe8b5daa2e5ea3",
@@ -1852,7 +2596,7 @@
    "Sailor"
   ],
   "upcoming": true,
-  "dup_of": "2500c9b13d2e2618"
+  "dup_of": "35af95ab60dfdb40"
  },
  {
   "uid": "bf30c90230253d77",
@@ -1877,7 +2621,7 @@
    "Sailor"
   ],
   "upcoming": false,
-  "dup_of": "2500c9b13d2e2618"
+  "dup_of": "35af95ab60dfdb40"
  },
  {
   "uid": "4942fbb1570ee424",
@@ -1902,7 +2646,7 @@
    "Sailor"
   ],
   "upcoming": true,
-  "dup_of": "2500c9b13d2e2618"
+  "dup_of": "35af95ab60dfdb40"
  },
  {
   "uid": "e5c836bd7f03c700",
@@ -1927,7 +2671,7 @@
    "Sailor"
   ],
   "upcoming": false,
-  "dup_of": "2500c9b13d2e2618"
+  "dup_of": "35af95ab60dfdb40"
  },
  {
   "uid": "7ef845985ac9fa20",
@@ -2032,7 +2776,7 @@
   "brands": [],
   "enrich_tries": 9,
   "upcoming": false,
-  "dup_of": "82b64c145d1bd5ff"
+  "dup_of": "8138e2709cda0101"
  },
  {
   "uid": "e6cbc9eaf190ae1b",
@@ -2104,6 +2848,44 @@
   ],
   "upcoming": true,
   "dup_of": "6cbd2d5b581fd0be"
+ },
+ {
+  "uid": "aace13fcad79aecf",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor 1911 Casual L Fountain Pen in 12am with Gold Trim",
+  "link": "https://goldspot.com/products/sailor-1911-l-fountain-pen-in-12am-with-gold-trim",
+  "summary": "Vendor: Sailor Pens Type: Fountain Pen Price: 200.00 Available exclusively in North America, the Sailor 1911L Fountain Pen in 12am with Gold Trim is designed for night owls, late-night thinkers, and early risers who do their best work after dark. Crafted from a deep, translucent…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/bb369afb-d156-44ca-8ec9-bf6cc4f53338.png?v=1795108005",
+  "published": "2026-11-19T17:06:45+00:00",
+  "date_kind": "published",
+  "snippet": "North America Exclusive - Limited Edition",
+  "hl": [
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Pen Boutique: New Arrivals",
+    "link": "https://www.penboutique.com/products/sailor-1911l-fountain-pen-limited-edition-12am-ip-gold-trim-casual-l-nib-north-america-exclusive"
+   },
+   {
+    "source": "Goulet: Coming Soon",
+    "link": "https://www.gouletpens.com/products/sailor-1911-casual-l-basis-fountain-pen-12am"
+   },
+   {
+    "source": "Goulet: New Arrivals",
+    "link": "https://www.gouletpens.com/products/sailor-1911-casual-l-basis-fountain-pen-12am"
+   }
+  ]
  },
  {
   "uid": "1c3647dec41cadc0",
@@ -2190,7 +2972,7 @@
    "Sailor"
   ],
   "upcoming": false,
-  "dup_of": "2500c9b13d2e2618"
+  "dup_of": "35af95ab60dfdb40"
  },
  {
   "uid": "87a3cfa8c33beaeb",
@@ -2215,7 +2997,7 @@
    "Sailor"
   ],
   "upcoming": true,
-  "dup_of": "2500c9b13d2e2618"
+  "dup_of": "35af95ab60dfdb40"
  },
  {
   "uid": "2500c9b13d2e2618",
@@ -2239,17 +3021,8 @@
   "brands": [
    "Sailor"
   ],
-  "upcoming": false,
-  "also": [
-   {
-    "source": "Goulet: Limited & Special Edition",
-    "link": "https://www.gouletpens.com/products/sailor-tuzu-adjust-fountain-pen-crystal-white-limited-edition"
-   },
-   {
-    "source": "Goulet: Coming Soon",
-    "link": "https://www.gouletpens.com/products/sailor-tuzu-adjust-fountain-pen-crystal-violet"
-   }
-  ]
+  "upcoming": true,
+  "dup_of": "35af95ab60dfdb40"
  },
  {
   "uid": "9162e2adc85fef7c",
@@ -2348,6 +3121,71 @@
   ],
   "upcoming": false,
   "dup_of": "6cbd2d5b581fd0be"
+ },
+ {
+  "uid": "0477cbaf1dd825e1",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Compass Tuzu Glassy Fountain Pen in Crystal Mint",
+  "link": "https://goldspot.com/products/sailor-compass-tuzu-glassy-fountain-pen-in-crystal-mint",
+  "summary": "Vendor: Sailor Pens Type: Fountain Pen Price: 44.00 Bring a refreshing splash of color to your writing collection with the Sailor Compass Tuzu Glassy Fountain Pen in Crystal Mint. Its transparent seafoam-green resin body offers a crisp, cheerful look while showcasing the pen's…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/e574ff28-1716-4251-b658-0ed67e2b5856.png?v=1795030690",
+  "published": "2026-11-18T19:38:11+00:00",
+  "date_kind": "published",
+  "snippet": "Bring a refreshing splash of color to your writing collection with the Sailor Compass Tuzu Glassy Fountain Pen in Crystal Mint.",
+  "hl": [],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "35af95ab60dfdb40"
+ },
+ {
+  "uid": "35af95ab60dfdb40",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Compass Tuzu Glassy Fountain Pen in Crystal Violet",
+  "link": "https://goldspot.com/products/sailor-compass-tuzu-glassy-fountain-pen-in-crystal-violet",
+  "summary": "Vendor: Sailor Pens Type: Fountain Pen Price: 44.00 Add a dreamy pop of color to your writing routine with the Sailor Compass Tuzu Glassy Fountain Pen in Crystal Violet. Featuring a beautiful transparent lavender-purple resin body, this demonstrator fountain pen showcases its…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/5b9939e4-3835-427b-9496-0960f6f06ff7.png?v=1795030488",
+  "published": "2026-11-18T19:34:51+00:00",
+  "date_kind": "published",
+  "snippet": "Add a dreamy pop of color to your writing routine with the Sailor Compass Tuzu Glassy Fountain Pen in Crystal Violet. Featuring a beautiful transparent lavender-purple resin body, this demonstrator fountain pen showcases its internal structure while delivering a vibrant, jewel-toned aesthetic.",
+  "hl": [],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Pen Boutique: Coming Soon",
+    "link": "https://www.penboutique.com/products/sailor-tuzu-adjust-glassy-fountain-pen-crystal-mint-limited-edition"
+   },
+   {
+    "source": "Goulet: Limited & Special Edition",
+    "link": "https://www.gouletpens.com/products/sailor-tuzu-adjust-fountain-pen-crystal-white-limited-edition"
+   },
+   {
+    "source": "Goulet: Coming Soon",
+    "link": "https://www.gouletpens.com/products/sailor-tuzu-adjust-fountain-pen-crystal-violet"
+   },
+   {
+    "source": "Goulet: New Arrivals",
+    "link": "https://www.gouletpens.com/products/sailor-tuzu-adjust-fountain-pen-crystal-mint"
+   }
+  ]
  },
  {
   "uid": "354e7afaa9e0da11",
@@ -2987,6 +3825,10 @@
    {
     "source": "Goulet: Coming Soon",
     "link": "https://www.gouletpens.com/products/delta-duna-fountain-pen-house-under-the-lake-limited-edition"
+   },
+   {
+    "source": "Goulet: New Arrivals",
+    "link": "https://www.gouletpens.com/products/delta-duna-fountain-pen-house-under-the-lake-limited-edition"
    }
   ]
  },
@@ -3175,13 +4017,8 @@
   "release": true,
   "brands": [],
   "enrich_tries": 9,
-  "upcoming": false,
-  "also": [
-   {
-    "source": "Goulet: New Arrivals",
-    "link": "https://www.gouletpens.com/products/wearingeul-heidi-30ml-bottled-ink"
-   }
-  ]
+  "upcoming": true,
+  "dup_of": "8138e2709cda0101"
  },
  {
   "uid": "8138e2709cda0101",
@@ -3202,7 +4039,13 @@
   "release": true,
   "brands": [],
   "enrich_tries": 9,
-  "upcoming": true
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Goulet: New Arrivals",
+    "link": "https://www.gouletpens.com/products/wearingeul-heidi-30ml-bottled-ink"
+   }
+  ]
  },
  {
   "uid": "b81be4e92b2766af",
@@ -3557,7 +4400,8 @@
   "release": true,
   "brands": [],
   "enrich_tries": 9,
-  "upcoming": true
+  "upcoming": true,
+  "dup_of": "086cca42b1cb96a6"
  },
  {
   "uid": "e5b1aff622516058",
@@ -4052,6 +4896,10 @@
   "also": [
    {
     "source": "Goulet: Coming Soon",
+    "link": "https://www.gouletpens.com/products/wearingeul-the-night-before-christmas-ink-sample-limited-edition"
+   },
+   {
+    "source": "Goulet: New Arrivals",
     "link": "https://www.gouletpens.com/products/wearingeul-the-night-before-christmas-ink-sample-limited-edition"
    }
   ]
@@ -14313,6 +15161,29 @@
   "upcoming": false
  },
  {
+  "uid": "7f01619cd0f8933e",
+  "source": "Everything Calligraphy (PH): Moonman/Majohn",
+  "title": "Majohn (Moonman) Fountain Pen Non-Carbon Ink[20ml]",
+  "link": "https://www.everythingcalligraphy.com/products/majohn-moonman-non-carbon-ink-20ml",
+  "summary": "Vendor: Moonman Type: Inks Price: 299.00 - 349.00 (7 variants) From a culture that has revered the art of writing for more than a thousand years comes instruments and accessories that celebrate both writing and art. Moonman Fountain Pen Inks are created using the highest…",
+  "image": "https://cdn.shopify.com/s/files/1/0905/3760/files/MajohnNon-CarbonInkSAMPLE3.webp?v=1789367325",
+  "published": "2026-09-15T01:27:30+00:00",
+  "date_kind": "published",
+  "snippet": "Price: 299.00 - 349.00 (7 variants)",
+  "hl": [],
+  "first_seen": "2026-12-01T23:50:05.203183+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Majohn"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
   "uid": "bb96edc896b41e87",
   "source": "Everything Calligraphy (PH): Moonman/Majohn",
   "title": "Majohn Wancai Mini Fountain Pen 2nd Gen",
@@ -14805,30 +15676,6 @@
    "HongDian"
   ],
   "enrich_tries": 9,
-  "upcoming": false
- },
- {
-  "uid": "3f13c4583dd8940e",
-  "source": "Goldspot: Limited Edition Fountain Pens",
-  "title": "Conklin Toledo Fountain Pen in Golden Evergreen Whisper with Chrome Trim - Limited Edition",
-  "link": "https://goldspot.com/products/conklin-toledo-fountain-pen-in-golden-evergreen-whisper-with-chrome-trim-limited-edition",
-  "summary": "Vendor: Conklin Pens Type: Fountain Pen Price: 180.00 Celebrate Conklin's legacy of fine writing with the Conklin Toledo Fountain Pen in Golden Evergreen Whisper with Chrome Trim Limited Edition. Inspired by the brand's heritage dating back to 1898, this exclusive edition…",
-  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/b0af0e6e-a041-452b-acbe-54389d5dd3ed.jpg?v=1785779694",
-  "published": "2026-08-03T17:54:53+00:00",
-  "date_kind": "published",
-  "snippet": "Celebrate Conklin's legacy of fine writing with the Conklin Toledo Fountain Pen in Golden Evergreen Whisper with Chrome Trim Limited Edition.",
-  "hl": [
-   "Limited Edition"
-  ],
-  "first_seen": "2026-10-30T18:29:46.824830+00:00",
-  "tier": "release",
-  "upcoming_own": false,
-  "ttl_days": null,
-  "retailer_src": true,
-  "release": true,
-  "brands": [
-   "Conklin"
-  ],
   "upcoming": false
  }
 ]
