@@ -1,5 +1,681 @@
 [
  {
+  "uid": "8a52006ebaa35698",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Sailor Naginata Togi Ebonite Fountain Pen - King of Pens - ENRYU (North America Exclusive)",
+  "link": "https://www.penboutique.com/products/sailor-naginata-togi-ebonite-fountain-pen-king-of-pens-enryu-north-america-exclusive",
+  "summary": "Vendor: Sailor Pens Type: Fountain Price: 2300.00 The Power of the Blaze Dragon, Captured in Japanese Ebonite. Description Inspired by Hiroshige Utagawa’s celebrated masterpiece Dragon in Clouds (Unryu) , the Sailor Naginata Togi Ebonite ENRYU Fountain Pen embodies the power and…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Sailor-Naginata-Togi-Ebonite-Fountain-Pen-King-of-Pens-ENRYU-North-America-Exclusive-Fountain-Sailor-Pens-Medium-Fine.png?v=1796337984",
+  "published": "2026-12-04T02:02:46+00:00",
+  "date_kind": "published",
+  "snippet": "Strictly limited to 450 pieces worldwide",
+  "hl": [
+   "limited to 450"
+  ],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "upcoming": true
+ },
+ {
+  "uid": "ac558fa7e1943461",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Ink Studio Bottled Ink No. 770 - 20mL",
+  "link": "https://goldspot.com/products/sailor-ink-studio-bottled-ink-no-770-20ml-1",
+  "summary": "Vendor: Sailor Pens Type: Bottled Ink Price: 20.00 Sailor Ink Studio No. 770 is a festive yellow with low sheen and medium shading properties. Its cheerful, bright hue brings a lively pop of color to the page, while its shading adds visual interest to your writing. It's a fun…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/a035def7-ae6a-4540-b8a4-76c8cd3cfd63.jpg?v=1796337653",
+  "published": "2026-12-03T22:40:53+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Ink Studio No. 770 is a festive yellow with low sheen and medium shading properties.",
+  "hl": [],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "a3d4711517441cbe",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Ink Studio Bottled Ink No. 778 - 20mL",
+  "link": "https://goldspot.com/products/sailor-ink-studio-bottled-ink-no-778-20ml",
+  "summary": "Vendor: Sailor Pens Type: Bottled Ink Price: 20.00 Sailor Ink Studio No. 778 is a beautiful golden yellow with warm, rich undertones. Its luminous, golden hue brings a touch of sunshine and warmth to the page, making it a lovely choice for illustration, drawing, journaling, and…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/703ca30c-2897-44bc-8c69-3fb0bbc62df6.jpg?v=1796337521",
+  "published": "2026-12-03T22:38:41+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Ink Studio No. 778 is a beautiful golden yellow with warm, rich undertones.",
+  "hl": [],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "8124a57bc2b19cc2",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Ink Studio Bottled Ink No. 767 - 20mL",
+  "link": "https://goldspot.com/products/sailor-ink-studio-bottled-ink-no-767-20ml-1",
+  "summary": "Vendor: Sailor Pens Type: Bottled Ink Price: 20.00 Sailor Ink Studio No. 767 is a beautiful leafy green with medium shading properties. Its fresh, nature-inspired hue brings a touch of greenery to the page, while its shading creates gentle variations in tone that add depth and…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/6f82c0cb-d7fe-4fbc-b906-a3e1da814916.jpg?v=1796337189",
+  "published": "2026-12-03T22:33:08+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Ink Studio No. 767 is a beautiful leafy green with medium shading properties.",
+  "hl": [],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "0cd323a542a33f86",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Ink Studio Bottled Ink No. 740 - 20mL",
+  "link": "https://goldspot.com/products/sailor-ink-studio-bottled-ink-no-740-20ml-1",
+  "summary": "Vendor: Sailor Pens Type: Bottled Ink Price: 20.00 Sailor Ink Studio No. 740 is a rich, deep blue with medium sheen and medium shading properties. Its deep, captivating hue offers a beautiful balance of intensity and dimension, while its shading adds subtle variation to each…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/97daf45f-2f90-4914-af6f-081d48ffb981.jpg?v=1796336988",
+  "published": "2026-12-03T22:29:50+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Ink Studio No. 740 is a rich, deep blue with medium sheen and medium shading properties.",
+  "hl": [],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "c96e2cd364c4e069",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Ink Studio Bottled Ink No. 730 - 20mL",
+  "link": "https://goldspot.com/products/sailor-ink-studio-bottled-ink-no-730-20ml-1",
+  "summary": "Vendor: Sailor Pens Type: Bottled Ink Price: 20.00 Sailor Ink Studio No. 730 is a gorgeous poppy red with medium sheen and low shading properties. Its bright, expressive red hue brings a lively warmth to the page, while its subtle sheen adds visual interest. It's a beautiful…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/0d61204a-ecd6-48ed-a55f-cc8a9b95f7af.jpg?v=1796335250",
+  "published": "2026-12-03T22:00:49+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Ink Studio No. 730 is a gorgeous poppy red with medium sheen and low shading properties.",
+  "hl": [],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "38973bf31ed74b9b",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Ink Studio Bottled Ink No. 731 - 20mL",
+  "link": "https://goldspot.com/products/sailor-ink-studio-bottled-ink-no-731-20ml-1",
+  "summary": "Vendor: Sailor Pens Type: Bottled Ink Price: 20.00 Sailor Ink Studio No. 731 is a vibrant pinkish scarlet with a striking golden sheen and low shading properties. Its bold, lively color is beautifully enhanced by the warm gold sheen, creating an eye-catching finish that adds…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/771dbc4c-b783-4dc7-b93d-35f3af5f83af.jpg?v=1796334745",
+  "published": "2026-12-03T21:52:25+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Ink Studio No. 731 is a vibrant pinkish scarlet with a striking golden sheen and low shading properties.",
+  "hl": [],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "82b8cbf4e9929e7e",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Ink Studio Bottled Ink No. 674 - 20mL",
+  "link": "https://goldspot.com/products/sailor-ink-studio-bottled-ink-no-674-20ml",
+  "summary": "Vendor: Sailor Pens Type: Bottled Ink Price: 20.00 Sailor Ink Studio No. 674 is an intense, luminous orange with warm reddish undertones. Its vibrant, sunset-inspired hue brings energy and warmth to the page, making it a striking choice for writing, journaling, illustration, and…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/467c7183-64ba-4521-90b6-b3a112f77295.jpg?v=1796334270",
+  "published": "2026-12-03T21:44:29+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Ink Studio No. 674 is an intense, luminous orange with warm reddish undertones.",
+  "hl": [],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "c553379ea713f477",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Ink Studio Bottled Ink No. 670 - 20mL",
+  "link": "https://goldspot.com/products/sailor-ink-studio-bottled-ink-no-670-20ml-1",
+  "summary": "Vendor: Sailor Pens Type: Bottled Ink Price: 20.00 Sailor Ink Studio No. 670 is a classic chartreuse green with high shading properties, creating beautiful variations in tone as the ink flows across the page. Its lively green hue brings a fresh, vibrant touch to everyday…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/390f3117-dfd5-4e71-b995-6728622b3160.jpg?v=1796333947",
+  "published": "2026-12-03T21:39:09+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Ink Studio No. 670 is a classic chartreuse green with high shading properties, creating beautiful variations in tone as the ink flows across the page.",
+  "hl": [],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "dea8018841361467",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Ink Studio Bottled Ink No. 462 - 20mL",
+  "link": "https://goldspot.com/products/sailor-ink-studio-bottled-ink-no-462-20ml-1",
+  "summary": "Vendor: Sailor Pens Type: Bottled Ink Price: 20.00 A rich, serene dark olivine green, Sailor Ink Studio No. 462 offers a beautiful earthy shade with a refined, understated character. Its high shading properties create striking variations in tone, adding depth and dimension to…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/240d8b3f-d669-4060-ae17-8cf4b8b5d0dd.jpg?v=1796332695",
+  "published": "2026-12-03T21:18:15+00:00",
+  "date_kind": "published",
+  "snippet": "A rich, serene dark olivine green, Sailor Ink Studio No. 462 offers a beautiful earthy shade with a refined, understated character.",
+  "hl": [],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "0c7e2639d8ab2c63",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Ink Studio Bottled Ink No. 440 - 20mL",
+  "link": "https://goldspot.com/products/sailor-ink-studio-bottled-ink-no-440-20ml-1",
+  "summary": "Vendor: Sailor Pens Type: Bottled Ink Price: 20.00 A gorgeous, vibrant cobalt blue, Sailor Ink Studio No. 440 makes a beautiful impression with its rich, striking hue. Its medium shading properties create lovely variations in tone, adding depth and dimension to every stroke. A…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/25567450-0abd-4896-8240-408e6d84b07e.jpg?v=1796332364",
+  "published": "2026-12-03T21:12:44+00:00",
+  "date_kind": "published",
+  "snippet": "A gorgeous, vibrant cobalt blue, Sailor Ink Studio No. 440 makes a beautiful impression with its rich, striking hue.",
+  "hl": [],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "9d5e3c376a015427",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Ink Studio Bottled Ink No. 431 - 20mL",
+  "link": "https://goldspot.com/products/sailor-ink-studio-bottled-ink-no-431-20ml-1",
+  "summary": "Vendor: Sailor Pens Type: Bottled Ink Price: 20.00 A vibrant, eye-catching pink, Sailor Ink Studio No. 431 brings a playful yet elegant pop of color to your writing. Its vivid pink hue makes a lovely statement on the page, while its subtle sheen adds a touch of visual interest…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/e89c38d3-b54c-4b0b-9894-f7a00a27dafe.jpg?v=1796332140",
+  "published": "2026-12-03T21:09:02+00:00",
+  "date_kind": "published",
+  "snippet": "A vibrant, eye-catching pink, Sailor Ink Studio No. 431 brings a playful yet elegant pop of color to your writing.",
+  "hl": [],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "ba5a165251bc1bd7",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Ink Studio Bottled Ink No. 373 - 20mL",
+  "link": "https://goldspot.com/products/sailor-ink-studio-bottled-ink-no-373-20ml-1",
+  "summary": "Vendor: Sailor Pens Type: Bottled Ink Price: 20.00 A beautiful, earthy mushroom brown, Sailor Ink Studio No. 373 offers a soft, muted shade with a warm and understated character. Its natural brown tone brings a touch of warmth and sophistication to your writing, making it a…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/15a1711c-6ea3-41bb-8c4e-5ade2d1630d7.jpg?v=1796331835",
+  "published": "2026-12-03T21:03:56+00:00",
+  "date_kind": "published",
+  "snippet": "A beautiful, earthy mushroom brown, Sailor Ink Studio No. 373 offers a soft, muted shade with a warm and understated character.",
+  "hl": [],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "a850152bb26d5b88",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Ink Studio Bottled Ink No. 370 - 20mL",
+  "link": "https://goldspot.com/products/sailor-ink-studio-bottled-ink-no-370-20ml-1",
+  "summary": "Vendor: Sailor Pens Type: Bottled Ink Price: 20.00 A rich, earthy army green, Sailor Ink Studio No. 370 offers a muted yet distinctive shade that brings a natural, understated character to your writing. Its deep, organic green tone is both versatile and unique, making it a…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/8db75a39-04b1-4510-a6e2-5a55e7a2de7b.jpg?v=1796331025",
+  "published": "2026-12-03T20:50:27+00:00",
+  "date_kind": "published",
+  "snippet": "A rich, earthy army green, Sailor Ink Studio No. 370 offers a muted yet distinctive shade that brings a natural, understated character to your writing.",
+  "hl": [],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "9c1d4f6a403abb2b",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Ink Studio Bottled Ink No. 264 - 20mL",
+  "link": "https://goldspot.com/products/sailor-ink-studio-bottled-ink-no-264-20ml-1",
+  "summary": "Vendor: Sailor Pens Type: Bottled Ink Price: 20.00 A vibrant Turkish blue, Sailor Ink Studio No. 264 offers a beautiful, refreshing shade that adds a pop of color and personality to your writing. Its distinctive blue hue strikes a lovely balance between boldness and elegance,…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/bbe28ab7-2707-4efc-9c03-0264ad0ad01f.jpg?v=1796330205",
+  "published": "2026-12-03T20:36:45+00:00",
+  "date_kind": "published",
+  "snippet": "A vibrant Turkish blue, Sailor Ink Studio No. 264 offers a beautiful, refreshing shade that adds a pop of color and personality to your writing.",
+  "hl": [],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "66797ec2e0d588e1",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Ink Studio Bottled Ink No. 252 - 20mL",
+  "link": "https://goldspot.com/products/sailor-ink-studio-bottled-ink-no-252-20ml-1",
+  "summary": "Vendor: Sailor Pens Type: Bottled Ink Price: 20.00 A beautiful dual-shading ink, Sailor Ink Studio No. 252 transitions from a delicate sakura pink to a rich, deep purple, creating a lovely interplay of colors with every stroke. Its unique color variation adds depth and dimension…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/bceb3f45-702c-4581-bde6-d514b1a2b030.jpg?v=1796330118",
+  "published": "2026-12-03T20:33:25+00:00",
+  "date_kind": "published",
+  "snippet": "A beautiful dual-shading ink, Sailor Ink Studio No. 252 transitions from a delicate sakura pink to a rich, deep purple, creating a lovely interplay of colors with every stroke.",
+  "hl": [],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "020cd7c6f46c78fe",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Ink Studio Bottled Ink No. 336 - 20mL",
+  "link": "https://goldspot.com/products/sailor-ink-studio-bottled-ink-no-336-20ml",
+  "summary": "Vendor: Sailor Pens Type: Bottled Ink Price: 20.00 Sailor Ink Studio No. 336 is a soft, muted pink with delicate dusty rose undertones. Its understated, warm hue creates an elegant and gentle appearance on the page, adding a touch of softness to your writing. It's a lovely…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/a942401d-7488-43cc-a8cd-c514968d53bf.jpg?v=1796329825",
+  "published": "2026-12-03T20:30:25+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Ink Studio No. 336 is a soft, muted pink with delicate dusty rose undertones.",
+  "hl": [],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "b37c40342e6b3046",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Ink Studio Bottled Ink No. 467 - 20mL",
+  "link": "https://goldspot.com/products/sailor-ink-studio-bottled-ink-no-467-20ml",
+  "summary": "Vendor: Sailor Pens Type: Bottled Ink Price: 20.00 Sailor Ink Studio No. 467 is a fresh, vibrant green with a natural, lively hue. Its bright green color evokes the beauty of lush foliage and new growth, bringing a refreshing touch of nature to the page. It's a beautiful choice…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/6ba50ada-bddb-487b-8524-6944cf2854a6.jpg?v=1796329544",
+  "published": "2026-12-03T20:25:44+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Ink Studio No. 467 is a fresh, vibrant green with a natural, lively hue.",
+  "hl": [],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "fabf347c18313324",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Ink Studio Bottled Ink No. 464 - 20mL",
+  "link": "https://goldspot.com/products/sailor-ink-studio-bottled-ink-no-464-20ml-1",
+  "summary": "Vendor: Sailor Pens Type: Bottled Ink Price: 20.00 Sailor Ink Studio No. 464 is a peaceful aqua-green with beautiful high shading properties. Its refreshing blend of blue and green creates a soft, tranquil appearance on the page, while its pronounced shading adds depth and…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/1820b943-0450-41d1-af3b-2ac185bf27c9.jpg?v=1796329204",
+  "published": "2026-12-03T20:20:05+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Ink Studio No. 464 is a peaceful aqua-green with beautiful high shading properties.",
+  "hl": [],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "f5fcce52f2049dd3",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Ink Studio Bottled Ink No. 321 - 20mL",
+  "link": "https://goldspot.com/products/sailor-ink-studio-bottled-ink-no-321-20ml",
+  "summary": "Vendor: Sailor Pens Type: Bottled Ink Price: 20.00 Sailor Ink Studio No. 321 is a soft sage gray with subtle green undertones. Its muted, delicate hue blends the understated elegance of gray with the natural warmth of sage green, creating a sophisticated and calming appearance…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/1f73b302-66ba-4dde-b9d9-121d350330da.jpg?v=1796324400",
+  "published": "2026-12-03T19:00:02+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Ink Studio No. 321 is a soft sage gray with subtle green undertones.",
+  "hl": [],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "a48505061de5ba16",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Delta Limited Edition Fountain Pen - Gladiator Roma Aeterna - Ruthenium Trim - 14K Gold Nib",
+  "link": "https://www.penboutique.com/products/delta-limited-edition-fountain-pen-gladiator-roma-aeterna-ruthenium-trim-14k-gold-nib",
+  "summary": "Vendor: Delta Type: Fountain Price: 776.75 Delta Fountain Pen | Limited Edition - Gladiator Roma Aeterna (14K Gold Nib, Ruthenium Trim) Pay tribute to the courage, discipline, and immortal spirit of Ancient Rome with the Delta Limited Edition Gladiator Roma Aeterna Fountain Pen…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Delta-Limited-Edition-Fountain-Pen-Gladiator-Roma-Aeterna-Ruthenium-Trim-14K-Gold-Nib-Fountain-Delta-Fine.png?v=1796337982",
+  "published": "2026-12-03T08:56:49+00:00",
+  "date_kind": "published",
+  "snippet": "Delta Fountain Pen | Limited Edition - Gladiator Roma Aeterna (14K Gold Nib, Ruthenium Trim)",
+  "hl": [
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Delta"
+  ],
+  "upcoming": true
+ },
+ {
+  "uid": "889b660834382038",
+  "source": "Cult Pens: What's New",
+  "title": "Benu Tribute Collection Fountain Pen Fire Goat",
+  "link": "https://cultpens.com/products/benu-tribute-collection-founatin-pen-fire-goat",
+  "summary": "Vendor: Benu Type: Fountain Pens Price: 250.00 Pre-order now for dispatch late December! Please note: orders containing pre-orders will be shipped when all items on the order are available. The BENU Fire Goat fountain pen joins the Tribute Collection to celebrate the Year of the…",
+  "image": "https://cdn.shopify.com/s/files/1/0659/6388/4787/files/BU00111-01.jpg?v=1796285367",
+  "published": "2026-12-03T08:16:53+00:00",
+  "date_kind": "published",
+  "snippet": "Pre-order now for dispatch late December!",
+  "hl": [
+   "Pre-order"
+  ],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Benu"
+  ],
+  "upcoming": false
+ },
+ {
+  "uid": "91149d9c28bdc1fc",
+  "source": "Cult Pens: What's New",
+  "title": "Benu Talisman Fountain Pen Paraiba",
+  "link": "https://cultpens.com/products/benu-talisman-founatin-pen-paraiba",
+  "summary": "Vendor: Benu Type: Fountain Pens Price: 140.00 Pre-order now for dispatch late December! Please note: orders containing pre-orders will be shipped when all items on the order are available. The BENU Paraiba fountain pen joins the Talisman Collection and is inspired by Paraiba…",
+  "image": "https://cdn.shopify.com/s/files/1/0659/6388/4787/files/BU00110-01.jpg?v=1796285130",
+  "published": "2026-12-03T08:16:52+00:00",
+  "date_kind": "published",
+  "snippet": "Pre-order now for dispatch late December!",
+  "hl": [
+   "Pre-order"
+  ],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Benu"
+  ],
+  "upcoming": false
+ },
+ {
+  "uid": "f9ba14f396055e85",
+  "source": "Cult Pens: What's New",
+  "title": "Montblanc Great Characters Homage to Bruce Lee Limited Edition 1940 Fountain Pen",
+  "link": "https://cultpens.com/products/montblanc-great-characters-homage-to-bruce-lee-limited-edition-1940-fountain-pen",
+  "summary": "Vendor: Montblanc Type: Fountain Pens Price: 3205.00 The Great Characters Homage to Bruce Lee Limited Edition 1940 Fountain Pen honours Bruce Lee, with a particular focus on his work as a director. Its design draws on his birth in 1940, the year of the dragon, as well as his…",
+  "image": "https://cdn.shopify.com/s/files/1/0659/6388/4787/files/MB00439-01.jpg?v=1795694927",
+  "published": "2026-12-03T08:06:22+00:00",
+  "date_kind": "published",
+  "snippet": "The Great Characters Homage to Bruce Lee Limited Edition 1940 Fountain Pen honours Bruce Lee, with a particular focus on his work as a director.",
+  "hl": [
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Montblanc"
+  ],
+  "upcoming": false
+ },
+ {
+  "uid": "c96ece0a8f94da39",
+  "source": "Cult Pens: What's New",
+  "title": "Montblanc Meisterstuck Haus Fountain Pen LeGrand",
+  "link": "https://cultpens.com/products/montblanc-meisterstuck-haus-fountain-pen-legrand",
+  "summary": "Vendor: Montblanc Type: Fountain Pens Price: 835.00 The Meisterstück MONTBLANC HAUS LeGrand was created to mark the opening of the MONTBLANC HAUS, and draws on the Montblanc mountain as a symbol of excellence. It is made from black precious resin with ruthenium-coated fittings.…",
+  "image": "https://cdn.shopify.com/s/files/1/0659/6388/4787/files/MB00433-01.jpg?v=1795695580",
+  "published": "2026-12-03T08:05:39+00:00",
+  "date_kind": "published",
+  "snippet": "The Meisterstück MONTBLANC HAUS LeGrand was created to mark the opening of the MONTBLANC HAUS, and draws on the Montblanc mountain as a symbol of excellence.",
+  "hl": [],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Montblanc"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "33cdf8111e910800",
+  "source": "Cult Pens: What's New",
+  "title": "Esterbrook Estie Fountain Pen Amber Tortoise With Gold Trim",
+  "link": "https://cultpens.com/products/esterbrook-estie-fountain-pen-amber-tortoise-with-gold-trim",
+  "summary": "Vendor: Esterbrook Type: Fountain Pens Price: 195.00 The Amber Tortoise Estie is a seasonal special release of Esterbrook's Estie fountain pen, with a tortoiseshell pattern in honey-amber and deep brown tones. The body is hand-turned from acrylic, so the pattern differs slightly…",
+  "image": "https://cdn.shopify.com/s/files/1/0659/6388/4787/files/EB00225-01.jpg?v=1795894664",
+  "published": "2026-12-03T08:03:06+00:00",
+  "date_kind": "published",
+  "snippet": "The Amber Tortoise Estie is a seasonal special release of Esterbrook's Estie fountain pen, with a tortoiseshell pattern in honey-amber and deep brown tones.",
+  "hl": [],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Esterbrook"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "1c3647dec41cadc0"
+ },
+ {
+  "uid": "d1e129f61d89ec65",
+  "source": "Cult Pens: What's New",
+  "title": "Wearingeul Christmas Limited Edition Ink The Night Before Christmas",
+  "link": "https://cultpens.com/products/wearingeul-christmas-limitted-edition-ink-the-night-before-christmas",
+  "summary": "Vendor: Wearingeul Type: Fountain Pen Ink Price: 21.00 The Night Before Christmas is a deep midnight teal ink with violet pearl shimmer, from Wearingeul's Colour of Literature range. It is based on the Christmas Eve story by Nikolai Gogol, in which the devil steals the moon.…",
+  "image": "https://cdn.shopify.com/s/files/1/0659/6388/4787/files/night-before-christmas-sq-01_1.jpg?v=1796226386",
+  "published": "2026-12-03T07:56:31+00:00",
+  "date_kind": "published",
+  "snippet": "Features: Limited edition Glistening ink: deep midnight teal with violet pearl shimmer Inspired by",
+  "hl": [
+   "Limited edition"
+  ],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "086cca42b1cb96a6"
+ },
+ {
+  "uid": "30c3d97f39a1f439",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Delta Limited Edition Fountain Pen - Gladiator Roma Aeterna - Yellow Gold Trim - 14K Gold Nib",
+  "link": "https://www.penboutique.com/products/delta-limited-edition-fountain-pen-gladiator-roma-aeterna-yellow-gold-trim-14k-gold-nib",
+  "summary": "Vendor: Delta Type: Fountain Price: 1188.00 Delta Fountain Pen | Limited Edition - Gladiator Roma Aeterna (14K Gold Nib, Yellow Gold Trim) Pay tribute to the courage, discipline, and immortal spirit of Ancient Rome with the Delta Limited Edition Gladiator Roma Aeterna Fountain…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Delta-Limited-Edition-Fountain-Pen-Gladiator-Roma-Aeterna-Yellow-Gold-Trim-14K-Gold-Nib-Fountain-Delta-Fine.jpg?v=1796337978",
+  "published": "2026-12-03T07:25:19+00:00",
+  "date_kind": "published",
+  "snippet": "Delta Fountain Pen | Limited Edition - Gladiator Roma Aeterna (14K Gold Nib, Yellow Gold Trim)",
+  "hl": [
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Delta"
+  ],
+  "upcoming": true
+ },
+ {
+  "uid": "9eb8af78c30b73f1",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Delta Limited Edition Fountain Pen - Gladiator Roma Aeterna - Ruthenium Trim - Stainless Steel Nib",
+  "link": "https://www.penboutique.com/products/delta-limited-edition-fountain-pen-gladiator-roma-aeterna-ruthenium-trim-stainless-steel-nib",
+  "summary": "Vendor: Delta Type: Fountain Price: 316.00 Delta Fountain Pen | Limited Edition - Gladiator Roma Aeterna (Ruthenium Trim) Pay tribute to the courage, discipline, and immortal spirit of Ancient Rome with the Delta Limited Edition Gladiator Roma Aeterna Fountain Pen in Ruthenium…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Delta-Limited-Edition-Fountain-Pen-Gladiator-Roma-Aeterna-Ruthenium-Trim-Stainless-Steel-Nib-Fountain-Delta-Extra-Fine.jpg?v=1796337976",
+  "published": "2026-12-03T06:44:41+00:00",
+  "date_kind": "published",
+  "snippet": "Delta Fountain Pen | Limited Edition - Gladiator Roma Aeterna (Ruthenium Trim)",
+  "hl": [
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Delta"
+  ],
+  "upcoming": true
+ },
+ {
   "uid": "15a2b572afe00889",
   "source": "Pen Boutique: Coming Soon",
   "title": "Delta Limited Edition Fountain Pen - Gladiator Roma Aeterna - Yellow Gold Trim - Stainless Steel Nib",
@@ -149,6 +825,29 @@
   "snippet": "A distinctive sepia brown with subtle purple undertones, Sailor Ink Studio No. 273 offers a beautifully muted yet expressive shade.",
   "hl": [],
   "first_seen": "2026-12-03T04:59:27.032138+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "c986edb790edf47c",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Ink Studio Bottled Ink No. 243 - 20mL",
+  "link": "https://goldspot.com/products/sailor-ink-studio-bottled-ink-no-243-20ml-1",
+  "summary": "Vendor: Sailor Pens Type: Bottled Ink Price: 20.00 A lovely periwinkle blue, Sailor Ink Studio No. 243 blends soft blue and subtle violet undertones, creating a delicate yet captivating shade. Its moderate shading properties add gentle variations in tone, bringing depth and…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/db611dc4-b403-4749-99ab-1a2babdf467b.jpg?v=1796294907",
+  "published": "2026-12-02T20:50:27+00:00",
+  "date_kind": "published",
+  "snippet": "A lovely periwinkle blue, Sailor Ink Studio No. 243 blends soft blue and subtle violet undertones, creating a delicate yet captivating shade.",
+  "hl": [],
+  "first_seen": "2026-12-04T05:55:53.912022+00:00",
   "tier": "release",
   "upcoming_own": false,
   "ttl_days": null,
@@ -3748,6 +4447,10 @@
    {
     "source": "Goulet: New Arrivals",
     "link": "https://www.gouletpens.com/products/esterbrook-estie-fountain-pen-amber-tortoise"
+   },
+   {
+    "source": "Cult Pens: What's New",
+    "link": "https://cultpens.com/products/esterbrook-estie-fountain-pen-amber-tortoise-with-gold-trim"
    }
   ]
  },
@@ -5727,6 +6430,10 @@
    {
     "source": "Goulet: New Arrivals",
     "link": "https://www.gouletpens.com/products/wearingeul-the-night-before-christmas-ink-sample-limited-edition"
+   },
+   {
+    "source": "Cult Pens: What's New",
+    "link": "https://cultpens.com/products/wearingeul-christmas-limitted-edition-ink-the-night-before-christmas"
    }
   ]
  },
