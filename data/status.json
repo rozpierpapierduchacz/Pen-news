@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-06T14:22:50.588681+00:00",
+ "last_run": "2026-12-07T16:57:14.600265+00:00",
  "sources": [
   {
    "source": "The Pelikan's Perch (Pelikan)",
@@ -197,7 +197,7 @@
    "source": "Google News: limited/special edition",
    "url": "https://news.google.com/rss/search?q=%22fountain+pen%22+%28%22limited+edition%22+OR+%22special+edition%22+OR+%22new+colorway%22+OR+%22new+colors%22%29+when%3A14d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "entries_in_feed": 4
+   "entries_in_feed": 5
   },
   {
    "source": "YouTube: Asvine Pen",
@@ -245,7 +245,7 @@
    "source": "Pióromaniak (PL)",
    "url": "https://www.pioromaniak.pl/",
    "ok": true,
-   "entries_in_feed": 125
+   "entries_in_feed": 122
   },
   {
    "source": "Twoje Pióro: Pelikan limitowane (PL)",
@@ -281,7 +281,7 @@
    "source": "epiora.pl (PL)",
    "url": "https://epiora.pl/",
    "ok": true,
-   "entries_in_feed": 76
+   "entries_in_feed": 78
   },
   {
    "source": "Scryba: Kaweco (PL)",
@@ -299,7 +299,7 @@
    "source": "Noteka: nowości (PL)",
    "url": "https://noteka.pl/pl/new",
    "ok": true,
-   "entries_in_feed": 133
+   "entries_in_feed": 127
   },
   {
    "source": "Noteka: marki piór (PL)",

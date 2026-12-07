@@ -1,5 +1,152 @@
 [
  {
+  "uid": "b0218b3945270849",
+  "source": "epiora.pl (PL)",
+  "title": "Pióro wieczne Lamy Al-star Dark Dusk edycja specjalna 2025",
+  "link": "https://epiora.pl/pl/p/Pioro-wieczne-Lamy-Al-star-Dark-Dusk-edycja-specjalna-2025/5581",
+  "summary": "",
+  "image": "https://epiora.pl/environment/cache/images/productGfx_14632_300_300/Pioro-wieczne-LAMY-Al-star-Dark-Dusk-edycja-specjalna-2025.webp?overlay=1",
+  "published": "2026-12-07T16:57:14.600265+00:00",
+  "date_kind": "detected",
+  "snippet": "Pióro wieczne Lamy Al-star Dark Dusk",
+  "hl": [],
+  "first_seen": "2026-12-07T16:57:14.600265+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Lamy"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "76fd14c06a23cd69",
+  "source": "epiora.pl (PL)",
+  "title": "Pióro wieczne Lamy Safari Dark Dusk edycja specjalna 2025",
+  "link": "https://epiora.pl/pl/p/Pioro-wieczne-Lamy-Safari-Dark-Dusk-edycja-specjalna-2025/5575",
+  "summary": "",
+  "image": "https://epiora.pl/environment/cache/images/productGfx_14612_300_300/Pioro-wieczne-Lamy-Safari-Dark-Dusk-edycja-specjalna-2025.webp?overlay=1",
+  "published": "2026-12-07T16:57:14.600265+00:00",
+  "date_kind": "detected",
+  "snippet": "Pióro wieczne Lamy Safari Dark Dusk edycja specjalna 2025",
+  "hl": [
+   "edycja specjalna"
+  ],
+  "first_seen": "2026-12-07T16:57:14.600265+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Lamy"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "e2f0c58ad6d0b900",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Nahvalur Nautilus Fountain Pen - 5th Anniversary (Limited Edition)",
+  "link": "https://www.penboutique.com/products/nahvalur-nautilus-fountain-pen-5th-anniversary-limited-edition",
+  "summary": "Vendor: Nahvalur Type: Fountain Price: 199.00 Nahvalur Fountain Pen | Nautilus - 5th Anniversary Limited Edition Mark five years of Nahvalur’s signature maritime silhouette with the Nahvalur Nautilus 5th Anniversary Limited Edition Fountain Pen . Returning to the ebonite roots…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Nahvalur_Nautilus_Fountain_Pen_-_5th_Anniversary_Limited_Edition.jpg?v=1796648061",
+  "published": "2026-12-07T13:51:12+00:00",
+  "date_kind": "published",
+  "snippet": "Nahvalur Fountain Pen | Nautilus - 5th Anniversary Limited Edition",
+  "hl": [
+   "Anniversary",
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-07T16:57:14.600265+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Nahvalur"
+  ],
+  "upcoming": true,
+  "dup_of": "c60f7f06533a4024"
+ },
+ {
+  "uid": "5495fb6ba6a276a4",
+  "source": "Goldspot: New Releases",
+  "title": "Edison Emerson Fountain Pen in British Racing Green Limited Edition",
+  "link": "https://goldspot.com/products/edison-emerson-fountain-pen-in-british-racing-green-limited-edition",
+  "summary": "Vendor: Edison Type: Fountain Pen Price: 199.00 Start your writing engines! Get in the driver's seat with a writing instrument that's one smooth ride. Inspired by British racing heritage and the spirit of international competition, Edison built a high-performance writing…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/a48a0a41-47ba-4b85-baa7-ff84671f2c5e.jpg?v=1796644850",
+  "published": "2026-12-06T18:03:17+00:00",
+  "date_kind": "published",
+  "snippet": "Edition: 2026 Limited Edition of 50 numbered pens, a Goldspot exclusive",
+  "hl": [
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-07T16:57:14.600265+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Goldspot: Exclusives",
+    "link": "https://goldspot.com/products/edison-emerson-fountain-pen-in-british-racing-green-limited-edition"
+   }
+  ]
+ },
+ {
+  "uid": "66bbef65c5f576db",
+  "source": "Goldspot: Exclusives",
+  "title": "Edison Emerson Fountain Pen in British Racing Green Limited Edition",
+  "link": "https://goldspot.com/products/edison-emerson-fountain-pen-in-british-racing-green-limited-edition",
+  "summary": "Vendor: Edison Type: Fountain Pen Price: 199.00 Start your writing engines! Get in the driver's seat with a writing instrument that's one smooth ride. Inspired by British racing heritage and the spirit of international competition, Edison built a high-performance writing…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/a48a0a41-47ba-4b85-baa7-ff84671f2c5e.jpg?v=1796644850",
+  "published": "2026-12-06T18:03:17+00:00",
+  "date_kind": "published",
+  "snippet": "Edition: 2026 Limited Edition of 50 numbered pens, a Goldspot exclusive",
+  "hl": [
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-07T16:57:14.600265+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "upcoming": false,
+  "dup_of": "5495fb6ba6a276a4"
+ },
+ {
+  "uid": "0dcb80124620312f",
+  "source": "The Gentleman Stationer",
+  "title": "Sunday Reading for December 6, 2026",
+  "link": "https://www.gentlemanstationer.com/blog/2026/12/6/sunday-reading-for-december-6-2026",
+  "summary": "Recap of Kobe Pen Show 2026 (via Inkredible Colors). It was great to meet the person behind the blog at Kobe this year! Also a great photographic recap of the Kobe Pen Show. Schon DSGN Lil’ Dipper - Dip Nib Review (via Pen Addict - Kimberly). Ian and his team introduced this dip…",
+  "image": "https://images.squarespace-cdn.com/content/v1/5349ba13e4b095a3fb0ba65c/ad77079a-5193-4101-9126-3ba1f2c1f793/Cafe-Cally-Spring-Rain.jpg?format=1000w",
+  "published": "2026-12-06T16:45:49+00:00",
+  "date_kind": "published",
+  "snippet": "Ian and his team introduced this dip nib at this year’s San Francisco Pen Show, and I was able to pick one up as well. I love the creativity here and will likely break mine out as we work through Inkvent/Colorvent Calendars.",
+  "hl": [
+   "introduced"
+  ],
+  "first_seen": "2026-12-07T16:57:14.600265+00:00",
+  "tier": "stock",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": false,
+  "brands": [],
+  "upcoming": false
+ },
+ {
   "uid": "0e89d340eae61794",
   "source": "Pen Boutique: New Arrivals",
   "title": "Sailor Bottled Ink - 2025 Pen Show - 20ml (North America Exclusive)",
@@ -2721,7 +2868,13 @@
    "Nahvalur"
   ],
   "enrich_tries": 9,
-  "upcoming": false
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Pen Boutique: Coming Soon",
+    "link": "https://www.penboutique.com/products/nahvalur-nautilus-fountain-pen-5th-anniversary-limited-edition"
+   }
+  ]
  },
  {
   "uid": "e5a90bbd1599c927",
@@ -18367,28 +18520,6 @@
   "release": true,
   "brands": [
    "Leonardo"
-  ],
-  "upcoming": false
- },
- {
-  "uid": "3aa6e5a87ad3ce0a",
-  "source": "Inkstable",
-  "title": "Hidden for Decades: Two Delta Classics Return From the Archives",
-  "link": "https://inkstable.com/hidden-for-decades-two-delta-classics-return-from-the-archives/",
-  "summary": "More than 20 years after their original release, two of Delta’s most sought-after limited editions have resurfaced in the most unexpected place: the brand’s own archives. During a visit to the archives, Delta founder Nino Marino discovered a handful of brand-new pieces that had…",
-  "image": "https://i0.wp.com/inkstable.com/wp-content/uploads/2026/08/delta_LF-1.jpg?fit=1024%2C683&amp;ssl=1",
-  "published": "2026-08-09T08:52:25+00:00",
-  "first_seen": "2026-10-18T05:37:54.493380+00:00",
-  "tier": "release",
-  "release": true,
-  "brands": [],
-  "retailer_src": false,
-  "enrich_tries": 9,
-  "snippet": "The rediscovered collection consists of two Delta limited editions from different eras of the brand’s history: the Delta Colosseum Demonstrator, originally launched in 1998, and the Delta Peace, introduced in 2006.",
-  "hl": [
-   "limited editions",
-   "launched",
-   "introduced"
   ],
   "upcoming": false
  }
