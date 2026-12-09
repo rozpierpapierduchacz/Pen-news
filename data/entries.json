@@ -1,5 +1,904 @@
 [
  {
+  "uid": "9e30b39b98729729",
+  "source": "Stilo e Stile (limited edition)",
+  "title": "Sailor x Plus Professional Gear Fountain Pen Mizutama 20th Anniversary",
+  "link": "https://www.stiloestile.com/en/fountain-pens/special-limited-edition/sailor-x-plus-professional-gear-fountain-pen-mizutama-20th-anniversary",
+  "summary": "",
+  "image": "https://www.stiloestile.com/72089-large_default/sailor-x-plus-professional-gear-fountain-pen-mizutama-20th-anniversary.jpg",
+  "published": "2026-12-09T18:56:02.411135+00:00",
+  "date_kind": "detected",
+  "snippet": "The Sailor x Plus Professional Gear Mizutama 20th Anniversary is a limited edition set celebrating the twentieth anniversary of the beloved Japanese illustrator mizutama, known for her charming characters, gentle expressions, and distinctive ability to capture the joy of everyday life.",
+  "hl": [
+   "Anniversary",
+   "limited edition"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "dcc1f09104a670ad"
+ },
+ {
+  "uid": "cf4044653083a4d6",
+  "source": "Stilo e Stile (limited edition)",
+  "title": "Sailor Professional Gear Patisserie Fountain Pen Pavlova",
+  "link": "https://www.stiloestile.com/en/fountain-pens/special-limited-edition/sailor-professional-gear-patisserie-fountain-pen-pavlova",
+  "summary": "",
+  "image": "https://www.stiloestile.com/71941-large_default/sailor-professional-gear-patisserie-fountain-pen-pavlova.jpg",
+  "published": "2026-12-09T18:56:02.411135+00:00",
+  "date_kind": "detected",
+  "snippet": "Sailor Professional Gear Patisserie Pavlova is a limited edition fountain pen featuring a stainless steel nib and a refined gradient barrel.",
+  "hl": [
+   "limited edition"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "4afb2abe97fc199c",
+  "source": "Stilo e Stile (limited edition)",
+  "title": "Sailor Professional Gear Patisserie Fountain Pen Macaron",
+  "link": "https://www.stiloestile.com/en/fountain-pens/special-limited-edition/sailor-professional-gear-patisserie-fountain-pen-macaron",
+  "summary": "",
+  "image": "https://www.stiloestile.com/71950-large_default/sailor-professional-gear-patisserie-fountain-pen-macaron.jpg",
+  "published": "2026-12-09T18:56:02.411135+00:00",
+  "date_kind": "detected",
+  "snippet": "The delicate green shades of a pistachio macaron inspire the Sailor Professional Gear Patisserie Macaron, a limited edition fountain pen featuring a stainless steel nib and a refined gradient barrel.",
+  "hl": [
+   "limited edition"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "cfeb81029e4a72f9",
+  "source": "Goulet: New Arrivals",
+  "title": "Conklin Endura Fusion Fountain Pen - Abalone/Wood (Limited Edition)",
+  "link": "https://www.gouletpens.com/products/conklin-endura-fusion-fountain-pen-abalone-wood-limited-edition",
+  "summary": "Vendor: Conklin Type: Fountain Pens Price: 132.00 This limited edition Conklin Endura fountain pen is made with real abalone shell, covered in a clear round resin, alternating with bands of wood, and is complemented by rose gold trim. The cap screws to open/close and screws on…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/ConklinEndura-AbaloneWood-stock-5.jpg?v=1769197481",
+  "published": "2026-12-09T15:34:23+00:00",
+  "date_kind": "published",
+  "snippet": "This limited edition Conklin Endura fountain pen is made with real abalone shell, covered in a clear round resin, alternating with bands of wood, and is complemented by rose gold trim.",
+  "hl": [
+   "limited edition"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Conklin"
+  ],
+  "upcoming": false
+ },
+ {
+  "uid": "bbeedbbed6cb1e22",
+  "source": "Goulet: New Arrivals",
+  "title": "Visconti Mythos Piazza Fountain Pen - Santa Croce",
+  "link": "https://www.gouletpens.com/products/visconti-mythos-piazza-fountain-pen-santa-croce",
+  "summary": "Vendor: Visconti Type: Fountain Pens Price: 223.20 Introducing the Visconti Mythos Piazza Collection. Inspired by the timeless beauty of Florence, this new US exclusive collection brings the spirit of Italy’s celebrated piazzas to the art of writing. Each pen features a…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/ViscontiMythosSantaCroceStock-1.jpg?v=1796670629",
+  "published": "2026-12-09T15:34:04+00:00",
+  "date_kind": "published",
+  "snippet": "Introducing the Visconti Mythos Piazza Collection. Inspired by the timeless beauty of Florence, this new US exclusive collection brings the spirit of Italy’s celebrated piazzas to the art of writing.",
+  "hl": [
+   "Introducing"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Visconti"
+  ],
+  "upcoming": false,
+  "dup_of": "0b361327e373e6cd"
+ },
+ {
+  "uid": "3dbb8d0cbbb5345d",
+  "source": "Goulet: New Arrivals",
+  "title": "Visconti Mythos Piazza Fountain Pen - San Firenze",
+  "link": "https://www.gouletpens.com/products/visconti-mythos-piazza-fountain-pen-san-firenze",
+  "summary": "Vendor: Visconti Type: Fountain Pens Price: 223.20 Introducing the Visconti Mythos Piazza Collection. Inspired by the timeless beauty of Florence, this new US exclusive collection brings the spirit of Italy’s celebrated piazzas to the art of writing. Each pen features a…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/ViscontiMythosSanFirenzeStock-1.jpg?v=1796660805",
+  "published": "2026-12-09T15:34:04+00:00",
+  "date_kind": "published",
+  "snippet": "Introducing the Visconti Mythos Piazza Collection. Inspired by the timeless beauty of Florence, this new US exclusive collection brings the spirit of Italy’s celebrated piazzas to the art of writing.",
+  "hl": [
+   "Introducing"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Visconti"
+  ],
+  "upcoming": false,
+  "dup_of": "12476940a6d39dc5"
+ },
+ {
+  "uid": "79857a8f537d5793",
+  "source": "Goulet: Coming Soon",
+  "title": "BENU Talisman Fountain Pen - Paraiba",
+  "link": "https://www.gouletpens.com/products/benu-talisman-fountain-pen-paraiba",
+  "summary": "Vendor: BENU Type: Fountain Pens Price: 182.00 BENU introduces Paraiba, a new addition to the Talisman Collection, inspired by the striking beauty of Paraiba tourmaline. Known for its vivid electric blue and turquoise colors, Paraiba is one of the most distinctive varieties of…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/BENUTalismanParaibastock-7.jpg?v=1796745615",
+  "published": "2026-12-09T15:29:21+00:00",
+  "date_kind": "published",
+  "snippet": "BENU introduces Paraiba, a new addition to the Talisman Collection, inspired by the striking beauty of Paraiba tourmaline.",
+  "hl": [
+   "introduces"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Benu"
+  ],
+  "upcoming": true,
+  "dup_of": "91149d9c28bdc1fc"
+ },
+ {
+  "uid": "bd71944bdcc85603",
+  "source": "Goldspot: New Releases",
+  "title": "Platinum 3776 Century Standard Fountain Pen in Travia with FLAF Nib - 14K Gold",
+  "link": "https://goldspot.com/products/platinum-3776-century-standard-fountain-pen-in-travia-with-flaf-nib-14k-gold",
+  "summary": "Vendor: Platinum Pens Type: Fountain Pen Price: 750.00 The Platinum #3776 Century Travia marks the next evolution in a legendary lineage of fine writing instruments. Taking its name from a combination of “Tradition” and the Latin word “Via” (meaning path), the Travia builds upon…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/f2a016a4-6436-4c17-ad1b-14e3144549cc.png?v=1796757928",
+  "published": "2026-12-09T12:49:50+00:00",
+  "date_kind": "published",
+  "snippet": "The Travia introduces a flat-top, long-body silhouette that strategically integrates a metal balancer into the center of the barrel and metal components within the grip section.",
+  "hl": [
+   "introduces"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Platinum"
+  ],
+  "upcoming": false,
+  "dup_of": "4a1143164f38a3c0"
+ },
+ {
+  "uid": "18cba68fc0b848ca",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Visconti Limited Edition Fountain Pen - Hammurabi",
+  "link": "https://www.penboutique.com/products/visconti-limited-edition-fountain-pen-hammurabi",
+  "summary": "Vendor: Visconti Pens Type: Fountain Price: 5196.00 Visconti Fountain Pen | Limited Edition - Hammurabi Trace written law back to ancient Babylon with the Visconti Limited Edition Hammurabi Fountain Pen , part of the Ancient Writing series and numbered to 88 pieces .…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Visconti-Limited-Edition-Fountain-Pen-Hammurabi-Fountain-Visconti-Pens-Extra-Fine.jpg?v=1796769980",
+  "published": "2026-12-09T00:40:16+00:00",
+  "date_kind": "published",
+  "snippet": "Visconti Fountain Pen | Limited Edition - Hammurabi",
+  "hl": [
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Visconti"
+  ],
+  "upcoming": true
+ },
+ {
+  "uid": "f08cc9058bcdc969",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Wearingeul Christmas 2026 Limited Edition Ink Bottle - The Night Before Christmas - 30ml",
+  "link": "https://www.penboutique.com/products/wearingeul-the-night-before-christmas-ink-30ml",
+  "summary": "Vendor: Wearingeul Type: Refill - Bottled Ink Price: 28.00 Capture the Magic of Christmas in Every Drop Celebrate the wonder of the festive season with Wearingeul The Night Before Christmas – Christmas 2026 Limited Edition Fountain Pen Ink (30ml) . Inspired by Nikolai Gogol’s…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Wearingeul-Christmas-2026-Limited-Edition-Ink-Bottle-The-Night-Before-Christmas-30ml-Refill-Bottled-Ink-Wearingeul.png?v=1794264377",
+  "published": "2026-12-08T21:59:32+00:00",
+  "date_kind": "published",
+  "snippet": "Celebrate the wonder of the festive season with Wearingeul The Night Before Christmas – Christmas 2026 Limited Edition Fountain Pen Ink (30ml) .",
+  "hl": [
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "upcoming": false,
+  "dup_of": "086cca42b1cb96a6"
+ },
+ {
+  "uid": "fa6c83f5c4408d8b",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Lennon Tool Bar 2026 Winter Tonics in Taiwan Ink Bottle – Vol. 5: Longevity Greens(長年菜) – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-2026-winter-tonics-in-taiwan-ink-bottle-vol-5-longevity-greens%E9%95%B7%E5%B9%B4%E8%8F%9C-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 22.00 A Taste of Tradition, A Wish for a Long Life. Inspired by 長年菜 (Longevity Greens), a traditional Taiwanese New Year dish symbolizing long life and prosperity, Lennon Tool Bar's 2026 Winter Tonics in Taiwan – Vol. 5…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Lennon-Tool-Bar-2026-Winter-Tonics-in-Taiwan-Ink-Bottle-Vol_-5-Longevity-GreensChang-Nian-Cai-30ml-Refill-Bottled-Ink-Lennon-Tool-Bar.jpg?v=1796683587",
+  "published": "2026-12-08T20:27:03+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": true,
+  "dup_of": "5dd883f330e56624"
+ },
+ {
+  "uid": "32d9d80b2cb3e3fe",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Lennon Tool Bar 2026 Winter Tonics in Taiwan Ink Bottle – Vol. 5: Lunar Pomfret (乾煎鯧魚) – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-2026-winter-ink-bottle-%E4%B9%BE%E7%85%8E%E9%AF%A7%E9%AD%9Alunar-pomfret-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 22.00 A Taste of Tradition, A Stroke of Fortune. Celebrate the warmth of Taiwanese Lunar New Year traditions with Lennon Tool Bar Winter Tonics in Taiwan Vol. 5 – Lunar Pomfret (乾煎鯧魚). Inspired by a beloved festive dish,…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Lennon-Tool-Bar-2026-Winter-Tonics-in-Taiwan-Ink-Bottle-Vol_-5-Lunar-Pomfret-Gan-Jian-Chang-Yu-30ml-Refill-Bottled-Ink-Lennon-Tool-Bar.jpg?v=1796424395",
+  "published": "2026-12-08T20:27:01+00:00",
+  "date_kind": "published",
+  "snippet": "Inspired by a beloved festive dish, this special edition ink brings a story of prosperity, abundance, and good fortune to your writing desk.",
+  "hl": [
+   "special edition"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "upcoming": true,
+  "dup_of": "5dd883f330e56624"
+ },
+ {
+  "uid": "92ae6e9ff16b6c6a",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Lennon Tool Bar 2026 Winter Tonics in Taiwan Ink Bottle – Vol. 5: Mullet Roe (烏魚子) – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-2026-winter-tonics-in-taiwan-ink-bottle-vol-5-mullet-roe-%E7%83%8F%E9%AD%9A%E5%AD%90-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 22.00 A Taste of Tradition, A Season of Prosperity. Celebrate the warmth of Taiwanese Lunar New Year traditions with the Lennon Tool Bar 2026 Winter Tonics in Taiwan Vol. 5 – Mullet Roe (烏魚子) Ink. Inspired by Mullet Roe ,…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Lennon-Tool-Bar-2026-Winter-Tonics-in-Taiwan-Ink-Bottle-Vol_-5-Mullet-Roe-Wu-Yu-Zi-30ml-Refill-Bottled-Ink-Lennon-Tool-Bar.jpg?v=1796424386",
+  "published": "2026-12-08T20:26:58+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": true,
+  "dup_of": "5dd883f330e56624"
+ },
+ {
+  "uid": "c48dbbf7b307a442",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Lennon Tool Bar 2025 Winter Ink Bottle – 熱紅酒 Mulled Wine – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-2025-winter-ink-bottle-%E7%86%B1%E7%B4%85%E9%85%92-mulled-wine-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 22.00 A Toast to Winter, Written in Deep Red. Bring the cozy spirit of winter to your writing with Lennon Tool Bar's 2025 Winter Ink – Mulled Wine (熱紅酒). Inspired by the comforting tradition of mulled wine, this…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/d3fc71bf-2683-4b9e-b245-a4b2557ce514.jpg?v=1796826231",
+  "published": "2026-12-08T20:26:55+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "2fc86693f0cc2da7"
+ },
+ {
+  "uid": "3d43cb11662f1762",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Lennon Tool Bar 2025 Winter Ink Bottle – 剝皮辣椒 Peeled Chili Pepper – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-2025-winter-ink-bottle-%E5%89%9D%E7%9A%AE%E8%BE%A3%E6%A4%92-peeled-chili-pepper-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 22.00 A Gentle Heat of Taiwanese Winter, Captured in Deep Green. Inspired by a comforting Taiwanese winter delicacy, Lennon Tool Bar's Peeled Chili Pepper ink brings a distinctive culinary story to your writing…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/956e6820-753c-4e8f-b1ba-f63920f4683b.jpg?v=1796826423",
+  "published": "2026-12-08T20:26:52+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "2b163bd8eceb4c2d",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Lennon Tool Bar 2025 Winter Ink Bottle – 南瓜濃湯 Pumpkin Soup – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-2025-winter-ink-bottle-pumpkin-soup-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 22.00 A little warmth in every written line. Bring a touch of winter warmth to your writing with Lennon Tool Bar's 2025 Winter Ink Collection – Pumpkin Soup. Inspired by the comforting appeal of a bowl of creamy pumpkin…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Lennon-Tool-Bar-2025-Winter-Ink-Bottle-Nan-Gua-Nong-Tang-Pumpkin-Soup-30ml-Refill-Bottled-Ink-Lennon-Tool-Bar.jpg?v=1796337980",
+  "published": "2026-12-08T20:26:50+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "2fc86693f0cc2da7"
+ },
+ {
+  "uid": "b64447a7a00b57de",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Lennon Tool Bar Ink Bottle – Indigo Color - 熨斗目花 Yundoumuhua – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-ink-bottle-indigo-color-%E7%86%A8%E6%96%97%E7%9B%AE%E8%8A%B1-yundoumuhua-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 22.00 A Quiet Blue, With Stories Between the Lines. Inspired by the understated beauty of traditional indigo-dyed textiles, Lennon Tool Bar Yundoumuhua brings a muted blue-gray character to your writing. Part of the…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Lennon_Tool_Bar_Ink_Bottle_Indigo_Color_-_Yundoumuhua_30ml.png?v=1792591847",
+  "published": "2026-12-08T20:26:47+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "cd26963e52f23b2e",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Lennon Tool Bar Ink Bottle – Indigo Color - 淺蔥 Qiancong – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-ink-bottle-indigo-color-%E6%B7%BA%E8%94%A5-qiancong-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 22.00 A soft blue-green whisper of indigo tradition. Bring a subtle wash of blue-green to your writing with Lennon Tool Bar Indigo Qiancong. Part of the Indigo Color Series, this dye-based fountain pen ink draws its…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Lennon-Tool-Bar-Ink-Bottle-Indigo-Color-Qian-Cong-Qiancong-30ml-Refill-Bottled-Ink-Lennon-Tool-Bar.png?v=1789426013",
+  "published": "2026-12-08T20:26:44+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "03b180809ce8d8ff",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Lennon Tool Bar Ink Bottle – Indigo Color - 鐵紺 Tiegan – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-ink-bottle-indigo-color-%E9%90%B5%E7%B4%BA-tiegan-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 22.00 Indigo in its freshly dyed form. Lennon Tool Bar 鐵紺 Tetsukon captures an early stage of traditional indigo dyeing in a rich, deep blue ink. Part of the Indigo Color Series, Tetsukon reflects the color associated…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Lennon-Tool-Bar-Ink-Bottle-Indigo-Color-Tie-Gan-Tiegan-30ml-Refill-Bottled-Ink-Lennon-Tool-Bar.png?v=1789426011",
+  "published": "2026-12-08T20:26:41+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "ccc3f123cfbd3c10",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Lennon Tool Bar Ink Bottle – Indigo Color - 紺藍 Ganlan – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-ink-bottle-indigo-color-%E7%B4%BA%E8%97%8D-ganlan-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 22.00 A deep indigo with a touch of character. Inspired by the traditional art of indigo dyeing, Lennon Tool Bar's 紺藍 Ganlan , also known as Kon-Ai , brings a rich, dark blue tone to your fountain pen collection. Its…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Lennon-Tool-Bar-Ink-Bottle-Indigo-Color-Gan-Lan-Ganlan-30ml-Refill-Bottled-Ink-Lennon-Tool-Bar.png?v=1789426010",
+  "published": "2026-12-08T20:26:38+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "22345f1f6c53724f",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Lennon Tool Bar Ink Bottle – Indigo Color - 納戶 Nahu – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-ink-bottle-indigo-color-%E7%B4%8D%E6%88%B6-nahu-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 22.00 A classic indigo blue with a story rooted in traditional color. Bring a touch of traditional indigo inspiration to your everyday writing with Lennon Tool Bar Indigo Nahu. Part of the brand’s Indigo Color Series,…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Lennon-Tool-Bar-Ink-Bottle-Indigo-Color-Na-Hu-Nahu-30ml-Refill-Bottled-Ink-Lennon-Tool-Bar.png?v=1789426008",
+  "published": "2026-12-08T20:26:35+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "c58a0a704289770d",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Lennon Tool Bar Ink Bottle – Indigo Color - 水色Shuise – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-ink-bottle-indigo-color-%E6%B0%B4%E8%89%B2shuise-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 22.00 A quiet blue with the clarity of water. Bring a calm, water-inspired tone to your writing with Lennon Tool Bar Shuise, a light and translucent blue from the Indigo Color Series . Inspired by the visual tradition of…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Lennon-Tool-Bar-Ink-Bottle-Indigo-Color-Shui-Se-Shuise-30ml-Refill-Bottled-Ink-Lennon-Tool-Bar.png?v=1789426007",
+  "published": "2026-12-08T20:26:33+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "e65421888c479bc4"
+ },
+ {
+  "uid": "69200a202c189a91",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Lennon Tool Bar Ink Bottle – Formosa Color - 合歡藍 Hehuan Blue – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-ink-bottle-formosa-color-%E5%90%88%E6%AD%A1%E8%97%8D-hehuan-blue-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 22.00 A cool Taiwanese blue, bottled for your next page. Inspired by Taiwan's rich tradition of color and place, Lennon Tool Bar Hehuan Blue (合歡藍) brings a distinctive blue to your fountain pen collection. Part of the…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Lennon-Tool-Bar-Ink-Bottle-Formosa-Color-He-Huan-Lan-Hehuan-Blue-30ml-Refill-Bottled-Ink-Lennon-Tool-Bar.png?v=1789426005",
+  "published": "2026-12-08T20:26:30+00:00",
+  "date_kind": "published",
+  "snippet": "30ml Bottle: A convenient size for regular writing, journaling, and sampling a new ink color.",
+  "hl": [
+   "new ink"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "upcoming": false
+ },
+ {
+  "uid": "6aac7c8717124adf",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Lennon Tool Bar Ink Bottle – Formosa Color - 滬尾 Hobe – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-ink-bottle-formosa-color-%E6%BB%AC%E5%B0%BE-hobe-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 22.00 A classic Taiwanese blue, bottled for modern writing. Lennon Tool Bar's Hobe (滬尾) Ink draws inspiration from Taiwan's historic indigo-dyeing tradition and presents that heritage as a distinctive fountain pen ink.…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Lennon-Tool-Bar-Ink-Bottle-Formosa-Color-Hu-Wei-Hobe-30ml-Refill-Bottled-Ink-Lennon-Tool-Bar.png?v=1789426004",
+  "published": "2026-12-08T20:26:27+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "7ab257d3272789b4",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Lennon Tool Bar Ink Bottle – Formosa Color - 水沙連 Shuishalian – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-ink-bottle-%E6%B0%B4%E6%B2%99%E9%80%A3-shuishalian-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 22.00 A quiet blue inspired by the waters of Taiwan. Lennon Tool Bar Shuishalian (水沙連) is a soft, atmospheric blue with a subtle teal character, inspired by the natural beauty associated with Sun Moon Lake and its…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Lennon-Tool-Bar-Ink-Bottle-Formosa-Color-Shui-Sha-Lian-Shuishalian-30ml-Refill-Bottled-Ink-Lennon-Tool-Bar.png?v=1789426002",
+  "published": "2026-12-08T20:26:24+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "0eee55905b974d7c",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Lennon Tool Bar Ink Bottle – The Poetry of Light – 活漿Huo Jiang – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-ink-bottle-the-poetry-of-light-%E6%B4%BB%E6%BC%BFhuo-jiang-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 25.00 A warm ember of color, touched with golden light. Lennon Tool Bar’s Huo Jiang 活漿 brings a warm burnt-orange hue to the page, accented by a delicate gold shimmer . Part of The Poetry of Light collection, the ink…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Lennon-Tool-Bar-Ink-Bottle-The-Poetry-of-Light-Huo-Jiang-Huo-Jiang-30ml-Refill-Bottled-Ink-Lennon-Tool-Bar.png?v=1789425992",
+  "published": "2026-12-08T20:25:58+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "84e1f661f41bfacc",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Lennon Tool Bar Ink Bottle – The Poetry of Light – 夜染Yen Ran – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-ink-bottle-the-poetry-of-light-%E5%A4%9C%E6%9F%93yen-ran-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 25.00 A midnight blue-purple touched with a glimmer of gold. Step into the quiet atmosphere of The Poetry of Light Collection with Yen Ran (夜染) , a royal blue-purple fountain pen ink accented by delicate gold shimmer.…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Lennon-Tool-Bar-Ink-Bottle-The-Poetry-of-Light-Ye-Ran-Yen-Ran-30ml-Refill-Bottled-Ink-Lennon-Tool-Bar.png?v=1789425990",
+  "published": "2026-12-08T20:25:55+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "c005bd3e022e8bbf",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Lennon Tool Bar Ink Bottle – The Poetry of Light – 螢縹Ying Piao – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-ink-bottle-the-poetry-of-light-%E8%9E%A2%E7%B8%B9ying-piao-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 25.00 A quiet teal glow, touched with shimmer. Bring a subtle sense of light to the page with Ying Piao 螢縹 from Lennon Tool Bar's The Poetry of Light collection. This 30ml dye-based shimmering ink combines a blue-green…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Lennon-Tool-Bar-Ink-Bottle-The-Poetry-of-Light-Ying-Piao-Ying-Piao-30ml-Refill-Bottled-Ink-Lennon-Tool-Bar.png?v=1789425989",
+  "published": "2026-12-08T20:25:52+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "faeffd053e594ee3",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Lennon Tool Bar Ink Bottle – The Poetry of Light – 爍夜Shuo Ye – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-ink-bottle-the-poetry-of-light-%E7%88%8D%E5%A4%9Cshuo-ye-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 25.00 About Lennon Tool Bar Founded in Tamsui, Taiwan, in 2014, Lennon Tool Bar began with an interest in traditional indigo dyeing and later expanded into fountain pen inks that explore color, atmosphere, and Taiwanese…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Lennon-Tool-Bar-Ink-Bottle-The-Poetry-of-Light-Shuo-Ye-Shuo-Ye-30ml-Refill-Bottled-Ink-Lennon-Tool-Bar.png?v=1789425987",
+  "published": "2026-12-08T20:25:50+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "86e8fc06df5360c2",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Lennon Tool Bar Ink Bottle – The Poetry of Light – 絮Xu – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-ink-bottle-the-poetry-of-light-%E7%B5%AExu-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 25.00 A Soft Glow, Suspended in Ink. Let your writing catch the last glow of day with Lennon Tool Bar The Poetry of Light – 絮 Xu . This 30ml shimmering ink blends a warm sunset-inspired pink-orange tone with delicate…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Lennon-Tool-Bar-Ink-Bottle-The-Poetry-of-Light-Xu-Xu-30ml-Refill-Bottled-Ink-Lennon-Tool-Bar.png?v=1789425985",
+  "published": "2026-12-08T20:25:46+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "42d155e88863f0ae",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Lennon Tool Bar Ink Bottle – The Poetry of Light – 蔥蔥Cong Cong – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-ink-bottle-the-poetry-of-light-%E8%94%A5%E8%94%A5cong-cong-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 25.00 A little midsummer sunlight, captured in green and shimmer. Bring a touch of summer greenery to the page with Lennon Tool Bar The Poetry of Light – 蔥蔥 Cong Cong . This shimmering ink pairs a vivid leafy green with…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Lennon-Tool-Bar-Ink-Bottle-The-Poetry-of-Light-Cong-Cong-Cong-Cong-30ml-Refill-Bottled-Ink-Lennon-Tool-Bar.png?v=1789425983",
+  "published": "2026-12-08T20:25:44+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "af280a15d6757099",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Lennon Tool Bar Ink Bottle – Guardian Beasts Vol. 4 – 鬼針草 Bidens Pilosa – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-ink-bottle-guardian-beasts-vol-4-%E9%AC%BC%E9%87%9D%E8%8D%89-bidens-pilosa-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 22.00 A deep black ink inspired by Bidens pilosa and the untamed beauty of early spring. Lennon Tool Bar Guardian Beasts Vol. 4 – Bidens Pilosa 鬼針草 is a true black dye ink created for everyday fountain pen writing. Part…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/LennonToolBarInkBottle_GuardianBeastsVol.4_BidensPilosa_30ml.png?v=1789533131",
+  "published": "2026-12-08T20:25:41+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "54006922f3bad353"
+ },
+ {
+  "uid": "bb54cf605be63a33",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Lennon Tool Bar Ink Bottle – Guardian Beasts Vol. 3 – Qian Li Yan 千里眼 – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-ink-bottle-%E5%8D%83%E9%87%8C%E7%9C%BC-qian-li-yan-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 22.00 A Watchful Color for Every Page \"The Story Behind the Color\" Qian Li Yan, known as the Thousand-Mile Eye , is represented as a watchful guardian capable of seeing far beyond the ordinary. Lennon Tool Bar's…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Lennon-Tool-Bar-Ink-Bottle-Guardian-Beasts-Vol_-3-Qian-Li-Yan-Qian-Li-Yan-30ml-Refill-Bottled-Ink-Lennon-Tool-Bar.png?v=1788907595",
+  "published": "2026-12-08T20:25:37+00:00",
+  "date_kind": "published",
+  "snippet": "Compact 30 ml Bottle: A practical size for adding a distinctive new color to your ink collection.",
+  "hl": [
+   "new color"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "upcoming": false,
+  "dup_of": "54006922f3bad353"
+ },
+ {
+  "uid": "de628e94c4366fe6",
+  "source": "Goldspot: New Releases",
+  "title": "Jacques Herbin Bottled Ink in Solaris Set of 5 - 15mL",
+  "link": "https://goldspot.com/products/j-herbin-bottled-ink-in-solaris-set-of-5-15ml",
+  "summary": "Vendor: J. Herbin Type: Bottled Ink Price: 75.95 The Jacques Herbin Essentials Solaris Set brings together a vibrant selection of five distinctive ink colours from the Encres Essentielles collection. Featuring four bright and expressive shades balanced by the rich, deep black of…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/fb7e6243-ffbf-472b-9b59-877a9a5fce52.png?v=1796758749",
+  "published": "2026-12-08T19:40:53+00:00",
+  "date_kind": "published",
+  "snippet": "The Jacques Herbin Essentials Solaris Set brings together a vibrant selection of five distinctive ink colours from the Encres Essentielles collection.",
+  "hl": [],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "ee223d09dd22ffa3",
+  "source": "Goldspot: New Releases",
+  "title": "Jacques Herbin Bottled Ink in Luna Set of 5 - 15mL",
+  "link": "https://goldspot.com/products/j-herbin-bottled-ink-in-luna-set-of-5-15ml",
+  "summary": "Vendor: J. Herbin Type: Bottled Ink Price: 76.40 The Jacques Herbin Essentials collection features a beautiful range of rich, vibrant inks made using natural dyes. The Luna Set brings together five distinctive shades in soft, moody tones, ranging from deep midnight blue and…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/acd89542-2aa7-4ba8-8816-b057c7e860a5.png?v=1796758485",
+  "published": "2026-12-08T19:37:07+00:00",
+  "date_kind": "published",
+  "snippet": "The Jacques Herbin Essentials collection features a beautiful range of rich, vibrant inks made using natural dyes. The Luna Set brings together five distinctive shades in soft, moody tones, ranging from deep midnight blue and swell grey to warm umber and Baltic amber.",
+  "hl": [],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "801ae7fef4ae984d",
+  "source": "Goulet: New Arrivals",
+  "title": "Delta Gladiator Fountain Pen - Red/Black (Limited Edition)",
+  "link": "https://www.gouletpens.com/products/delta-gladiator-fountain-pen-red-black-limited-edition",
+  "summary": "Vendor: Delta Type: Fountain Pens Price: 316.00 A new creation by Delta, entirely handcrafted in Italy, in Naples, at the MAIORA workshops, where master craftsmanship meets exceptional design and an enduring passion for the art of writing. To bring this collection to life, Delta…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/DELTAGLADIATORRUTHENIUMstock-2.jpg?v=1787838575",
+  "published": "2026-12-08T18:26:20+00:00",
+  "date_kind": "published",
+  "snippet": "Each limited edition pen is handmade in Naples, Italy.",
+  "hl": [
+   "limited edition"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Delta"
+  ],
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Goulet: Limited & Special Edition",
+    "link": "https://www.gouletpens.com/products/delta-gladiator-fountain-pen-red-black-limited-edition"
+   }
+  ]
+ },
+ {
+  "uid": "4763d286d2375781",
+  "source": "Goulet: Limited & Special Edition",
+  "title": "Delta Gladiator Fountain Pen - Red/Black (Limited Edition)",
+  "link": "https://www.gouletpens.com/products/delta-gladiator-fountain-pen-red-black-limited-edition",
+  "summary": "Vendor: Delta Type: Fountain Pens Price: 316.00 A new creation by Delta, entirely handcrafted in Italy, in Naples, at the MAIORA workshops, where master craftsmanship meets exceptional design and an enduring passion for the art of writing. To bring this collection to life, Delta…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/DELTAGLADIATORRUTHENIUMstock-2.jpg?v=1787838575",
+  "published": "2026-12-08T18:26:20+00:00",
+  "date_kind": "published",
+  "snippet": "Each limited edition pen is handmade in Naples, Italy.",
+  "hl": [
+   "limited edition"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Delta"
+  ],
+  "upcoming": false,
+  "dup_of": "801ae7fef4ae984d"
+ },
+ {
   "uid": "a25dad9af14404ec",
   "source": "Stilo e Stile (limited edition)",
   "title": "Sailor King of Pen Ebanite Fountain Pen Ripple Kin no Kaze Limited Edition",
@@ -145,7 +1044,13 @@
   "retailer_src": true,
   "release": true,
   "brands": [],
-  "upcoming": true
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Pen Boutique: New Arrivals",
+    "link": "https://www.penboutique.com/products/lennon-tool-bar-ink-bottle-%E5%8D%83%E9%87%8C%E7%9C%BC-qian-li-yan-30ml"
+   }
+  ]
  },
  {
   "uid": "b0198d9711784451",
@@ -167,7 +1072,31 @@
   "retailer_src": true,
   "release": true,
   "brands": [],
-  "upcoming": true
+  "upcoming": true,
+  "dup_of": "e65421888c479bc4"
+ },
+ {
+  "uid": "165a1bd4dcc7244a",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Lennon Tool Bar 2025 Autumn Ink Bottle – 綠島 Green Island – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-2025-autumn-ink-bottle-%E7%B6%A0%E5%B3%B6-green-island-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 22.00 An Island of Green, Captured in Every Drop. Inspired by the tropical beauty of Green Island, Taiwan, the Lennon Tool Bar 2025 Autumn Ink – Green Island brings a touch of island scenery to your writing desk. Its…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Lennon-Tool-Bar-2025-Autumn-Ink-Bottle-Lu-Dao-Green-Island-30ml-Refill-Bottled-Ink-Lennon-Tool-Bar.jpg?v=1796761147",
+  "published": "2026-12-08T15:53:16+00:00",
+  "date_kind": "published",
+  "snippet": "An Island of Green, Captured in Every Drop.",
+  "hl": [
+   "Drop"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "upcoming": false,
+  "dup_of": "e65421888c479bc4"
  },
  {
   "uid": "4fe073b45bfdad7f",
@@ -189,7 +1118,31 @@
   "retailer_src": true,
   "release": true,
   "brands": [],
-  "upcoming": true
+  "upcoming": true,
+  "dup_of": "e65421888c479bc4"
+ },
+ {
+  "uid": "86e04ecff98a53d9",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Lennon Tool Bar 2025 Autumn Ink Bottle – 蘭嶼 Orchid Island – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-2025-autumn-ink-bottle-%E8%98%AD%E5%B6%BC-orchid-island-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 22.00 Take a little journey to Orchid Island, one drop of red at a time. Inspired by the captivating landscapes and cultural heritage of Orchid Island (Lanyu), Taiwan, the Lennon Tool Bar 2025 Autumn Ink – 蘭嶼 Orchid…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Lennon-Tool-Bar-2025-Autumn-Ink-Bottle-Lan-Yu-Orchid-Island-30ml-Refill-Bottled-Ink-Lennon-Tool-Bar.jpg?v=1796683600",
+  "published": "2026-12-08T15:53:13+00:00",
+  "date_kind": "published",
+  "snippet": "Take a little journey to Orchid Island, one drop of red at a time.",
+  "hl": [
+   "drop"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "upcoming": false,
+  "dup_of": "e65421888c479bc4"
  },
  {
   "uid": "ef59f004e3abc913",
@@ -213,7 +1166,33 @@
   "release": true,
   "brands": [],
   "enrich_tries": 9,
-  "upcoming": true
+  "upcoming": true,
+  "dup_of": "e65421888c479bc4"
+ },
+ {
+  "uid": "80fcdaaa39c7c4b2",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Lennon Tool Bar 2025 Autumn Ink Bottle – 小琉球 Liuqiu – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-2025-autumn-ink-bottle-%E5%B0%8F%E7%90%89%E7%90%83-liuqiu-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 22.00 Let the Colours of the Ocean Find Their Way to Your Page. Inspired by the beautiful island of Liuqiu in Taiwan, Lennon Tool Bar 小琉球 Liuqiu captures the captivating blue of its surrounding waters. From sunlit ocean…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Lennon-Tool-Bar-2025-Autumn-Ink-Bottle-Xiao-Liu-Qiu-Liuqiu-30ml-Refill-Bottled-Ink-Lennon-Tool-Bar.jpg?v=1796761148",
+  "published": "2026-12-08T15:53:11+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "e65421888c479bc4"
  },
  {
   "uid": "e65421888c479bc4",
@@ -237,7 +1216,38 @@
   "release": true,
   "brands": [],
   "enrich_tries": 9,
-  "upcoming": true
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Pen Boutique: New Arrivals",
+    "link": "https://www.penboutique.com/products/lennon-tool-bar-2025-autumn-ink-bottle-%E6%BE%8E%E6%B9%96-penghu-30ml"
+   }
+  ]
+ },
+ {
+  "uid": "31641ab5deb611e8",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Lennon Tool Bar 2025 Autumn Ink Bottle – 澎湖 Penghu – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-2025-autumn-ink-bottle-%E6%BE%8E%E6%B9%96-penghu-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 22.00 Where Island Skies Meet the Art of Writing. Inspired by the coastal beauty of Penghu, this captivating blue-purple ink brings the atmosphere of a Taiwanese island evening to your writing desk. Part of Lennon Tool…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Lennon-Tool-Bar-2025-Autumn-Ink-Bottle-Peng-Hu-Penghu-30ml-Refill-Bottled-Ink-Lennon-Tool-Bar.jpg?v=1796761147",
+  "published": "2026-12-08T15:53:09+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "e65421888c479bc4"
  },
  {
   "uid": "2fc86693f0cc2da7",
@@ -261,7 +1271,13 @@
   "release": true,
   "brands": [],
   "enrich_tries": 9,
-  "upcoming": true
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Pen Boutique: New Arrivals",
+    "link": "https://www.penboutique.com/products/lennon-tool-bar-2025-winter-ink-bottle-pumpkin-soup-30ml"
+   }
+  ]
  },
  {
   "uid": "fa1f43f56f3f60cf",
@@ -325,6 +1341,31 @@
    "limited edition"
   ],
   "first_seen": "2026-12-08T16:40:43.218952+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Esterbrook"
+  ],
+  "upcoming": false,
+  "dup_of": "e45a715c983c6142"
+ },
+ {
+  "uid": "ab2d34a4bc312bcc",
+  "source": "Goulet: New Arrivals",
+  "title": "Esterbrook Estie Fountain Pen - Big Ink Show (Limited Edition)",
+  "link": "https://www.gouletpens.com/products/esterbrook-estie-fountain-pen-big-ink-show",
+  "summary": "Vendor: Esterbrook Type: Fountain Pens Price: 445.50 Esterbrook's Big Ink Show Estie is inspired by the magic and showmanship of the golden age of the American circus. Its metal body is inlaid with red and white mother of pearl-style acrylic in an intricate diamond pattern,…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Esterbrook_Estie_Big_Ink_Show_Stock-5.jpg?v=1796413634",
+  "published": "2026-12-08T14:08:37+00:00",
+  "date_kind": "published",
+  "snippet": "This limited edition pen is individually numbered on the cap, xx/1858.",
+  "hl": [
+   "limited edition"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
   "tier": "release",
   "upcoming_own": false,
   "ttl_days": null,
@@ -1250,6 +2291,10 @@
    {
     "source": "Goulet: Limited & Special Edition",
     "link": "https://www.gouletpens.com/products/esterbrook-estie-fountain-pen-big-ink-show"
+   },
+   {
+    "source": "Goulet: New Arrivals",
+    "link": "https://www.gouletpens.com/products/esterbrook-estie-fountain-pen-big-ink-show"
    }
   ]
  },
@@ -1392,7 +2437,13 @@
   "brands": [
    "Sailor"
   ],
-  "upcoming": true
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Stilo e Stile (limited edition)",
+    "link": "https://www.stiloestile.com/en/fountain-pens/special-limited-edition/sailor-x-plus-professional-gear-fountain-pen-mizutama-20th-anniversary"
+   }
+  ]
  },
  {
   "uid": "50afd1d9e162ab4b",
@@ -1599,6 +2650,32 @@
   ],
   "enrich_tries": 9,
   "upcoming": false
+ },
+ {
+  "uid": "817d7ac748428438",
+  "source": "Goldspot: New Releases",
+  "title": "Nahvalur Nautilus Fountain Pen in 5th Anniversary - Limited Edition",
+  "link": "https://goldspot.com/products/nahvalur-nautilus-fountain-pen-in-5th-anniversary-limited-edition",
+  "summary": "Vendor: Narwhal Pens Type: Fountain Pen Price: 199.00 Five years of craftsmanship, heritage, and innovation. Celebrating five years since the introduction of the original Nautilus, Nahvalur proudly presents the Nautilus 5th Anniversary Edition, a commemorative fountain pen that…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/b45052db-af93-433d-bad6-c770c4f3fd5b.jpg?v=1796398067",
+  "published": "2026-12-04T15:22:31+00:00",
+  "date_kind": "published",
+  "snippet": "Celebrating five years since the introduction of the original Nautilus, Nahvalur proudly presents the Nautilus 5th Anniversary Edition, a commemorative fountain pen that honors the collection that marked a new chapter in the brand's history.",
+  "hl": [
+   "Anniversary",
+   "commemorative"
+  ],
+  "first_seen": "2026-12-09T18:56:02.411135+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Nahvalur"
+  ],
+  "upcoming": false,
+  "dup_of": "c60f7f06533a4024"
  },
  {
   "uid": "0d199b9f4c33bd3a",
@@ -2291,7 +3368,13 @@
   "brands": [
    "Benu"
   ],
-  "upcoming": false
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Goulet: Coming Soon",
+    "link": "https://www.gouletpens.com/products/benu-talisman-fountain-pen-paraiba"
+   }
+  ]
  },
  {
   "uid": "f9ba14f396055e85",
@@ -2873,7 +3956,13 @@
   "brands": [
    "Visconti"
   ],
-  "upcoming": true
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Goulet: New Arrivals",
+    "link": "https://www.gouletpens.com/products/visconti-mythos-piazza-fountain-pen-san-firenze"
+   }
+  ]
  },
  {
   "uid": "e3ba4ecff52c4d0c",
@@ -2920,7 +4009,13 @@
   "brands": [
    "Visconti"
   ],
-  "upcoming": true
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Goulet: New Arrivals",
+    "link": "https://www.gouletpens.com/products/visconti-mythos-piazza-fountain-pen-santa-croce"
+   }
+  ]
  },
  {
   "uid": "a760d7583dda98a7",
@@ -3321,6 +4416,10 @@
   "upcoming": false,
   "also": [
    {
+    "source": "Goldspot: New Releases",
+    "link": "https://goldspot.com/products/nahvalur-nautilus-fountain-pen-in-5th-anniversary-limited-edition"
+   },
+   {
     "source": "Pen Boutique: Coming Soon",
     "link": "https://www.penboutique.com/products/nahvalur-nautilus-fountain-pen-5th-anniversary-limited-edition"
    }
@@ -3424,7 +4523,13 @@
    "Platinum"
   ],
   "enrich_tries": 9,
-  "upcoming": false
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Goldspot: New Releases",
+    "link": "https://goldspot.com/products/platinum-3776-century-standard-fountain-pen-in-travia-with-flaf-nib-14k-gold"
+   }
+  ]
  },
  {
   "uid": "ca19900872b15416",
@@ -8232,6 +9337,10 @@
    {
     "source": "Cult Pens: What's New",
     "link": "https://cultpens.com/products/wearingeul-christmas-limitted-edition-ink-the-night-before-christmas"
+   },
+   {
+    "source": "Pen Boutique: New Arrivals",
+    "link": "https://www.penboutique.com/products/wearingeul-the-night-before-christmas-ink-30ml"
    }
   ]
  },
@@ -18963,31 +20072,6 @@
   "release": true,
   "brands": [
    "Ferris Wheel Press"
-  ],
-  "upcoming": false
- },
- {
-  "uid": "4b3b6aaae6a8507d",
-  "source": "Goldspot: Exclusives",
-  "title": "Leonardo Momento Zero Fountain Pen in Rainbow Cookie",
-  "link": "https://goldspot.com/products/leonardo-momento-zero-fountain-pen-in-rainbow-cookie",
-  "summary": "Vendor: Leonardo Officina Pens Type: Fountain Pen Price: 215.00 The Italian Rainbow Cookie, also known as the seven-layer cookie, or Neopolitan tri-color cookie, serves as the delicious inspiration behind Goldspot's latest collaboration pen with Leonardo Officina Italiana. Like…",
-  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/04212890-64e9-44f4-b82e-e991c1a3d2eb.jpg?v=1786380985",
-  "published": "2026-08-11T12:55:56+00:00",
-  "date_kind": "published",
-  "snippet": "Each piece of this Goldspot exclusive edition is individually numbered and limited to 100 made worldwide. The edition number is engraved on the back of the cap.",
-  "hl": [
-   "exclusive edition",
-   "limited to 100"
-  ],
-  "first_seen": "2026-10-30T18:29:46.824830+00:00",
-  "tier": "release",
-  "upcoming_own": false,
-  "ttl_days": null,
-  "retailer_src": true,
-  "release": true,
-  "brands": [
-   "Leonardo"
   ],
   "upcoming": false
  }
