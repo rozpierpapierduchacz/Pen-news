@@ -1,5 +1,275 @@
 [
  {
+  "uid": "5800f7aa871582c7",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Ink Studio Bottled Ink No. 574 - 20mL",
+  "link": "https://goldspot.com/products/sailor-ink-studio-bottled-ink-no-574-20ml",
+  "summary": "Vendor: Sailor Pens Type: Bottled Ink Price: 20.00 Sailor Ink Studio No. 574 is a warm, luminous golden orange with beautiful golden-yellow undertones. Its vibrant yet inviting hue brings warmth and brightness to the page, creating a cheerful and eye-catching appearance. It's a…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/3f753244-4125-4c34-aa4e-051befc50f20.jpg?v=1796913828",
+  "published": "2026-12-10T14:43:49+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Ink Studio No. 574 is a warm, luminous golden orange with beautiful golden-yellow undertones.",
+  "hl": [],
+  "first_seen": "2026-12-10T20:51:09.568418+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "c5b18fc7b4b89b7a",
+  "source": "Goulet: New Arrivals",
+  "title": "Conklin 1898 Fountain Pen - Phoenix Flame (Limited Edition)",
+  "link": "https://www.gouletpens.com/products/conklin-1898-fountain-pen-phoenix-flame-limited-edition",
+  "summary": "Vendor: Conklin Type: Fountain Pens Price: 180.00 This Conklin 1898 fountain pen is a limited edition of only 198 pens, featuring a black and orange resin made by Jonathon Brooks of the Carolina Pen Company. This 1898 features a new clip. Each pen is numbered out of /198 on the…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Conklin1898PhoenixFlameStock-5.jpg?v=1796311034",
+  "published": "2026-12-10T14:40:26+00:00",
+  "date_kind": "published",
+  "snippet": "This Conklin 1898 fountain pen is a limited edition of only 198 pens, featuring a black and orange resin made by Jonathon Brooks of the Carolina Pen Company.",
+  "hl": [
+   "limited edition"
+  ],
+  "first_seen": "2026-12-10T20:51:09.568418+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Conklin"
+  ],
+  "upcoming": false,
+  "dup_of": "75340df42e4aa6a5"
+ },
+ {
+  "uid": "3b393cfa03286c33",
+  "source": "Goulet: New Arrivals",
+  "title": "Conklin 1898 Fountain Pen - Back in Black / Gunmetal (Limited Edition)",
+  "link": "https://www.gouletpens.com/products/conklin-1898-fountain-pen-back-in-black-gunmetal-limited-edition",
+  "summary": "Vendor: Conklin Type: Fountain Pens Price: 180.00 This Conklin 1898 fountain pen is a limited edition of only 398 pens, featuring a black resin made by Jonathon Brooks of the Carolina Pen Company with a matching black nib and gunmetal trim. This 1898 features a new clip. Each…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Conklin1898BackinBlackGunmetalStock-6.png?v=1796311262",
+  "published": "2026-12-10T14:39:59+00:00",
+  "date_kind": "published",
+  "snippet": "This Conklin 1898 fountain pen is a limited edition of only 398 pens, featuring a black resin made by Jonathon Brooks of the Carolina Pen Company with a matching black nib and gunmetal trim.",
+  "hl": [
+   "limited edition"
+  ],
+  "first_seen": "2026-12-10T20:51:09.568418+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Conklin"
+  ],
+  "upcoming": false,
+  "dup_of": "9a3730023c7dd084"
+ },
+ {
+  "uid": "e794ef3ba263e802",
+  "source": "Goulet: New Arrivals",
+  "title": "Conklin 1898 Fountain Pen - Back in Black / Rosegold (Limited Edition)",
+  "link": "https://www.gouletpens.com/products/conklin-1898-fountain-pen-back-in-black-rosegold-limited-edition",
+  "summary": "Vendor: Conklin Type: Fountain Pens Price: 180.00 This Conklin 1898 fountain pen is a limited edition of only 398 pens, featuring a black resin made by Jonathon Brooks of the Carolina Pen Company with a matching rose gold nib and trim. This 1898 features a new clip. Each pen is…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Conklin1898BackinBlackRosegoldStock-6.jpg?v=1796311192",
+  "published": "2026-12-10T14:39:59+00:00",
+  "date_kind": "published",
+  "snippet": "This Conklin 1898 fountain pen is a limited edition of only 398 pens, featuring a black resin made by Jonathon Brooks of the Carolina Pen Company with a matching rose gold nib and trim.",
+  "hl": [
+   "limited edition"
+  ],
+  "first_seen": "2026-12-10T20:51:09.568418+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Conklin"
+  ],
+  "upcoming": false,
+  "dup_of": "9a3730023c7dd084"
+ },
+ {
+  "uid": "8e06800135e11c4d",
+  "source": "Goulet: New Arrivals",
+  "title": "Platinum Preppy Fountain Pen - 1980's Blue",
+  "link": "https://www.gouletpens.com/products/platinum-preppy-fountain-pen-1980s-blue-special-edition",
+  "summary": "Vendor: Platinum Type: Fountain Pens Price: 9.00 We're going back to where it all began... 1980! The Platinum Preppy 1980 Retro Collection, a nostalgic tribute to the original Platinum Preppy first introduced in 1980 is back made again only for the US market! More than four…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Platinum_Preppy_-_1980_Collection_Blue_Stock-1.jpg?v=1793374028",
+  "published": "2026-12-10T14:39:02+00:00",
+  "date_kind": "published",
+  "snippet": "Special edition Preppy 1980's edition! Perfect everyday fountain pen with a modern edge.",
+  "hl": [
+   "Special edition"
+  ],
+  "first_seen": "2026-12-10T20:51:09.568418+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Platinum"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "0f77bc1bf4f905da",
+  "source": "Goulet: New Arrivals",
+  "title": "Platinum Preppy Fountain Pen - 1980's Green",
+  "link": "https://www.gouletpens.com/products/platinum-preppy-fountain-pen-green-special-edition",
+  "summary": "Vendor: Platinum Type: Fountain Pens Price: 9.00 We're going back to where it all began... 1980! The Platinum Preppy 1980 Retro Collection, a nostalgic tribute to the original Platinum Preppy first introduced in 1980 is back again made only for the US market! More than four…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Platinum_Preppy_-_1980_Collection_Green_Stock-2.jpg?v=1793373779",
+  "published": "2026-12-10T14:39:01+00:00",
+  "date_kind": "published",
+  "snippet": "Special edition Preppy 1980's edition! Perfect everyday fountain pen with a modern edge.",
+  "hl": [
+   "Special edition"
+  ],
+  "first_seen": "2026-12-10T20:51:09.568418+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Platinum"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "83200aa24b05d394",
+  "source": "Goulet: New Arrivals",
+  "title": "Platinum Preppy Fountain Pen - 1980's Violet",
+  "link": "https://www.gouletpens.com/products/platinum-preppy-fountain-pen-1980s-violet-special-edition",
+  "summary": "Vendor: Platinum Type: Fountain Pens Price: 9.00 We're going back to where it all began... 1980! The Platinum Preppy 1980 Retro Collection, a nostalgic tribute to the original Platinum Preppy first introduced in 1980 is back again made only for the US market! More than four…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/PlatinumPreppy-1980CollectionVioletStock-1.jpg?v=1793374516",
+  "published": "2026-12-10T14:39:01+00:00",
+  "date_kind": "published",
+  "snippet": "Special edition Preppy 1980's edition! Perfect everyday fountain pen with a modern edge.",
+  "hl": [
+   "Special edition"
+  ],
+  "first_seen": "2026-12-10T20:51:09.568418+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Platinum"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "ef0c8e961a00fa57",
+  "source": "Goulet: New Arrivals",
+  "title": "Platinum Preppy Fountain Pen - 1980's Pink",
+  "link": "https://www.gouletpens.com/products/platinum-preppy-fountain-pen-pink-special-edition",
+  "summary": "Vendor: Platinum Type: Fountain Pens Price: 9.00 We're going back to where it all began... 1980! The Platinum Preppy 1980 Retro Collection, a nostalgic tribute to the original Platinum Preppy first introduced in 1980 is back again made only for the US market! More than four…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Platinum_Preppy_-_1980_Collection_Violet_Stock-1_43e38cee-7ee7-446f-9db2-69b2a94c821a.jpg?v=1793373560",
+  "published": "2026-12-10T14:39:00+00:00",
+  "date_kind": "published",
+  "snippet": "Special edition Preppy 1980's edition! Perfect everyday fountain pen with a modern edge.",
+  "hl": [
+   "Special edition"
+  ],
+  "first_seen": "2026-12-10T20:51:09.568418+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Platinum"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "b1900855d0c93a72",
+  "source": "Goldspot: nowe kolekcje",
+  "title": "Mitasanshodo Inks",
+  "link": "https://goldspot.com/collections/mitasanshodo-inks",
+  "summary": "",
+  "image": "http://goldspot.com/cdn/shop/files/Goldspot-walmart-logo.jpg?v=1658258454",
+  "published": "2026-12-10T12:46:47+00:00",
+  "date_kind": "page",
+  "snippet": "Created in collaboration with Kuretake by Mitasanshodo, a storied Japanese stationery and hanko stamp maker established in Gunma Prefecture in 1928, these richly saturated scented fountain pen inks bring together traditional Japanese artistry and delicate fragrance.",
+  "hl": [
+   "collaboration"
+  ],
+  "first_seen": "2026-12-10T20:51:09.568418+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "60740c5b7aefb38d",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Conklin Symetrik Fountain Pen - Limited Edition - Fire & Ice - Rose Gold Trim (Pen Boutique Exclusive)",
+  "link": "https://www.penboutique.com/products/conklin-symetrik-fountain-pen-limited-edition-fire-ice-rose-gold-trim-pen-boutique-exclusive",
+  "summary": "Vendor: Conklin-Pens Type: Fountain Price: 156.00 Conklin Fountain Pen | Symetrik - Fire & Ice (Pen Boutique Exclusive, Limited Edition) Bring dynamic contrast to Conklin’s classic streamlined silhouette with the Conklin Symetrik Fire & Ice Fountain Pen , a Pen Boutique…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/8W6A3375_2.jpg?v=1796915114",
+  "published": "2026-12-10T02:37:39+00:00",
+  "date_kind": "published",
+  "snippet": "Signature Feature: Fire & Ice colorway; Pen Boutique Exclusive limited to 50 pieces",
+  "hl": [
+   "colorway",
+   "limited to 50"
+  ],
+  "first_seen": "2026-12-10T20:51:09.568418+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Conklin"
+  ],
+  "upcoming": false
+ },
+ {
+  "uid": "d605f7eae8a61d37",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Conklin Symetrik Fountain Pen - Limited Edition - Fire & Ice - Gunmetal Trim (Pen Boutique Exclusive) Brooks Material",
+  "link": "https://www.penboutique.com/products/conklin-symetrik-fountain-pen-limited-edition-fire-ice-gunmetal-trim-pen-boutique-exclusive",
+  "summary": "Vendor: Conklin-Pens Type: Fountain Price: 156.00 Conklin Fountain Pen | Symetrik - Fire & Ice (Pen Boutique Exclusive, Limited Edition of 50) Unite classic 1930s streamlined proportions with high-contrast thermal color energy in the Conklin Symetrik Fire & Ice Fountain Pen , a…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/8W6A3372_2.jpg?v=1796915417",
+  "published": "2026-12-10T02:37:24+00:00",
+  "date_kind": "published",
+  "snippet": "Conklin Fountain Pen | Symetrik - Fire & Ice (Pen Boutique Exclusive, Limited Edition of 50)",
+  "hl": [
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-10T20:51:09.568418+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Conklin"
+  ],
+  "upcoming": false
+ },
+ {
   "uid": "9e30b39b98729729",
   "source": "Stilo e Stile (limited edition)",
   "title": "Sailor x Plus Professional Gear Fountain Pen Mizutama 20th Anniversary",
@@ -2522,6 +2792,10 @@
    {
     "source": "Goulet: Limited & Special Edition",
     "link": "https://www.gouletpens.com/products/conklin-1898-fountain-pen-back-in-black-rosegold-limited-edition"
+   },
+   {
+    "source": "Goulet: New Arrivals",
+    "link": "https://www.gouletpens.com/products/conklin-1898-fountain-pen-back-in-black-gunmetal-limited-edition"
    }
   ]
  },
@@ -2576,6 +2850,10 @@
   "also": [
    {
     "source": "Goulet: Limited & Special Edition",
+    "link": "https://www.gouletpens.com/products/conklin-1898-fountain-pen-phoenix-flame-limited-edition"
+   },
+   {
+    "source": "Goulet: New Arrivals",
     "link": "https://www.gouletpens.com/products/conklin-1898-fountain-pen-phoenix-flame-limited-edition"
    }
   ]
@@ -17801,6 +18079,27 @@
   "snippet": "One 40ml glass bottle of Colorverse SMACS 0723 purple fountain pen ink, part of the season 9 Cosmic Dawn series. Colorverse inks are made in South Korea.",
   "hl": [],
   "first_seen": "2026-10-30T18:29:46.824830+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
+  "uid": "bce25fe5a22308ae",
+  "source": "Goulet: Coming Soon",
+  "title": "Colorverse L2 Point - 40ml Bottled Ink",
+  "link": "https://www.gouletpens.com/products/colorverse-l2-point-40ml-bottled-ink",
+  "summary": "Vendor: Colorverse Type: Bottled Ink Price: 25.00 One 40ml glass bottle of Colorverse L2 Point blue fountain pen ink, part of the season 9 Cosmic Dawn series. Colorverse inks are made in South Korea. From Colorverse: Inspired by the unprecedented discoveries of the James Webb…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/ColorverseSeason9L2Pointstock-1.jpg?v=1792073247",
+  "published": "2026-10-15T17:33:26+00:00",
+  "date_kind": "published",
+  "snippet": "One 40ml glass bottle of Colorverse L2 Point blue fountain pen ink, part of the season 9 Cosmic Dawn series. Colorverse inks are made in South Korea.",
+  "hl": [],
+  "first_seen": "2026-12-10T20:51:09.568418+00:00",
   "tier": "release",
   "upcoming_own": true,
   "ttl_days": 75,

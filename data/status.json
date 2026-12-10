@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-09T18:56:02.411135+00:00",
+ "last_run": "2026-12-10T20:51:09.568418+00:00",
  "sources": [
   {
    "source": "The Pelikan's Perch (Pelikan)",
@@ -197,7 +197,7 @@
    "source": "Google News: limited/special edition",
    "url": "https://news.google.com/rss/search?q=%22fountain+pen%22+%28%22limited+edition%22+OR+%22special+edition%22+OR+%22new+colorway%22+OR+%22new+colors%22%29+when%3A14d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "entries_in_feed": 6
+   "entries_in_feed": 5
   },
   {
    "source": "YouTube: Asvine Pen",
@@ -359,7 +359,7 @@
    "source": "Goldspot: nowe kolekcje",
    "url": "https://goldspot.com/collections",
    "ok": true,
-   "entries_in_feed": 989
+   "entries_in_feed": 990
   },
   {
    "source": "Goulet: New Arrivals",
