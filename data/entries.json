@@ -1,5 +1,31 @@
 [
  {
+  "uid": "551d8600d5ac0840",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Yafa INK Mystery Grab Bag - 2026",
+  "link": "https://www.penboutique.com/products/yafa-ink-mystery-grab-bag-2026",
+  "summary": "Vendor: Monteverde Type: Fountain Price: 30.00 What's Inside? 4 ink bottles That's an incredible assortment of inks - all packed into one exciting mystery bag. Why You'll Love It ✔️ Outstanding value ✔️ A perfect way to grow your collection ✔️ Discover brands and products you…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/dcps-mysteryproduct_Medium_ccb1357e-145f-46b8-ac3a-d844deb27b99.jpg?v=1797099683",
+  "published": "2026-12-12T14:55:05+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-12T20:42:29.945627+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Monteverde"
+  ],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
   "uid": "8c070c5bc5b11b97",
   "source": "Stilo e Stile (limited edition)",
   "title": "Ferris Wheel Press x Coca Cola The Masque Set Fountain Pen & Ink Midnight Black",
@@ -21629,30 +21655,6 @@
   "snippet": "Rolex introduces the Yacht-Master in solid 18k yellow gold, while Montblanc opens the first chapter of what would become its 30-year Patron of Art series.",
   "hl": [
    "introduces"
-  ],
-  "upcoming": false
- },
- {
-  "uid": "c8a17dd58e9e6d70",
-  "source": "Goldspot: Limited Edition Fountain Pens",
-  "title": "Ferris Wheel Press Masque Fountain Pen in Twilight Symphony - Limited Edition 2026",
-  "link": "https://goldspot.com/products/ferris-wheel-masque-fountain-pen-in-twilight-symphony-limited-edition-2026",
-  "summary": "Vendor: Ferris Wheel Press Type: Fountain Pen Price: 125.00 In a hall steeped in dusk and memory, the symphony begins. The Twilight Symphony Masque Fountain Pen captures the drama and elegance of Maestro Alero’s performance in an intricately decorated limited edition design.…",
-  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/f06c27b2-cb9c-4348-b7e7-a4c1f20e4cd8.jpg?v=1788359615",
-  "published": "2026-08-14T18:11:32+00:00",
-  "date_kind": "published",
-  "snippet": "The Twilight Symphony Masque Fountain Pen captures the drama and elegance of Maestro Alero’s performance in an intricately decorated limited edition design.",
-  "hl": [
-   "limited edition"
-  ],
-  "first_seen": "2026-10-30T18:29:46.824830+00:00",
-  "tier": "release",
-  "upcoming_own": false,
-  "ttl_days": null,
-  "retailer_src": true,
-  "release": true,
-  "brands": [
-   "Ferris Wheel Press"
   ],
   "upcoming": false
  }
