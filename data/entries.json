@@ -1,5 +1,649 @@
 [
  {
+  "uid": "b96baca39c2c146b",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Dominant Industry Keyno 013 Fountain Pen - Clarity - Floating Cap(Limited Edition)",
+  "link": "https://www.penboutique.com/products/dominant-industry-keyno-013-fountain-pen-clarity-floating-cap-limited-edition",
+  "summary": "Vendor: Dominant Industry Type: Fountain Price: 171.00 Winter’s Quiet Beauty, Captured in Every Stroke. Inspired by ice crystals glimmering in the winter sunlight, the Dominant Industry Keyno 013 Clarity Fountain Pen features frosty pale blue acrylic resin with pearlescent…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/007.png?v=1797268076",
+  "published": "2026-12-14T19:46:33+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
+  "uid": "293b9d28f413b114",
+  "source": "Goulet: New Arrivals",
+  "title": "Namiki Fountain Pen - Wolf Moon (Limited Edition)",
+  "link": "https://www.gouletpens.com/products/namiki-chinkin-fountain-pen-wolf-moon-limited-edition",
+  "summary": "Vendor: Namiki Type: Fountain Pens Price: 4800.00 Wolf Moon (狼月) is the name traditionally given to the first full moon of January. The name is associated with the sound of wolves howling through the stillness of winter. Wolves surviving the harsh season together as a pack have…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/NamikiChinkinWolfMoonStock-5_9973c74f-bbb8-4a41-ab10-3045c8c4f010.jpg?v=1797002033",
+  "published": "2026-12-14T15:29:03+00:00",
+  "date_kind": "published",
+  "snippet": "Wolf Moon (狼月) is the name traditionally given to the first full moon of January. The name is associated with the sound of wolves howling through the stillness of winter.",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Namiki"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Goulet: Limited & Special Edition",
+    "link": "https://www.gouletpens.com/products/namiki-chinkin-fountain-pen-wolf-moon-limited-edition"
+   }
+  ]
+ },
+ {
+  "uid": "401b364b38f4baf5",
+  "source": "Goulet: Limited & Special Edition",
+  "title": "Namiki Fountain Pen - Wolf Moon (Limited Edition)",
+  "link": "https://www.gouletpens.com/products/namiki-chinkin-fountain-pen-wolf-moon-limited-edition",
+  "summary": "Vendor: Namiki Type: Fountain Pens Price: 4800.00 Wolf Moon (狼月) is the name traditionally given to the first full moon of January. The name is associated with the sound of wolves howling through the stillness of winter. Wolves surviving the harsh season together as a pack have…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/NamikiChinkinWolfMoonStock-5_9973c74f-bbb8-4a41-ab10-3045c8c4f010.jpg?v=1797002033",
+  "published": "2026-12-14T15:29:03+00:00",
+  "date_kind": "published",
+  "snippet": "Wolf Moon (狼月) is the name traditionally given to the first full moon of January. The name is associated with the sound of wolves howling through the stillness of winter.",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Namiki"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "293b9d28f413b114"
+ },
+ {
+  "uid": "233c2eb32970544c",
+  "source": "Goulet: New Arrivals",
+  "title": "Colorverse Frostfall Glistening - 15ml Bottled Ink (Special Edition)",
+  "link": "https://www.gouletpens.com/products/colorverse-frostfall-glistening-15ml-bottled-ink-special-edition",
+  "summary": "Vendor: Colorverse Type: Bottled Ink Price: 15.00 This 15ml glass bottle of Colorverse Frostfall Glistening fountain pen ink is a brown/tan color with added gold shimmer. Inspired by Sanggang , one of Korea's 24 solar terms, Frostfall reflects the transition into late autumn and…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Colorverse-SignalArchive-FrostFall-BS-SwabText.jpg?v=1797025182",
+  "published": "2026-12-14T15:28:36+00:00",
+  "date_kind": "published",
+  "snippet": "This 15ml glass bottle of Colorverse Frostfall Glistening fountain pen ink is a brown/tan color with added gold shimmer.",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "d81c4149157521a2"
+ },
+ {
+  "uid": "0143ec7b17a7578f",
+  "source": "Goulet: New Arrivals",
+  "title": "Colorverse First Signal Glistening - 15ml Bottled Ink (Special Edition)",
+  "link": "https://www.gouletpens.com/products/colorverse-first-signal-glistening-15ml-bottled-ink-special-edition",
+  "summary": "Vendor: Colorverse Type: Bottled Ink Price: 15.00 This 15ml glass bottle of Colorverse First Signal Glistening fountain pen ink is a deep gray color with added purple shimmer. From deep space, a mysterious signal reaches us for the first time. First Signal captures the strange…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Colorverse-SignalArchive-FirstSignal-BS-SwabText.jpg?v=1797025400",
+  "published": "2026-12-14T15:28:35+00:00",
+  "date_kind": "published",
+  "snippet": "This 15ml glass bottle of Colorverse First Signal Glistening fountain pen ink is a deep gray color with added purple shimmer.",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "cf2de1f3f4d2eea9",
+  "source": "Goulet: New Arrivals",
+  "title": "Sailor Ink Studio 968 - 20ml Bottled Ink",
+  "link": "https://www.gouletpens.com/products/sailor-ink-studio-968-20ml-bottled-ink",
+  "summary": "Vendor: Sailor Type: Bottled Ink Price: 20.00 20ml square glass bottle of Sailor Ink Studio 968 dark olive green fountain pen ink. A set of small stickers with the name of the ink are included for labeling your ink converter, so you can always remember what ink you're using.…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Sailor-InkStudio-968-BS-SwabText.jpg?v=1797011993",
+  "published": "2026-12-14T15:27:33+00:00",
+  "date_kind": "published",
+  "snippet": "20ml square glass bottle of Sailor Ink Studio 968 dark olive green fountain pen ink.",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "64a22da61a14e13f"
+ },
+ {
+  "uid": "8aa5716f32747ce2",
+  "source": "Goulet: New Arrivals",
+  "title": "Sailor Ink Studio 862 - 20ml Bottled Ink",
+  "link": "https://www.gouletpens.com/products/sailor-ink-studio-862-20ml-bottled-ink",
+  "summary": "Vendor: Sailor Type: Bottled Ink Price: 20.00 20ml square glass bottle of Sailor Ink Studio 862 dark green fountain pen ink. A set of small stickers with the name of the ink are included for labeling your ink converter, so you can always remember what ink you're using. This…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Sailor-InkStudio-862-BS-SwabText.jpg?v=1797012075",
+  "published": "2026-12-14T15:27:33+00:00",
+  "date_kind": "published",
+  "snippet": "20ml square glass bottle of Sailor Ink Studio 862 dark green fountain pen ink.",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "64a22da61a14e13f"
+ },
+ {
+  "uid": "3b6b62e0d5bb60e1",
+  "source": "Goulet: New Arrivals",
+  "title": "Sailor Ink Studio 778 - 20ml Bottled Ink",
+  "link": "https://www.gouletpens.com/products/sailor-ink-studio-778-20ml-bottled-ink",
+  "summary": "Vendor: Sailor Type: Bottled Ink Price: 20.00 20ml square glass bottle of Sailor Ink Studio 778 gold fountain pen ink. A set of small stickers with the name of the ink are included for labeling your ink converter, so you can always remember what ink you're using. This…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Sailor-InkStudio-778-BS-SwabText.jpg?v=1797012164",
+  "published": "2026-12-14T15:27:32+00:00",
+  "date_kind": "published",
+  "snippet": "20ml square glass bottle of Sailor Ink Studio 778 gold fountain pen ink.",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "64a22da61a14e13f"
+ },
+ {
+  "uid": "f18794e10d20d0d1",
+  "source": "Goulet: New Arrivals",
+  "title": "Sailor Ink Studio 674 - 20ml Bottled Ink",
+  "link": "https://www.gouletpens.com/products/sailor-ink-studio-674-20ml-bottled-ink",
+  "summary": "Vendor: Sailor Type: Bottled Ink Price: 20.00 20ml square glass bottle of Sailor Ink Studio 674 orange fountain pen ink. A set of small stickers with the name of the ink are included for labeling your ink converter, so you can always remember what ink you're using. This…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Sailor-InkStudio-674-BS-SwabText.jpg?v=1797012231",
+  "published": "2026-12-14T15:27:32+00:00",
+  "date_kind": "published",
+  "snippet": "20ml square glass bottle of Sailor Ink Studio 674 orange fountain pen ink.",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "64a22da61a14e13f"
+ },
+ {
+  "uid": "a82234b0e2ae660c",
+  "source": "Goulet: New Arrivals",
+  "title": "Sailor Ink Studio 574 - 20ml Bottled Ink",
+  "link": "https://www.gouletpens.com/products/sailor-ink-studio-574-20ml-bottled-ink",
+  "summary": "Vendor: Sailor Type: Bottled Ink Price: 20.00 20ml square glass bottle of Sailor Ink Studio 574 orange fountain pen ink. A set of small stickers with the name of the ink are included for labeling your ink converter, so you can always remember what ink you're using. This…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Sailor-InkStudio-574-BS-SwabText.jpg?v=1797012295",
+  "published": "2026-12-14T15:27:31+00:00",
+  "date_kind": "published",
+  "snippet": "20ml square glass bottle of Sailor Ink Studio 574 orange fountain pen ink.",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "64a22da61a14e13f"
+ },
+ {
+  "uid": "6822c4c3a3c1eff7",
+  "source": "Goulet: New Arrivals",
+  "title": "Sailor Ink Studio 467 - 20ml Bottled Ink",
+  "link": "https://www.gouletpens.com/products/sailor-ink-studio-467-20ml-bottled-ink",
+  "summary": "Vendor: Sailor Type: Bottled Ink Price: 20.00 20ml square glass bottle of Sailor Ink Studio 467 bright green fountain pen ink. A set of small stickers with the name of the ink are included for labeling your ink converter, so you can always remember what ink you're using. This…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Sailor-InkStudio-467-BS-SwabText.jpg?v=1797012364",
+  "published": "2026-12-14T15:27:31+00:00",
+  "date_kind": "published",
+  "snippet": "20ml square glass bottle of Sailor Ink Studio 467 bright green fountain pen ink.",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "64a22da61a14e13f"
+ },
+ {
+  "uid": "151d7bcd32e954d6",
+  "source": "Goulet: New Arrivals",
+  "title": "Sailor Ink Studio 336 - 20ml Bottled Ink",
+  "link": "https://www.gouletpens.com/products/sailor-ink-studio-336-20ml-bottled-ink",
+  "summary": "Vendor: Sailor Type: Bottled Ink Price: 20.00 20ml square glass bottle of Sailor Ink Studio 336 light brown fountain pen ink. A set of small stickers with the name of the ink are included for labeling your ink converter, so you can always remember what ink you're using. This…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Sailor-InkStudio-336-BS-SwabText.jpg?v=1797012430",
+  "published": "2026-12-14T15:27:31+00:00",
+  "date_kind": "published",
+  "snippet": "20ml square glass bottle of Sailor Ink Studio 336 light brown fountain pen ink.",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "64a22da61a14e13f"
+ },
+ {
+  "uid": "4b3a214f6646c1e5",
+  "source": "Goulet: New Arrivals",
+  "title": "Sailor Ink Studio 321 - 20ml Bottled Ink",
+  "link": "https://www.gouletpens.com/products/sailor-ink-studio-321-20ml-bottled-ink",
+  "summary": "Vendor: Sailor Type: Bottled Ink Price: 20.00 20ml square glass bottle of Sailor Ink Studio 321 light grey fountain pen ink. A set of small stickers with the name of the ink are included for labeling your ink converter, so you can always remember what ink you're using. This…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Sailor-InkStudio-321-BS-SwabText.jpg?v=1797012490",
+  "published": "2026-12-14T15:27:30+00:00",
+  "date_kind": "published",
+  "snippet": "20ml square glass bottle of Sailor Ink Studio 321 light grey fountain pen ink.",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "64a22da61a14e13f"
+ },
+ {
+  "uid": "34e85adf99027389",
+  "source": "Goulet: New Arrivals",
+  "title": "Sailor Ink Studio 271 - 20ml Bottled Ink",
+  "link": "https://www.gouletpens.com/products/sailor-ink-studio-271-20ml-bottled-ink",
+  "summary": "Vendor: Sailor Type: Bottled Ink Price: 20.00 20ml square glass bottle of Sailor Ink Studio 271 yellow fountain pen ink. A set of small stickers with the name of the ink are included for labeling your ink converter, so you can always remember what ink you're using. This…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Sailor-InkStudio-271-BS-SwabText.jpg?v=1797012558",
+  "published": "2026-12-14T15:27:30+00:00",
+  "date_kind": "published",
+  "snippet": "20ml square glass bottle of Sailor Ink Studio 271 yellow fountain pen ink.",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "64a22da61a14e13f"
+ },
+ {
+  "uid": "308c5a2182b07f7e",
+  "source": "Goulet: New Arrivals",
+  "title": "Sailor Ink Studio 232 - 20ml Bottled Ink",
+  "link": "https://www.gouletpens.com/products/sailor-ink-studio-232-20ml-bottled-ink",
+  "summary": "Vendor: Sailor Type: Bottled Ink Price: 20.00 20ml square glass bottle of Sailor Ink Studio 232 light pink fountain pen ink. A set of small stickers with the name of the ink are included for labeling your ink converter, so you can always remember what ink you're using. This…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Sailor-InkStudio-232-BS-SwabText.jpg?v=1797012621",
+  "published": "2026-12-14T15:27:29+00:00",
+  "date_kind": "published",
+  "snippet": "20ml square glass bottle of Sailor Ink Studio 232 light pink fountain pen ink.",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "64a22da61a14e13f"
+ },
+ {
+  "uid": "5f486aa917103ef1",
+  "source": "Goulet: New Arrivals",
+  "title": "Sailor Ink Studio 968 - Ink Sample",
+  "link": "https://www.gouletpens.com/products/sailor-ink-studio-968-ink-sample",
+  "summary": "Vendor: Sailor Type: Ink Samples Price: 3.75 2ml sample of Sailor Ink Studio 968 fountain pen ink, in a labeled plastic vial. This smooth-flowing water-based dye ink is specifically formulated to be safe for all fountain pens. Sailor Ink Studio is a collection of 100 unique…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Sailor-InkStudio-968-SwabText.jpg?v=1797011993",
+  "published": "2026-12-14T15:26:41+00:00",
+  "date_kind": "published",
+  "snippet": "2ml sample of Sailor Ink Studio 968 fountain pen ink, in a labeled plastic vial.",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "64a22da61a14e13f"
+ },
+ {
+  "uid": "ce1050165c3d6be2",
+  "source": "Goulet: New Arrivals",
+  "title": "Sailor Ink Studio 862 - Ink Sample",
+  "link": "https://www.gouletpens.com/products/sailor-ink-studio-862-ink-sample",
+  "summary": "Vendor: Sailor Type: Ink Samples Price: 3.75 2ml sample of Sailor Ink Studio 862 fountain pen ink, in a labeled plastic vial. This smooth-flowing water-based dye ink is specifically formulated to be safe for all fountain pens. Sailor Ink Studio is a collection of 100 unique…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Sailor-InkStudio-862-SwabText.jpg?v=1797012075",
+  "published": "2026-12-14T15:26:41+00:00",
+  "date_kind": "published",
+  "snippet": "2ml sample of Sailor Ink Studio 862 fountain pen ink, in a labeled plastic vial.",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "64a22da61a14e13f"
+ },
+ {
+  "uid": "9c343925618e87c8",
+  "source": "Goulet: New Arrivals",
+  "title": "Sailor Ink Studio 778 - Ink Sample",
+  "link": "https://www.gouletpens.com/products/sailor-ink-studio-778-ink-sample",
+  "summary": "Vendor: Sailor Type: Ink Samples Price: 3.75 2ml sample of Sailor Ink Studio 778 fountain pen ink, in a labeled plastic vial. This smooth-flowing water-based dye ink is specifically formulated to be safe for all fountain pens. Sailor Ink Studio is a collection of 100 unique…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Sailor-InkStudio-778-SwabText.jpg?v=1797012164",
+  "published": "2026-12-14T15:26:40+00:00",
+  "date_kind": "published",
+  "snippet": "2ml sample of Sailor Ink Studio 778 fountain pen ink, in a labeled plastic vial.",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "64a22da61a14e13f"
+ },
+ {
+  "uid": "68cb426909ffe75e",
+  "source": "Goulet: New Arrivals",
+  "title": "Sailor Ink Studio 674 - Ink Sample",
+  "link": "https://www.gouletpens.com/products/sailor-ink-studio-674-ink-sample",
+  "summary": "Vendor: Sailor Type: Ink Samples Price: 3.75 2ml sample of Sailor Ink Studio 674 fountain pen ink, in a labeled plastic vial. This smooth-flowing water-based dye ink is specifically formulated to be safe for all fountain pens. Sailor Ink Studio is a collection of 100 unique…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Sailor-InkStudio-674-SwabText.jpg?v=1797012231",
+  "published": "2026-12-14T15:26:40+00:00",
+  "date_kind": "published",
+  "snippet": "2ml sample of Sailor Ink Studio 674 fountain pen ink, in a labeled plastic vial.",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "64a22da61a14e13f"
+ },
+ {
+  "uid": "b40e63db91b7020a",
+  "source": "Goulet: New Arrivals",
+  "title": "Sailor Ink Studio 574 - Ink Sample",
+  "link": "https://www.gouletpens.com/products/sailor-ink-studio-574-ink-sample",
+  "summary": "Vendor: Sailor Type: Ink Samples Price: 3.75 2ml sample of Sailor Ink Studio 574 fountain pen ink, in a labeled plastic vial. This smooth-flowing water-based dye ink is specifically formulated to be safe for all fountain pens. Sailor Ink Studio is a collection of 100 unique…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Sailor-InkStudio-574-SwabText.jpg?v=1797012295",
+  "published": "2026-12-14T15:26:39+00:00",
+  "date_kind": "published",
+  "snippet": "2ml sample of Sailor Ink Studio 574 fountain pen ink, in a labeled plastic vial.",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "64a22da61a14e13f"
+ },
+ {
+  "uid": "205d28d1fc53be89",
+  "source": "Goulet: New Arrivals",
+  "title": "Sailor Ink Studio 467 - Ink Sample",
+  "link": "https://www.gouletpens.com/products/sailor-ink-studio-467-ink-sample",
+  "summary": "Vendor: Sailor Type: Ink Samples Price: 3.75 2ml sample of Sailor Ink Studio 467 fountain pen ink, in a labeled plastic vial. This smooth-flowing water-based dye ink is specifically formulated to be safe for all fountain pens. Sailor Ink Studio is a collection of 100 unique…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Sailor-InkStudio-467-SwabText.jpg?v=1797012364",
+  "published": "2026-12-14T15:26:38+00:00",
+  "date_kind": "published",
+  "snippet": "2ml sample of Sailor Ink Studio 467 fountain pen ink, in a labeled plastic vial.",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "64a22da61a14e13f"
+ },
+ {
+  "uid": "bfe80d36100d81a0",
+  "source": "Goulet: New Arrivals",
+  "title": "Sailor Ink Studio 336 - Ink Sample",
+  "link": "https://www.gouletpens.com/products/sailor-ink-studio-336-ink-sample",
+  "summary": "Vendor: Sailor Type: Ink Samples Price: 3.75 2ml sample of Sailor Ink Studio 336 fountain pen ink, in a labeled plastic vial. This smooth-flowing water-based dye ink is specifically formulated to be safe for all fountain pens. Sailor Ink Studio is a collection of 100 unique…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Sailor-InkStudio-336-SwabText.jpg?v=1797012429",
+  "published": "2026-12-14T15:26:38+00:00",
+  "date_kind": "published",
+  "snippet": "2ml sample of Sailor Ink Studio 336 fountain pen ink, in a labeled plastic vial.",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "64a22da61a14e13f"
+ },
+ {
+  "uid": "c8b143049dbfba5c",
+  "source": "Goulet: New Arrivals",
+  "title": "Sailor Ink Studio 321 - Ink Sample",
+  "link": "https://www.gouletpens.com/products/sailor-ink-studio-321-ink-sample",
+  "summary": "Vendor: Sailor Type: Ink Samples Price: 3.75 2ml sample of Sailor Ink Studio 321 fountain pen ink, in a labeled plastic vial. This smooth-flowing water-based dye ink is specifically formulated to be safe for all fountain pens. Sailor Ink Studio is a collection of 100 unique…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Sailor-InkStudio-321-SwabText.jpg?v=1797012490",
+  "published": "2026-12-14T15:26:37+00:00",
+  "date_kind": "published",
+  "snippet": "2ml sample of Sailor Ink Studio 321 fountain pen ink, in a labeled plastic vial.",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "64a22da61a14e13f"
+ },
+ {
+  "uid": "578f0f05a0f7f78d",
+  "source": "Goulet: New Arrivals",
+  "title": "Sailor Ink Studio 271 - Ink Sample",
+  "link": "https://www.gouletpens.com/products/sailor-ink-studio-271-ink-sample",
+  "summary": "Vendor: Sailor Type: Ink Samples Price: 3.75 2ml sample of Sailor Ink Studio 271 fountain pen ink, in a labeled plastic vial. This smooth-flowing water-based dye ink is specifically formulated to be safe for all fountain pens. Sailor Ink Studio is a collection of 100 unique…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Sailor-InkStudio-271-SwabText.jpg?v=1797012558",
+  "published": "2026-12-14T15:26:37+00:00",
+  "date_kind": "published",
+  "snippet": "2ml sample of Sailor Ink Studio 271 fountain pen ink, in a labeled plastic vial.",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "64a22da61a14e13f"
+ },
+ {
+  "uid": "1a5a0f680a35b0c6",
+  "source": "Goulet: New Arrivals",
+  "title": "Sailor Ink Studio 232 - Ink Sample",
+  "link": "https://www.gouletpens.com/products/sailor-ink-studio-232-ink-sample",
+  "summary": "Vendor: Sailor Type: Ink Samples Price: 3.75 2ml sample of Sailor Ink Studio 232 fountain pen ink, in a labeled plastic vial. This smooth-flowing water-based dye ink is specifically formulated to be safe for all fountain pens. Sailor Ink Studio is a collection of 100 unique…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Sailor-InkStudio-232-SwabText.jpg?v=1797012621",
+  "published": "2026-12-14T15:26:36+00:00",
+  "date_kind": "published",
+  "snippet": "2ml sample of Sailor Ink Studio 232 fountain pen ink, in a labeled plastic vial.",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "64a22da61a14e13f"
+ },
+ {
+  "uid": "7ba7e5f2ae472200",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Dominant Industry Keyno 013 Fountain Pen - Clarity",
+  "link": "https://www.penboutique.com/products/dominant-industry-keyno-013-fountain-pen-clarity-limited-edition",
+  "summary": "Vendor: Dominant Industry Type: Fountain Price: 149.00 Dominant Industry Fountain Pen | Key No. 013 Clarity (Limited Edition) Bring clean, transparent design from the Korean ink house known for its apothecary-style bottles to your daily writing with the Dominant Industry Key No.…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Dominant-Industry-Keyno-013-Fountain-Pen-Clarity-Limited-Edition-Fountain-Dominant-Industry-Extra-Fine.png?v=1797207065",
+  "published": "2026-12-13T23:04:18+00:00",
+  "date_kind": "published",
+  "snippet": "013 Clarity (Limited Edition)",
+  "hl": [
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "upcoming": true
+ },
+ {
+  "uid": "0857d92770692b3a",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Dominant Industry Standard Ink Bottle - Clarity Key No. 13 - 25ml",
+  "link": "https://www.penboutique.com/products/dominant-industry-standard-ink-bottle-clarity-key-no-13-25ml",
+  "summary": "Vendor: Dominant Industry Type: Price: 17.00 Dominant Industry Ink Bottle | Dominant Industry - Key No. 013 Clarity (Limited Edition) Bring the signature apothecary aesthetic of the South Korean ink maker to your desk with the Dominant Industry Key No. 013 Clarity Ink Bottle , a…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Dominant-Industry-Standard-Ink-Bottle-Clarity-Key-No_-13-25ml-Dominant-Industry.png?v=1797029207",
+  "published": "2026-12-13T23:03:47+00:00",
+  "date_kind": "published",
+  "snippet": "013 Clarity (Limited Edition)",
+  "hl": [
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "upcoming": true
+ },
+ {
   "uid": "b48ea685e4ee8b6e",
   "source": "Pen Boutique: Coming Soon",
   "title": "Zek Pens Tezhip Fountain Pen - Teal ft. Gold Floral Hatayi Scroll",
@@ -454,7 +1098,8 @@
    "Sailor"
   ],
   "enrich_tries": 9,
-  "upcoming": true
+  "upcoming": true,
+  "dup_of": "64a22da61a14e13f"
  },
  {
   "uid": "5bb9c0f472bd04cd",
@@ -477,7 +1122,8 @@
    "Sailor"
   ],
   "enrich_tries": 9,
-  "upcoming": true
+  "upcoming": true,
+  "dup_of": "64a22da61a14e13f"
  },
  {
   "uid": "c4a562ca733ea589",
@@ -500,7 +1146,8 @@
    "Sailor"
   ],
   "enrich_tries": 9,
-  "upcoming": true
+  "upcoming": true,
+  "dup_of": "64a22da61a14e13f"
  },
  {
   "uid": "9366d8416e9f4dbe",
@@ -523,7 +1170,8 @@
    "Sailor"
   ],
   "enrich_tries": 9,
-  "upcoming": true
+  "upcoming": true,
+  "dup_of": "64a22da61a14e13f"
  },
  {
   "uid": "37e6ecd7d5ea90c6",
@@ -546,7 +1194,8 @@
    "Sailor"
   ],
   "enrich_tries": 9,
-  "upcoming": true
+  "upcoming": true,
+  "dup_of": "64a22da61a14e13f"
  },
  {
   "uid": "876f941ba47a38dc",
@@ -569,7 +1218,8 @@
    "Sailor"
   ],
   "enrich_tries": 9,
-  "upcoming": true
+  "upcoming": true,
+  "dup_of": "64a22da61a14e13f"
  },
  {
   "uid": "b2a43a8d43583c7b",
@@ -592,7 +1242,8 @@
    "Sailor"
   ],
   "enrich_tries": 9,
-  "upcoming": true
+  "upcoming": true,
+  "dup_of": "64a22da61a14e13f"
  },
  {
   "uid": "1161e631092eaff2",
@@ -615,7 +1266,8 @@
    "Sailor"
   ],
   "enrich_tries": 9,
-  "upcoming": true
+  "upcoming": true,
+  "dup_of": "64a22da61a14e13f"
  },
  {
   "uid": "c48ffc3b4104d56c",
@@ -638,7 +1290,8 @@
    "Sailor"
   ],
   "enrich_tries": 9,
-  "upcoming": true
+  "upcoming": true,
+  "dup_of": "64a22da61a14e13f"
  },
  {
   "uid": "6eab8c0d3a37f391",
@@ -661,7 +1314,8 @@
    "Sailor"
   ],
   "enrich_tries": 9,
-  "upcoming": true
+  "upcoming": true,
+  "dup_of": "64a22da61a14e13f"
  },
  {
   "uid": "e4f1d134e8daeaa0",
@@ -1219,7 +1873,13 @@
   "release": true,
   "brands": [],
   "enrich_tries": 9,
-  "upcoming": true
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Goulet: New Arrivals",
+    "link": "https://www.gouletpens.com/products/colorverse-frostfall-glistening-15ml-bottled-ink-special-edition"
+   }
+  ]
  },
  {
   "uid": "3f080724bb690743",
@@ -1266,6 +1926,196 @@
   ],
   "enrich_tries": 9,
   "upcoming": true
+ },
+ {
+  "uid": "3548606ed6294b16",
+  "source": "Goulet: Coming Soon",
+  "title": "Ferris Wheel Press Demon Slayer Muzan Kibutsuji - 38ml Bottled Ink",
+  "link": "https://www.gouletpens.com/products/ferris-wheel-press-demon-slayer-muzan-kibutsuji-38ml-bottled-ink",
+  "summary": "Vendor: Ferris Wheel Press Type: Bottled Ink Price: 49.00 38ml glass bottle of Ferris Wheel Press Muzan Kibutsuji, a black ink with sinister red sheen. Write with the merciless power of Muzan Kibutsuji in a cursed black original fountain pen ink. Saturated darkness reveals a…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/FerrisWheelPress-DragonSlayer-DemonSlayerMuzan38mlBoxFrontStock.jpg?v=1796835907",
+  "published": "2026-12-11T01:05:26+00:00",
+  "date_kind": "published",
+  "snippet": "Saturated darkness reveals a sinister red sheen, echoing his cold dominance and formidable presence. The collectible 38ml bottle is crowned with a sculpted antique-brass Muzan seated in his chair above a carpeted stair, turning the ink into a desk-worthy tribute.",
+  "hl": [
+   "reveals"
+  ],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "upcoming": true
+ },
+ {
+  "uid": "2ccacd8e837da420",
+  "source": "Goulet: Coming Soon",
+  "title": "Ferris Wheel Press Demon Slayer Masque Fountain Pen & 38ml Ink Set - Muzan Kibutsuji (Limited Edition)",
+  "link": "https://www.gouletpens.com/products/ferris-wheel-press-demon-slayer-masque-fountain-pen-38ml-ink-set-muzan-kibutsuji-limited-edition",
+  "summary": "Vendor: Ferris Wheel Press Type: Fountain Pens Price: 190.00 Meet the Masque Fountain Pen x Dragon Slayer - Limited Edition sets! Forged from brass, command the formidable presence of Muzan Kibutsuji with a Limited Edition fountain pen and matching 38ml Signature Fountain Pen…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/FerrisWheelPressDemonSlayer-MuzanKibutsujiSignatureFountainPenInk38mlStock-2.jpg?v=1796919889",
+  "published": "2026-12-11T01:04:59+00:00",
+  "date_kind": "published",
+  "snippet": "Meet the Masque Fountain Pen x Dragon Slayer - Limited Edition sets!",
+  "hl": [
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "upcoming": true
+ },
+ {
+  "uid": "58682138e986ef63",
+  "source": "Goulet: Coming Soon",
+  "title": "Ferris Wheel Press Demon Slayer Masque Fountain Pen & 38ml Ink Set - Tanjiro Kamado (Limited Edition)",
+  "link": "https://www.gouletpens.com/products/ferris-wheel-press-demon-slayer-masque-fountain-pen-38ml-ink-set-tanjiro-kamado-limited-edition",
+  "summary": "Vendor: Ferris Wheel Press Type: Fountain Pens Price: 190.00 Meet the Masque Fountain Pen x Dragon Slayer - Limited Edition sets! Forged from brass, capture the undying resolve of Tanjiro Kamado with a Limited Edition fountain pen and matching green 38ml Signature Fountain Pen…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/FerrisWheelPressDemonSlayer-LimitedEditionTanjiroKamadoMasqueFountainPenand38mlInkSetStock-8.jpg?v=1796919285",
+  "published": "2026-12-11T01:04:58+00:00",
+  "date_kind": "published",
+  "snippet": "Meet the Masque Fountain Pen x Dragon Slayer - Limited Edition sets!",
+  "hl": [
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "upcoming": true
+ },
+ {
+  "uid": "13831fb3306cdf9b",
+  "source": "Goulet: Coming Soon",
+  "title": "Ferris Wheel Press Demon Slayer Masque Fountain Pen & 38ml Ink Set - Nezuko Kamado (Limited Edition)",
+  "link": "https://www.gouletpens.com/products/ferris-wheel-press-demon-slayer-masque-fountain-pen-38ml-ink-set-nezuko-kamado-limited-edition",
+  "summary": "Vendor: Ferris Wheel Press Type: Fountain Pens Price: 190.00 Meet the Masque Fountain Pen x Dragon Slayer - Limited Edition sets! Forged from brass, this fountain pen captures the quiet strength of Nezuko Kamado with a Limited Edition fountain pen and matching 38ml Signature…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/FerrisWheelPressDemonSlayer-LimitedEditionNezukoKamadoMasqueFountainPenand38mlInkSetStock-8.jpg?v=1796845332",
+  "published": "2026-12-11T01:04:57+00:00",
+  "date_kind": "published",
+  "snippet": "Meet the Masque Fountain Pen x Dragon Slayer - Limited Edition sets!",
+  "hl": [
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "upcoming": true
+ },
+ {
+  "uid": "dbaa066abeb4ae69",
+  "source": "Goulet: Coming Soon",
+  "title": "Ferris Wheel Press Demon Slayer Masque Resin Fountain Pen & 10ml Ink Set - Nezuko Kamado",
+  "link": "https://www.gouletpens.com/products/ferris-wheel-press-demon-slayer-masque-resin-fountain-pen-10ml-ink-set-nezuko-kamado",
+  "summary": "Vendor: Ferris Wheel Press Type: Fountain Pens Price: 65.00 Honor Nezuko Kamado with a collectible fountain pen crafted from durable, high-quality resin and paired with a matching 10ml Signature Fountain Pen Ink. Character artwork, plated brass trim, a contoured grip, and a…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/FerrisWheelPressDemonSlayer-NezukoKamadoMasqueFountainPenand10mlInkSetStock-1.jpg?v=1796844639",
+  "published": "2026-12-11T01:04:45+00:00",
+  "date_kind": "published",
+  "snippet": "Vendor: Ferris Wheel Press",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
+  "uid": "c4ec2a52ab28eceb",
+  "source": "Goulet: Coming Soon",
+  "title": "Ferris Wheel Press Demon Slayer Masque Resin Fountain Pen & 10ml Ink Set - Tanjiro Kamado",
+  "link": "https://www.gouletpens.com/products/ferris-wheel-press-demon-slayer-masque-resin-fountain-pen-10ml-ink-set-tanjiro-kamado",
+  "summary": "Vendor: Ferris Wheel Press Type: Fountain Pens Price: 65.00 Honour Tanjiro Kamado with a collectible fountain pen crafted from durable, high-quality resin and paired with a matching 10ml Fountain Pen Ink, a green with expressive shading. Character artwork, plated brass trim, a…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/FerrisWheelPressDemonSlayer-TanjiroKamadoMasqueFountainPenand10mlInkSetStock-7.jpg?v=1796844436",
+  "published": "2026-12-11T01:04:44+00:00",
+  "date_kind": "published",
+  "snippet": "Vendor: Ferris Wheel Press",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
+  "uid": "73b673d87ece1166",
+  "source": "Goulet: Coming Soon",
+  "title": "Ferris Wheel Press Demon Slayer Masque Resin Fountain Pen & 10ml Ink Set - Muzan Kibutsuji",
+  "link": "https://www.gouletpens.com/products/ferris-wheel-press-demon-slayer-masque-resin-fountain-pen-10ml-ink-set-muzan-kibutsuji",
+  "summary": "Vendor: Ferris Wheel Press Type: Fountain Pens Price: 65.00 Command the formidable presence of Muzan Kibutsuji with a collectible fountain pen crafted from durable, high-quality resin and paired with a matching 10ml Fountain Pen Ink, which is black with red sheen. Character…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/FerrisWheelPressDemonSlayer-MuzanKibutsujiMasqueFountainPenand10mlInkSetStock-1.jpg?v=1796844068",
+  "published": "2026-12-11T01:04:43+00:00",
+  "date_kind": "published",
+  "snippet": "Vendor: Ferris Wheel Press",
+  "hl": [],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
+  "uid": "6d0a77d58accc858",
+  "source": "Goulet: Coming Soon",
+  "title": "BENU Tribute Fountain Pen - Fire Goat",
+  "link": "https://www.gouletpens.com/products/benu-tribute-fountain-pen-fire-goat",
+  "summary": "Vendor: BENU Type: Fountain Pens Price: 330.00 BENU introduces Fire Goat, a new addition to the Tribute Collection, celebrating the Year of the Fire Goat in the Chinese zodiac. Beginning on February 6, 2027, the Year of the Fire Goat brings together two traditional symbols: the…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/BENUTributeFireGoatStock-6.jpg?v=1796832870",
+  "published": "2026-12-11T01:02:14+00:00",
+  "date_kind": "published",
+  "snippet": "BENU introduces Fire Goat, a new addition to the Tribute Collection, celebrating the Year of the Fire Goat in the Chinese zodiac.",
+  "hl": [
+   "introduces"
+  ],
+  "first_seen": "2026-12-14T22:33:08.271553+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Benu"
+  ],
+  "upcoming": true,
+  "dup_of": "889b660834382038"
  },
  {
   "uid": "5800f7aa871582c7",
@@ -4939,7 +5789,13 @@
   "brands": [
    "Benu"
   ],
-  "upcoming": false
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Goulet: Coming Soon",
+    "link": "https://www.gouletpens.com/products/benu-tribute-fountain-pen-fire-goat"
+   }
+  ]
  },
  {
   "uid": "91149d9c28bdc1fc",
@@ -5677,7 +6533,11 @@
   "also": [
    {
     "source": "Goulet: Coming Soon",
-    "link": "https://www.gouletpens.com/products/sailor-ink-studio-232-20ml-bottled-ink"
+    "link": "https://www.gouletpens.com/products/sailor-ink-studio-232-ink-sample"
+   },
+   {
+    "source": "Goulet: New Arrivals",
+    "link": "https://www.gouletpens.com/products/sailor-ink-studio-232-ink-sample"
    }
   ]
  },

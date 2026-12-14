@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-13T19:54:09.403803+00:00",
+ "last_run": "2026-12-14T22:33:08.271553+00:00",
  "sources": [
   {
    "source": "The Pelikan's Perch (Pelikan)",
@@ -196,8 +196,8 @@
   {
    "source": "Google News: limited/special edition",
    "url": "https://news.google.com/rss/search?q=%22fountain+pen%22+%28%22limited+edition%22+OR+%22special+edition%22+OR+%22new+colorway%22+OR+%22new+colors%22%29+when%3A14d&hl=en-US&gl=US&ceid=US:en",
-   "ok": true,
-   "entries_in_feed": 3
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22fountain+pen%22+%28%22limited+edition%22+OR+%22special+edition%22+OR+%22new+colorway%22+OR+%22new+colors%22%29+when"
   },
   {
    "source": "YouTube: Asvine Pen",
@@ -281,7 +281,7 @@
    "source": "epiora.pl (PL)",
    "url": "https://epiora.pl/",
    "ok": true,
-   "entries_in_feed": 77
+   "entries_in_feed": 78
   },
   {
    "source": "Scryba: Kaweco (PL)",
@@ -299,7 +299,7 @@
    "source": "Noteka: nowości (PL)",
    "url": "https://noteka.pl/pl/new",
    "ok": true,
-   "entries_in_feed": 130
+   "entries_in_feed": 129
   },
   {
    "source": "Noteka: marki piór (PL)",
