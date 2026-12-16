@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-16T01:08:09.895235+00:00",
+ "last_run": "2026-12-16T15:57:09.131904+00:00",
  "sources": [
   {
    "source": "The Pelikan's Perch (Pelikan)",
@@ -70,8 +70,8 @@
   {
    "source": "Pen Chalet",
    "url": "https://www.penchalet.com/blog/feed/",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.penchalet.com/blog/feed/"
+   "ok": true,
+   "entries_in_feed": 5
   },
   {
    "source": "EndlessPens (Sunday Scribble)",
@@ -197,7 +197,7 @@
    "source": "Google News: limited/special edition",
    "url": "https://news.google.com/rss/search?q=%22fountain+pen%22+%28%22limited+edition%22+OR+%22special+edition%22+OR+%22new+colorway%22+OR+%22new+colors%22%29+when%3A14d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "entries_in_feed": 4
+   "entries_in_feed": 5
   },
   {
    "source": "YouTube: Asvine Pen",
@@ -268,14 +268,14 @@
   {
    "source": "Pióroteka: Kaweco (PL)",
    "url": "https://wiecznepiora.eu/piora-wieczne-kaweco",
-   "ok": true,
-   "entries_in_feed": 37
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://wiecznepiora.eu/piora-wieczne-kaweco"
   },
   {
    "source": "Pióroteka: Lamy (PL)",
    "url": "https://wiecznepiora.eu/piora-wieczne-lamy",
-   "ok": true,
-   "entries_in_feed": 37
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://wiecznepiora.eu/piora-wieczne-lamy"
   },
   {
    "source": "epiora.pl (PL)",
