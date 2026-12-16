@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-14T22:33:08.271553+00:00",
+ "last_run": "2026-12-16T01:08:09.895235+00:00",
  "sources": [
   {
    "source": "The Pelikan's Perch (Pelikan)",
@@ -70,8 +70,8 @@
   {
    "source": "Pen Chalet",
    "url": "https://www.penchalet.com/blog/feed/",
-   "ok": true,
-   "entries_in_feed": 5
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.penchalet.com/blog/feed/"
   },
   {
    "source": "EndlessPens (Sunday Scribble)",
@@ -196,8 +196,8 @@
   {
    "source": "Google News: limited/special edition",
    "url": "https://news.google.com/rss/search?q=%22fountain+pen%22+%28%22limited+edition%22+OR+%22special+edition%22+OR+%22new+colorway%22+OR+%22new+colors%22%29+when%3A14d&hl=en-US&gl=US&ceid=US:en",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22fountain+pen%22+%28%22limited+edition%22+OR+%22special+edition%22+OR+%22new+colorway%22+OR+%22new+colors%22%29+when"
+   "ok": true,
+   "entries_in_feed": 4
   },
   {
    "source": "YouTube: Asvine Pen",
@@ -281,7 +281,7 @@
    "source": "epiora.pl (PL)",
    "url": "https://epiora.pl/",
    "ok": true,
-   "entries_in_feed": 78
+   "entries_in_feed": 77
   },
   {
    "source": "Scryba: Kaweco (PL)",
@@ -358,8 +358,8 @@
   {
    "source": "Goldspot: nowe kolekcje",
    "url": "https://goldspot.com/collections",
-   "ok": true,
-   "entries_in_feed": 993
+   "ok": false,
+   "error": "500 Server Error: Internal Server Error for url: https://goldspot.com/collections"
   },
   {
    "source": "Goulet: New Arrivals",
@@ -371,7 +371,7 @@
    "source": "Goulet: Coming Soon",
    "url": "https://www.gouletpens.com/collections/coming-soon.atom",
    "ok": true,
-   "entries_in_feed": 25
+   "entries_in_feed": 24
   },
   {
    "source": "Goulet: Limited & Special Edition",

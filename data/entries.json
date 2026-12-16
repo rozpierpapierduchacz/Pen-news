@@ -1,5 +1,418 @@
 [
  {
+  "uid": "4eca846e30c0fd6a",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Zek Pens Tezhip Fountain Pen - Green Ft. Hendese & Şemse",
+  "link": "https://www.penboutique.com/products/zek-pens-tezhip-fountain-pen-green-ft-hendese-semse",
+  "summary": "Vendor: Zek Pens Type: Fountain Price: 530.00 Zek Pens Fountain Pen | Turkish Handpainted - Hendese & Şemse on Green Barrel Bring luminous, celadon-toned elegance and classical Ottoman book arts to your desk with the Zek Pens Turkish Handpainted Hendese & Şemse on Green Barrel…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Zek-Pens-Tezhip-Fountain-Pen-Green-Ft_-Hendese-Semse-Fountain-Zek-Pens-Extra-Fine.png?v=1797374786",
+  "published": "2026-12-15T18:06:01+00:00",
+  "date_kind": "published",
+  "snippet": "Esterbrook Big Ink Show - Circus Edition is now available to buy Buy Now",
+  "hl": [
+   "now available"
+  ],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
+  "uid": "b28c71f423bd9574",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Zek Pens Tezhip Fountain Pen - Metallic Gold Ft. Hendese & Şemse",
+  "link": "https://www.penboutique.com/products/zek-pens-tezhip-fountain-pen-metallic-gold-ft-hendese-semse",
+  "summary": "Vendor: Zek Pens Type: Fountain Price: 530.00 Zek Pens Fountain Pen | Turkish Handpainted - Hendese & Şemse on Metallic Gold Barrel Bring luminous, gilded radiance to classical Ottoman book arts with the Zek Pens Turkish Handpainted Hendese & Şemse on Metallic Gold Barrel…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Zek-Pens-Tezhip-Fountain-Pen-Metallic-Gold-Ft_-Hendese-Semse-Fountain-Zek-Pens-Extra-Fine.png?v=1797374785",
+  "published": "2026-12-15T17:36:28+00:00",
+  "date_kind": "published",
+  "snippet": "Esterbrook Big Ink Show - Circus Edition is now available to buy Buy Now",
+  "hl": [
+   "now available"
+  ],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
+  "uid": "53493b6791b4d0aa",
+  "source": "Goulet: New Arrivals",
+  "title": "Ferris Wheel Press Demon Slayer Masque Fountain Pen & 38ml Ink Set - Muzan Kibutsuji (Limited Edition)",
+  "link": "https://www.gouletpens.com/products/ferris-wheel-press-demon-slayer-masque-fountain-pen-38ml-ink-set-muzan-kibutsuji-limited-edition",
+  "summary": "Vendor: Ferris Wheel Press Type: Fountain Pens Price: 190.00 Meet the Masque Fountain Pen x Dragon Slayer - Limited Edition sets! Forged from brass, command the formidable presence of Muzan Kibutsuji with a Limited Edition fountain pen and matching 38ml Signature Fountain Pen…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/FerrisWheelPressDemonSlayer-MuzanKibutsujiSignatureFountainPenInk38mlStock-2.jpg?v=1796919889",
+  "published": "2026-12-15T15:34:30+00:00",
+  "date_kind": "published",
+  "snippet": "Meet the Masque Fountain Pen x Dragon Slayer - Limited Edition sets!",
+  "hl": [
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "upcoming": false,
+  "dup_of": "50799e694c776c44"
+ },
+ {
+  "uid": "721105b80f4c3526",
+  "source": "Goulet: New Arrivals",
+  "title": "Ferris Wheel Press Demon Slayer Masque Fountain Pen & 38ml Ink Set - Tanjiro Kamado (Limited Edition)",
+  "link": "https://www.gouletpens.com/products/ferris-wheel-press-demon-slayer-masque-fountain-pen-38ml-ink-set-tanjiro-kamado-limited-edition",
+  "summary": "Vendor: Ferris Wheel Press Type: Fountain Pens Price: 190.00 Meet the Masque Fountain Pen x Dragon Slayer - Limited Edition sets! Forged from brass, capture the undying resolve of Tanjiro Kamado with a Limited Edition fountain pen and matching green 38ml Signature Fountain Pen…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/FerrisWheelPressDemonSlayer-LimitedEditionTanjiroKamadoMasqueFountainPenand38mlInkSetStock-8.jpg?v=1796919285",
+  "published": "2026-12-15T15:34:29+00:00",
+  "date_kind": "published",
+  "snippet": "Meet the Masque Fountain Pen x Dragon Slayer - Limited Edition sets!",
+  "hl": [
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "upcoming": false,
+  "dup_of": "50799e694c776c44"
+ },
+ {
+  "uid": "004317b5a9099a1a",
+  "source": "Goulet: New Arrivals",
+  "title": "Ferris Wheel Press Demon Slayer Masque Fountain Pen & 38ml Ink Set - Nezuko Kamado (Limited Edition)",
+  "link": "https://www.gouletpens.com/products/ferris-wheel-press-demon-slayer-masque-fountain-pen-38ml-ink-set-nezuko-kamado-limited-edition",
+  "summary": "Vendor: Ferris Wheel Press Type: Fountain Pens Price: 190.00 Meet the Masque Fountain Pen x Dragon Slayer - Limited Edition sets! Forged from brass, this fountain pen captures the quiet strength of Nezuko Kamado with a Limited Edition fountain pen and matching 38ml Signature…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/FerrisWheelPressDemonSlayer-LimitedEditionNezukoKamadoMasqueFountainPenand38mlInkSetStock-8.jpg?v=1796845332",
+  "published": "2026-12-15T15:34:29+00:00",
+  "date_kind": "published",
+  "snippet": "Meet the Masque Fountain Pen x Dragon Slayer - Limited Edition sets!",
+  "hl": [
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "upcoming": false,
+  "dup_of": "50799e694c776c44"
+ },
+ {
+  "uid": "6aa5fed19c2f2971",
+  "source": "Goulet: New Arrivals",
+  "title": "Ferris Wheel Press Demon Slayer Masque Resin Fountain Pen & 10ml Ink Set - Nezuko Kamado",
+  "link": "https://www.gouletpens.com/products/ferris-wheel-press-demon-slayer-masque-resin-fountain-pen-10ml-ink-set-nezuko-kamado",
+  "summary": "Vendor: Ferris Wheel Press Type: Fountain Pens Price: 65.00 Honor Nezuko Kamado with a collectible fountain pen crafted from durable, high-quality resin and paired with a matching 10ml Signature Fountain Pen Ink. Character artwork, plated brass trim, a contoured grip, and a…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/FerrisWheelPressDemonSlayer-NezukoKamadoMasqueFountainPenand10mlInkSetStock-1.jpg?v=1796844639",
+  "published": "2026-12-15T15:34:28+00:00",
+  "date_kind": "published",
+  "snippet": "Vendor: Ferris Wheel Press",
+  "hl": [],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "2cbbfce14023984b"
+ },
+ {
+  "uid": "0fe8cdb7571398b3",
+  "source": "Goulet: New Arrivals",
+  "title": "Ferris Wheel Press Demon Slayer Masque Resin Fountain Pen & 10ml Ink Set - Tanjiro Kamado",
+  "link": "https://www.gouletpens.com/products/ferris-wheel-press-demon-slayer-masque-resin-fountain-pen-10ml-ink-set-tanjiro-kamado",
+  "summary": "Vendor: Ferris Wheel Press Type: Fountain Pens Price: 65.00 Honour Tanjiro Kamado with a collectible fountain pen crafted from durable, high-quality resin and paired with a matching 10ml Fountain Pen Ink, a green with expressive shading. Character artwork, plated brass trim, a…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/FerrisWheelPressDemonSlayer-TanjiroKamadoMasqueFountainPenand10mlInkSetStock-7.jpg?v=1796844436",
+  "published": "2026-12-15T15:34:28+00:00",
+  "date_kind": "published",
+  "snippet": "Vendor: Ferris Wheel Press",
+  "hl": [],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "2cbbfce14023984b"
+ },
+ {
+  "uid": "cde3e43ae820b60c",
+  "source": "Goulet: New Arrivals",
+  "title": "Ferris Wheel Press Demon Slayer Masque Resin Fountain Pen & 10ml Ink Set - Muzan Kibutsuji",
+  "link": "https://www.gouletpens.com/products/ferris-wheel-press-demon-slayer-masque-resin-fountain-pen-10ml-ink-set-muzan-kibutsuji",
+  "summary": "Vendor: Ferris Wheel Press Type: Fountain Pens Price: 65.00 Command the formidable presence of Muzan Kibutsuji with a collectible fountain pen crafted from durable, high-quality resin and paired with a matching 10ml Fountain Pen Ink, which is black with red sheen. Character…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/FerrisWheelPressDemonSlayer-MuzanKibutsujiMasqueFountainPenand10mlInkSetStock-1.jpg?v=1796844068",
+  "published": "2026-12-15T15:34:27+00:00",
+  "date_kind": "published",
+  "snippet": "Vendor: Ferris Wheel Press",
+  "hl": [],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "2cbbfce14023984b"
+ },
+ {
+  "uid": "34066c12d3450f87",
+  "source": "Goulet: New Arrivals",
+  "title": "Ferris Wheel Press Demon Slayer Tanjiro Kamado - 38ml Bottled Ink",
+  "link": "https://www.gouletpens.com/products/ferris-wheel-press-demon-slayer-tanjiro-kamado-38ml-bottled-ink",
+  "summary": "Vendor: Ferris Wheel Press Type: Bottled Ink Price: 49.00 38ml glass bottle of Ferris Wheel Press Tanjiro Kamado, a medium jade green ink with shading. Honour Tanjiro Kamado with an original fountain pen ink inspired by the vivid teal-jade checks of his iconic haori. Richly…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/FerrisWheelPress-DragonSlayer-FWP-DS-Tanjiro-Ink-FrontStock.jpg?v=1796835852",
+  "published": "2026-12-15T15:34:27+00:00",
+  "date_kind": "published",
+  "snippet": "Vendor: Ferris Wheel Press",
+  "hl": [],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "50799e694c776c44"
+ },
+ {
+  "uid": "6afd111b650dcd46",
+  "source": "Goulet: New Arrivals",
+  "title": "Ferris Wheel Press Demon Slayer Nezuko Kamado - 38ml Bottled Ink",
+  "link": "https://www.gouletpens.com/products/ferris-wheel-press-demon-slayer-nezuko-kamado-38ml-bottled-ink",
+  "summary": "Vendor: Ferris Wheel Press Type: Bottled Ink Price: 49.00 38ml glass bottle of Ferris Wheel Press Nezuko Kamado, a rose pink ink. Honour Nezuko Kamado with an original fountain pen ink inspired by the ethereal rose hues of her signature kimono. Gracefully nuanced colour reflects…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/FerrisWheelPress-DragonSlayer-FWP-DS-Nezuko-Ink-FRontStock.jpg?v=1796835882",
+  "published": "2026-12-15T15:34:26+00:00",
+  "date_kind": "published",
+  "snippet": "Vendor: Ferris Wheel Press",
+  "hl": [],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "50799e694c776c44"
+ },
+ {
+  "uid": "196ce6304c7e325a",
+  "source": "Goulet: New Arrivals",
+  "title": "Ferris Wheel Press Demon Slayer Muzan Kibutsuji - 38ml Bottled Ink",
+  "link": "https://www.gouletpens.com/products/ferris-wheel-press-demon-slayer-muzan-kibutsuji-38ml-bottled-ink",
+  "summary": "Vendor: Ferris Wheel Press Type: Bottled Ink Price: 49.00 38ml glass bottle of Ferris Wheel Press Muzan Kibutsuji, a black ink with sinister red sheen. Write with the merciless power of Muzan Kibutsuji in a cursed black original fountain pen ink. Saturated darkness reveals a…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/FerrisWheelPress-DragonSlayer-DemonSlayerMuzan38mlBoxFrontStock.jpg?v=1796835907",
+  "published": "2026-12-15T15:34:26+00:00",
+  "date_kind": "published",
+  "snippet": "Saturated darkness reveals a sinister red sheen, echoing his cold dominance and formidable presence. The collectible 38ml bottle is crowned with a sculpted antique-brass Muzan seated in his chair above a carpeted stair, turning the ink into a desk-worthy tribute.",
+  "hl": [
+   "reveals"
+  ],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "upcoming": false,
+  "dup_of": "50799e694c776c44"
+ },
+ {
+  "uid": "55dc3e01f04334e7",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Zek Pens Tezhip Fountain Pen - Pastel Purple Ft. Hendese & Şemse",
+  "link": "https://www.penboutique.com/products/zek-pens-tezhip-fountain-pen-pastel-purple-ft-hendese-semse",
+  "summary": "Vendor: Zek Pens Type: Fountain Price: 530.00 Zek Pens Fountain Pen | Turkish Handpainted - Hendese & Şemse on Pastel Purple Barrel Bring soft, luminous color and classical Ottoman book arts to your desk with the Zek Pens Turkish Handpainted Hendese & Şemse on Pastel Purple…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Zek-Pens-Tezhip-Fountain-Pen-Pastel-Purple-Ft_-Hendese-Semse-Fountain-Zek-Pens-Extra-Fine.png?v=1797374781",
+  "published": "2026-12-15T13:12:28+00:00",
+  "date_kind": "published",
+  "snippet": "Esterbrook Big Ink Show - Circus Edition is now available to buy Buy Now",
+  "hl": [
+   "now available"
+  ],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
+  "uid": "f874809f6a5e7aae",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Zek Pens Tezhip Fountain Pen - Blue Ft. Hendese & Şemse",
+  "link": "https://www.penboutique.com/products/zek-pens-tezhip-fountain-pen-blue-ft-hendese-semse",
+  "summary": "Vendor: Zek Pens Type: Fountain Price: 530.00 Zek Pens Fountain Pen | Turkish Handpainted - Hendese & Şemse on Blue Barrel Bring Iznik-inspired depth and classical Ottoman book arts to your desk with the Zek Pens Turkish Handpainted Hendese & Şemse on Blue Barrel Fountain Pen .…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Zek-Pens-Tezhip-Fountain-Pen-Blue-Ft_-Hendese-Semse-Fountain-Zek-Pens-Extra-Fine.png?v=1797374781",
+  "published": "2026-12-15T12:31:17+00:00",
+  "date_kind": "published",
+  "snippet": "Esterbrook Big Ink Show - Circus Edition is now available to buy Buy Now",
+  "hl": [
+   "now available"
+  ],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
+  "uid": "d9554cc24f563284",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Zek Pens Tezhip Fountain Pen - White Ft. Hendese & Şemse",
+  "link": "https://www.penboutique.com/products/zek-pens-tezhip-fountain-pen-white-ft-hendese-semse",
+  "summary": "Vendor: Zek Pens Type: Fountain Price: 530.00 Zek Pens Fountain Pen | Turkish Handpainted - Hendese & Şemse on White Barrel Bring crisp, ceramic-inspired clarity to classical Ottoman book arts with the Zek Pens Turkish Handpainted Hendese & Şemse on White Barrel Fountain Pen .…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Zek-Pens-Tezhip-Fountain-Pen-White-Ft_-Hendese-Semse-Fountain-Zek-Pens-Extra-Fine.png?v=1797374780",
+  "published": "2026-12-15T11:48:19+00:00",
+  "date_kind": "published",
+  "snippet": "Esterbrook Big Ink Show - Circus Edition is now available to buy Buy Now",
+  "hl": [
+   "now available"
+  ],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
+  "uid": "9662bdd9ce659550",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Zek Pens Tezhip Fountain Pen - Hendese & Şemse",
+  "link": "https://www.penboutique.com/products/zek-pens-tezhip-fountain-pen-hendese-semse",
+  "summary": "Vendor: Zek Pens Type: Fountain Price: 530.00 Zek Pens Fountain Pen | Turkish Handpainted - Hendese & Şemse Celebrate the architectural symmetry and radiant geometry of classical Ottoman book arts with the Zek Pens Turkish Handpainted Hendese & Şemse Fountain Pen (also listed…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Zek-Pens-Tezhip-Fountain-Pen-Hendese-Semse-Fountain-Zek-Pens-Extra-Fine.png?v=1797374779",
+  "published": "2026-12-15T11:01:47+00:00",
+  "date_kind": "published",
+  "snippet": "Esterbrook Big Ink Show - Circus Edition is now available to buy Buy Now",
+  "hl": [
+   "now available"
+  ],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
+  "uid": "0b3fff5ce1b177ef",
+  "source": "Goldspot: New Releases",
+  "title": "Monteverde Axis Fountain Pen in Pluma Nocturna with 15ml Bottled Ink",
+  "link": "https://goldspot.com/products/monteverde-axis-fountain-pen-in-pluma-nocturna-with-15ml-bottled-ink",
+  "summary": "Vendor: Monteverde Pens Type: Fountain Pen Price: 56.70 Pluma Nocturna translates to \"night feather\" capturing the quiet beauty and mysterious elegance of a nocturnal wing gliding through the twilight sky. Inspired by these delicate forms and rich shadowy tones, the Monteverde…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/3a27450f-1c29-4950-b64e-4d4bf325af96.jpg?v=1797019657",
+  "published": "2026-12-15T05:00:00+00:00",
+  "date_kind": "published",
+  "snippet": "In this Goldspot-exclusive, 300 piece limited edition, each pen is individually numbered on the cap band. We are also including a 15ml bottle of matching Pluma Nocturna ink specially formulated for this pen.",
+  "hl": [
+   "limited edition"
+  ],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Monteverde"
+  ],
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Goldspot: Exclusives",
+    "link": "https://goldspot.com/products/monteverde-axis-fountain-pen-in-pluma-nocturna-with-15ml-bottled-ink"
+   }
+  ]
+ },
+ {
+  "uid": "a0cc3a895a5cd455",
+  "source": "Goldspot: Exclusives",
+  "title": "Monteverde Axis Fountain Pen in Pluma Nocturna with 15ml Bottled Ink",
+  "link": "https://goldspot.com/products/monteverde-axis-fountain-pen-in-pluma-nocturna-with-15ml-bottled-ink",
+  "summary": "Vendor: Monteverde Pens Type: Fountain Pen Price: 56.70 Pluma Nocturna translates to \"night feather\" capturing the quiet beauty and mysterious elegance of a nocturnal wing gliding through the twilight sky. Inspired by these delicate forms and rich shadowy tones, the Monteverde…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/3a27450f-1c29-4950-b64e-4d4bf325af96.jpg?v=1797019657",
+  "published": "2026-12-15T05:00:00+00:00",
+  "date_kind": "published",
+  "snippet": "In this Goldspot-exclusive, 300 piece limited edition, each pen is individually numbered on the cap band. We are also including a 15ml bottle of matching Pluma Nocturna ink specially formulated for this pen.",
+  "hl": [
+   "limited edition"
+  ],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Monteverde"
+  ],
+  "upcoming": false,
+  "dup_of": "0b3fff5ce1b177ef"
+ },
+ {
   "uid": "b96baca39c2c146b",
   "source": "Pen Boutique: Coming Soon",
   "title": "Dominant Industry Keyno 013 Fountain Pen - Clarity - Floating Cap(Limited Edition)",
@@ -21,7 +434,8 @@
   "release": true,
   "brands": [],
   "enrich_tries": 9,
-  "upcoming": true
+  "upcoming": true,
+  "dup_of": "7ba7e5f2ae472200"
  },
  {
   "uid": "293b9d28f413b114",
@@ -619,7 +1033,36 @@
   "retailer_src": true,
   "release": true,
   "brands": [],
-  "upcoming": true
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Pen Boutique: Limited Edition",
+    "link": "https://www.penboutique.com/products/dominant-industry-keyno-013-fountain-pen-clarity-limited-edition"
+   }
+  ]
+ },
+ {
+  "uid": "824efd48053b9c95",
+  "source": "Pen Boutique: Limited Edition",
+  "title": "Dominant Industry Keyno 013 Fountain Pen - Clarity (Limited Edition)",
+  "link": "https://www.penboutique.com/products/dominant-industry-keyno-013-fountain-pen-clarity-limited-edition",
+  "summary": "Vendor: Dominant Industry Type: Fountain Price: 149.00 Dominant Industry Fountain Pen | Key No. 013 Clarity (Limited Edition) Bring clean, transparent design from the Korean ink house known for its apothecary-style bottles to your daily writing with the Dominant Industry Key No.…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Dominant-Industry-Keyno-013-Fountain-Pen-Clarity-Limited-Edition-Fountain-Dominant-Industry-Extra-Fine.png?v=1797207065",
+  "published": "2026-12-13T23:04:18+00:00",
+  "date_kind": "published",
+  "snippet": "013 Clarity (Limited Edition)",
+  "hl": [
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "upcoming": false,
+  "dup_of": "7ba7e5f2ae472200"
  },
  {
   "uid": "0857d92770692b3a",
@@ -739,7 +1182,7 @@
   ],
   "enrich_tries": 9,
   "upcoming": false,
-  "dup_of": "201b18cfa8604ac7"
+  "dup_of": "616974c3101ab7e2"
  },
  {
   "uid": "7819b92828a86ea7",
@@ -763,7 +1206,7 @@
   ],
   "enrich_tries": 9,
   "upcoming": false,
-  "dup_of": "201b18cfa8604ac7"
+  "dup_of": "616974c3101ab7e2"
  },
  {
   "uid": "3f3e6b680ea5f23f",
@@ -789,7 +1232,7 @@
   ],
   "enrich_tries": 9,
   "upcoming": false,
-  "dup_of": "201b18cfa8604ac7"
+  "dup_of": "616974c3101ab7e2"
  },
  {
   "uid": "fc210097253c17a5",
@@ -1620,7 +2063,7 @@
   ],
   "enrich_tries": 9,
   "upcoming": false,
-  "dup_of": "201b18cfa8604ac7"
+  "dup_of": "616974c3101ab7e2"
  },
  {
   "uid": "201b18cfa8604ac7",
@@ -1645,12 +2088,7 @@
    "Ferris Wheel Press"
   ],
   "upcoming": false,
-  "also": [
-   {
-    "source": "Stilo e Stile (limited edition)",
-    "link": "https://www.stiloestile.com/en/fountain-pens/special-limited-edition/ferris-wheel-press-x-coca-cola-the-masque-set-fountain-pen-ink-midnight-black"
-   }
-  ]
+  "dup_of": "616974c3101ab7e2"
  },
  {
   "uid": "8d73cb98d5cdbefe",
@@ -1676,7 +2114,7 @@
   ],
   "enrich_tries": 9,
   "upcoming": false,
-  "dup_of": "201b18cfa8604ac7"
+  "dup_of": "616974c3101ab7e2"
  },
  {
   "uid": "10d31512a86cb736",
@@ -1769,6 +2207,87 @@
   ],
   "enrich_tries": 9,
   "upcoming": false
+ },
+ {
+  "uid": "62568a406fbcd173",
+  "source": "Goldspot: New Releases",
+  "title": "Ferris Wheel Press x Coca-Cola Masque Fountain Pen & 38ml Ink Set in Red",
+  "link": "https://goldspot.com/products/ferris-wheel-press-x-coca-cola-masque-fountain-pen-38ml-ink-set-in-red",
+  "summary": "Vendor: Ferris Wheel Press Type: Bottled Ink Price: 189.00 Celebrate timeless iconography and fine stationery craftsmanship with the officially licensed Ferris Wheel Press x Coca-Cola Masque Fountain Pen & 38ml Ink Set in Red. Crafted from precision-machined brass and finished…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/7e8443fd-ccfb-4678-9573-44cf96a851fe.jpg?v=1795498080",
+  "published": "2026-12-11T05:00:02+00:00",
+  "date_kind": "published",
+  "snippet": "Vendor: Ferris Wheel Press",
+  "hl": [],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "616974c3101ab7e2"
+ },
+ {
+  "uid": "455197d931817ad6",
+  "source": "Goldspot: New Releases",
+  "title": "Ferris Wheel Press x Coca-Cola Masque Fountain Pen & 38ml Ink Set in Midnight Black",
+  "link": "https://goldspot.com/products/ferris-wheel-press-x-coca-cola-masque-fountain-pen-38ml-ink-set-in-midnight-black",
+  "summary": "Vendor: Ferris Wheel Press Type: Bottled Ink Price: 189.00 Inspired by evening holiday festivities, the officially licensed Ferris Wheel Press x Coca-Cola Masque Fountain Pen & 38ml Ink Set in Midnight Black blends vintage nostalgia with refined design. Its precision-crafted…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/939b83a1-c785-4365-9fee-0276418e336f.jpg?v=1795498075",
+  "published": "2026-12-11T05:00:02+00:00",
+  "date_kind": "published",
+  "snippet": "Vendor: Ferris Wheel Press",
+  "hl": [],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "616974c3101ab7e2"
+ },
+ {
+  "uid": "616974c3101ab7e2",
+  "source": "Goldspot: New Releases",
+  "title": "Ferris Wheel Press x Coca-Cola Masque Fountain Pen & 38ml Ink Set in Georgia Green",
+  "link": "https://goldspot.com/products/ferris-wheel-press-x-coca-cola-masque-fountain-pen-38ml-ink-set-in-georgia-green",
+  "summary": "Vendor: Ferris Wheel Press Type: Bottled Ink Price: 189.00 Paying tribute to Coca-Cola’s rich design heritage, the officially licensed Ferris Wheel Press x Coca-Cola Masque Fountain Pen & 38ml Ink Set in Georgia Green is a standout collector’s piece. The precision-machined brass…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/9361ad68-0c80-4e3b-a23d-ed81f3964f72.jpg?v=1795498069",
+  "published": "2026-12-11T05:00:01+00:00",
+  "date_kind": "published",
+  "snippet": "Vendor: Ferris Wheel Press",
+  "hl": [],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Goulet: New Arrivals",
+    "link": "https://www.gouletpens.com/products/ferris-wheel-press-x-coca-cola-masque-pen-38ml-ink-set-midnight-black-limited-edition"
+   },
+   {
+    "source": "Stilo e Stile (limited edition)",
+    "link": "https://www.stiloestile.com/en/fountain-pens/special-limited-edition/ferris-wheel-press-x-coca-cola-the-masque-set-fountain-pen-ink-midnight-black"
+   }
+  ]
  },
  {
   "uid": "b52def9d9395fc0c",
@@ -1902,7 +2421,8 @@
    "Ferris Wheel Press"
   ],
   "enrich_tries": 9,
-  "upcoming": true
+  "upcoming": true,
+  "dup_of": "50799e694c776c44"
  },
  {
   "uid": "e46180ed15e3dbce",
@@ -1925,7 +2445,8 @@
    "Ferris Wheel Press"
   ],
   "enrich_tries": 9,
-  "upcoming": true
+  "upcoming": true,
+  "dup_of": "50799e694c776c44"
  },
  {
   "uid": "3548606ed6294b16",
@@ -1949,7 +2470,8 @@
   "brands": [
    "Ferris Wheel Press"
   ],
-  "upcoming": true
+  "upcoming": true,
+  "dup_of": "50799e694c776c44"
  },
  {
   "uid": "2ccacd8e837da420",
@@ -1973,7 +2495,8 @@
   "brands": [
    "Ferris Wheel Press"
   ],
-  "upcoming": true
+  "upcoming": true,
+  "dup_of": "50799e694c776c44"
  },
  {
   "uid": "58682138e986ef63",
@@ -1997,7 +2520,8 @@
   "brands": [
    "Ferris Wheel Press"
   ],
-  "upcoming": true
+  "upcoming": true,
+  "dup_of": "50799e694c776c44"
  },
  {
   "uid": "13831fb3306cdf9b",
@@ -2021,7 +2545,8 @@
   "brands": [
    "Ferris Wheel Press"
   ],
-  "upcoming": true
+  "upcoming": true,
+  "dup_of": "50799e694c776c44"
  },
  {
   "uid": "dbaa066abeb4ae69",
@@ -2044,7 +2569,8 @@
    "Ferris Wheel Press"
   ],
   "enrich_tries": 9,
-  "upcoming": true
+  "upcoming": true,
+  "dup_of": "2cbbfce14023984b"
  },
  {
   "uid": "c4ec2a52ab28eceb",
@@ -2067,7 +2593,8 @@
    "Ferris Wheel Press"
   ],
   "enrich_tries": 9,
-  "upcoming": true
+  "upcoming": true,
+  "dup_of": "2cbbfce14023984b"
  },
  {
   "uid": "73b673d87ece1166",
@@ -2090,7 +2617,8 @@
    "Ferris Wheel Press"
   ],
   "enrich_tries": 9,
-  "upcoming": true
+  "upcoming": true,
+  "dup_of": "2cbbfce14023984b"
  },
  {
   "uid": "6d0a77d58accc858",
@@ -3883,6 +4411,216 @@
   "enrich_tries": 9,
   "upcoming": false,
   "dup_of": "8dfb2523bacc119f"
+ },
+ {
+  "uid": "805e3303a1522f07",
+  "source": "Goldspot: New Releases",
+  "title": "Ferris Wheel Press x Demon Slayer Themed Masque Fountain Pen & 38ml Ink Set in Tanjiro Kamado - Limited Edition",
+  "link": "https://goldspot.com/products/ferris-wheel-press-x-demon-slayer-themed-masque-fountain-pen-38ml-ink-set-in-tanjiro-kamado-limited-edition",
+  "summary": "Vendor: Ferris Wheel Press Type: Pen and Pencil Sets Price: 190.00 Capture the undying resolve of Tanjiro Kamado with the Ferris Wheel Press x Demon Slayer Themed Masque Fountain Pen & 38ml Ink Set in Tanjiro Kamado - Limited Edition, an officially licensed centerpiece of the…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/838fb977-8752-4729-8e18-5008cc997ff6.png?v=1796667136",
+  "published": "2026-12-07T18:12:16+00:00",
+  "date_kind": "published",
+  "snippet": "Capture the undying resolve of Tanjiro Kamado with the Ferris Wheel Press x Demon Slayer Themed Masque Fountain Pen & 38ml Ink Set in Tanjiro Kamado - Limited Edition, an officially licensed centerpiece of the Demon Slayer writing collection.",
+  "hl": [
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "upcoming": false,
+  "dup_of": "50799e694c776c44"
+ },
+ {
+  "uid": "35221a83b779c79d",
+  "source": "Goldspot: New Releases",
+  "title": "Ferris Wheel Press x Demon Slayer Themed Masque Fountain Pen & 38ml Ink Set in Muzan Kibutsuji - Limited Edition",
+  "link": "https://goldspot.com/products/ferris-wheel-press-x-demon-slayer-themed-masque-fountain-pen-38ml-ink-set-in-muzan-kibutsuji-limited-edition",
+  "summary": "Vendor: Ferris Wheel Press Type: Pen and Pencil Sets Price: 190.00 Command the formidable presence of Muzan Kibutsuji with the Ferris Wheel Press x Demon Slayer Themed Masque Fountain Pen & 38ml Ink Set in Muzan Kibutsuji - Limited Edition, an officially licensed centerpiece of…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/0348703e-3357-4e42-bc59-d29a8a0fb577.png?v=1796667129",
+  "published": "2026-12-07T18:12:09+00:00",
+  "date_kind": "published",
+  "snippet": "Command the formidable presence of Muzan Kibutsuji with the Ferris Wheel Press x Demon Slayer Themed Masque Fountain Pen & 38ml Ink Set in Muzan Kibutsuji - Limited Edition, an officially licensed centerpiece of the Demon Slayer writing collection.",
+  "hl": [
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "upcoming": false,
+  "dup_of": "50799e694c776c44"
+ },
+ {
+  "uid": "50799e694c776c44",
+  "source": "Goldspot: New Releases",
+  "title": "Ferris Wheel Press x Demon Slayer Themed Masque Fountain Pen & 38ml Ink Set in Nezuko Kamado - Limited Edition",
+  "link": "https://goldspot.com/products/ferris-wheel-press-x-demon-slayer-themed-masque-fountain-pen-38ml-ink-set-in-nezuko-kamado-limited-edition",
+  "summary": "Vendor: Ferris Wheel Press Type: Pen and Pencil Sets Price: 190.00 Capture the quiet strength and devotion of Nezuko Kamado with the Ferris Wheel Press x Demon Slayer Themed Masque Fountain Pen & 38ml Ink Set in Nezuko Kamado - Limited Edition, an officially licensed centerpiece…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/96da8854-54a6-46f1-b202-1f7909801a65.png?v=1796667126",
+  "published": "2026-12-07T18:12:07+00:00",
+  "date_kind": "published",
+  "snippet": "Capture the quiet strength and devotion of Nezuko Kamado with the Ferris Wheel Press x Demon Slayer Themed Masque Fountain Pen & 38ml Ink Set in Nezuko Kamado - Limited Edition, an officially licensed centerpiece of the Demon Slayer writing collection.",
+  "hl": [
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Goulet: Coming Soon",
+    "link": "https://www.gouletpens.com/products/ferris-wheel-press-demon-slayer-masque-fountain-pen-38ml-ink-set-nezuko-kamado-limited-edition"
+   },
+   {
+    "source": "Goulet: New Arrivals",
+    "link": "https://www.gouletpens.com/products/ferris-wheel-press-demon-slayer-nezuko-kamado-38ml-bottled-ink"
+   }
+  ]
+ },
+ {
+  "uid": "63df54d92a47eaf2",
+  "source": "Goldspot: New Releases",
+  "title": "Ferris Wheel Press x Demon Slayer Themed Masque Fountain Pen & 10ml Ink Set in Muzan Kibutsuji",
+  "link": "https://goldspot.com/products/ferris-wheel-press-x-demon-slayer-themed-masque-fountain-pen-10ml-ink-set-in-muzan-kibutsuji",
+  "summary": "Vendor: Ferris Wheel Press Type: Pen and Pencil Sets Price: 65.00 Command the formidable presence of Muzan Kibutsuji with the Ferris Wheel Press x Demon Slayer Themed Masque Fountain Pen & 10ml Ink Set in Muzan Kibutsuji, an officially licensed highlight of the Demon Slayer…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/a5980027-03d3-4756-84f2-5795cbc2fb5c.png?v=1796667123",
+  "published": "2026-12-07T18:12:04+00:00",
+  "date_kind": "published",
+  "snippet": "Vendor: Ferris Wheel Press",
+  "hl": [],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "2cbbfce14023984b"
+ },
+ {
+  "uid": "2cbbfce14023984b",
+  "source": "Goldspot: New Releases",
+  "title": "Ferris Wheel Press x Demon Slayer Themed Masque Fountain Pen & 10ml Ink Set in Tanjiro Kamado",
+  "link": "https://goldspot.com/products/ferris-wheel-press-x-demon-slayer-themed-masque-fountain-pen-10ml-ink-set-in-tanjiro-kamado",
+  "summary": "Vendor: Ferris Wheel Press Type: Pen and Pencil Sets Price: 65.00 Honor the unwavering resolve of Tanjiro Kamado with the Ferris Wheel Press x Demon Slayer Themed Masque Fountain Pen & 10ml Ink Set in Tanjiro Kamado, an officially licensed highlight of the Demon Slayer writing…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/ccd28996-ae5f-4d05-b274-8e74400e6976.png?v=1796667115",
+  "published": "2026-12-07T18:11:56+00:00",
+  "date_kind": "published",
+  "snippet": "Vendor: Ferris Wheel Press",
+  "hl": [],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Goulet: Coming Soon",
+    "link": "https://www.gouletpens.com/products/ferris-wheel-press-demon-slayer-masque-resin-fountain-pen-10ml-ink-set-muzan-kibutsuji"
+   },
+   {
+    "source": "Goulet: New Arrivals",
+    "link": "https://www.gouletpens.com/products/ferris-wheel-press-demon-slayer-masque-resin-fountain-pen-10ml-ink-set-muzan-kibutsuji"
+   }
+  ]
+ },
+ {
+  "uid": "043126f66530ad43",
+  "source": "Goldspot: New Releases",
+  "title": "Ferris Wheel Press x Demon Slayer Bottled Ink in Tanjiro Kamado - 38 mL",
+  "link": "https://goldspot.com/products/ferris-wheel-press-x-demon-slayer-bottled-ink-in-tanjiro-kamado-38-ml",
+  "summary": "Vendor: Ferris Wheel Press Type: Bottled Ink Price: 49.00 Honor the unwavering resolve and compassion of Tanjiro Kamado with the Ferris Wheel Press x Demon Slayer Bottled Ink in Tanjiro Kamado. Inspired by the vivid teal-jade checks of his iconic haori and his Nichirin blade,…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/16cb3e30-5ed3-458c-9c35-7494a0c54049.png?v=1796667112",
+  "published": "2026-12-07T18:11:53+00:00",
+  "date_kind": "published",
+  "snippet": "Vendor: Ferris Wheel Press",
+  "hl": [],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "9d3cf86e8223dbb2",
+  "source": "Goldspot: New Releases",
+  "title": "Ferris Wheel Press x Demon Slayer Bottled Ink in Nezuko Kamado - 38 mL",
+  "link": "https://goldspot.com/products/ferris-wheel-press-x-demon-slayer-bottled-ink-in-nezuko-kamado-38-ml",
+  "summary": "Vendor: Ferris Wheel Press Type: Bottled Ink Price: 49.00 Honor the quiet strength and devotion of Nezuko Kamado with the Ferris Wheel Press x Demon Slayer Bottled Ink in Nezuko Kamado. Inspired by the ethereal rose hues of her signature kimono, her bamboo muzzle, and her…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/7301ff2d-f89c-4b5b-b6e5-3641617e88eb.png?v=1796667109",
+  "published": "2026-12-07T18:11:50+00:00",
+  "date_kind": "published",
+  "snippet": "Vendor: Ferris Wheel Press",
+  "hl": [],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "11854ae83e0a9434",
+  "source": "Goldspot: New Releases",
+  "title": "Ferris Wheel Press x Demon Slayer Bottled Ink in Muzan Kibutsuji - 38 mL",
+  "link": "https://goldspot.com/products/ferris-wheel-press-x-demon-slayer-bottled-ink-in-muzan-kibutsuji-38-ml",
+  "summary": "Vendor: Ferris Wheel Press Type: Bottled Ink Price: 49.00 Channel the merciless power and tailored elegance of Muzan Kibutsuji with the Ferris Wheel Press x Demon Slayer Bottled Ink in Muzan Kibutsuji. Inspired by his commanding presence, theatrical shadows, and the unsettling…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/614c4312-9d4e-4e85-b486-aaa1e123242b.png?v=1796667107",
+  "published": "2026-12-07T18:11:49+00:00",
+  "date_kind": "published",
+  "snippet": "Vendor: Ferris Wheel Press",
+  "hl": [],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
  },
  {
   "uid": "b0218b3945270849",
@@ -20316,6 +21054,90 @@
   "snippet": "One 40ml glass bottle of Colorverse L2 Point blue fountain pen ink, part of the season 9 Cosmic Dawn series. Colorverse inks are made in South Korea.",
   "hl": [],
   "first_seen": "2026-12-10T20:51:09.568418+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
+  "uid": "c416c3c03e7d2869",
+  "source": "Goulet: Coming Soon",
+  "title": "Colorverse Hycean K2-18B - Ink Sample",
+  "link": "https://www.gouletpens.com/products/colorverse-hycean-k2-18b-ink-sample",
+  "summary": "Vendor: Colorverse Type: Ink Samples Price: 3.00 2ml fountain pen ink sample of Colorverse Hycean K2-18B in a labeled plastic vial.",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/ColorverseSeason9Hycean-k2-18Bstock-3.jpg?v=1792074733",
+  "published": "2026-10-15T17:33:22+00:00",
+  "date_kind": "published",
+  "snippet": "2ml fountain pen ink sample of Colorverse Hycean K2-18B in a labeled plastic vial.",
+  "hl": [],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
+  "uid": "bc1268c8a1429644",
+  "source": "Goulet: Coming Soon",
+  "title": "Colorverse CEERS-93316 - Ink Sample",
+  "link": "https://www.gouletpens.com/products/colorverse-ceers-93316-ink-sample",
+  "summary": "Vendor: Colorverse Type: Ink Samples Price: 3.00 2ml fountain pen ink sample of Colorverse CEERS-93316 in a labeled plastic vial.",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/ColorverseSeason9CEERS-93316stock-3.jpg?v=1792073635",
+  "published": "2026-10-15T17:33:20+00:00",
+  "date_kind": "published",
+  "snippet": "2ml fountain pen ink sample of Colorverse CEERS-93316 in a labeled plastic vial.",
+  "hl": [],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
+  "uid": "2e44f6ed0c43ae03",
+  "source": "Goulet: Coming Soon",
+  "title": "Colorverse SMACS 0723 - Ink Sample",
+  "link": "https://www.gouletpens.com/products/colorverse-smacs-0723-ink-sample",
+  "summary": "Vendor: Colorverse Type: Ink Samples Price: 3.00 2ml fountain pen ink sample of Colorverse SMACS 0723 in a labeled plastic vial.",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/ColorverseSeason9SMACS0723stock-3.jpg?v=1792073481",
+  "published": "2026-10-15T17:33:19+00:00",
+  "date_kind": "published",
+  "snippet": "2ml fountain pen ink sample of Colorverse SMACS 0723 in a labeled plastic vial.",
+  "hl": [],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
+  "uid": "ba89c29ff4c82d29",
+  "source": "Goulet: Coming Soon",
+  "title": "Colorverse L2 Point - Ink Sample",
+  "link": "https://www.gouletpens.com/products/colorverse-l2-point-ink-sample",
+  "summary": "Vendor: Colorverse Type: Ink Samples Price: 3.00 2ml fountain pen ink sample of Colorverse L2 Point in a labeled plastic vial.",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/ColorverseSeason9Hycean-k2-18Bstock-3.jpg?v=1792074733",
+  "published": "2026-10-15T17:33:17+00:00",
+  "date_kind": "published",
+  "snippet": "2ml fountain pen ink sample of Colorverse L2 Point in a labeled plastic vial.",
+  "hl": [],
+  "first_seen": "2026-12-16T01:08:09.895235+00:00",
   "tier": "release",
   "upcoming_own": true,
   "ttl_days": 75,
