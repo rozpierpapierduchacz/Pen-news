@@ -1,5 +1,102 @@
 [
  {
+  "uid": "f6f4ee9518179f40",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Diplomat Aero Fountain Pen - Peach Taffy (Pen Boutique Exclusive)",
+  "link": "https://www.penboutique.com/products/diplomat-aero-fountain-pen-peach-taffy-pen-boutique-exclusive",
+  "summary": "Vendor: Diplomat Pen Type: Fountain Price: 196.00 Diplomat Fountain Pen | Aero - Peach Taffy (Pen Boutique Exclusive) Bring a soft, sunlit twist to German precision engineering with the Diplomat Aero Peach Taffy Fountain Pen , a Pen Boutique Exclusive edition of Diplomat’s…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/8W6A3446_2.jpg?v=1797449499",
+  "published": "2026-12-17T03:18:42+00:00",
+  "date_kind": "published",
+  "snippet": "Bring a soft, sunlit twist to German precision engineering with the Diplomat Aero Peach Taffy Fountain Pen , a Pen Boutique Exclusive edition of Diplomat’s iconic Zeppelin-inspired flagship.",
+  "hl": [
+   "Exclusive edition"
+  ],
+  "first_seen": "2026-12-17T11:39:15.505252+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Diplomat"
+  ],
+  "upcoming": false
+ },
+ {
+  "uid": "151c0add2cfe2dd1",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Lennon Tool Bar 2025 Spring Ink Bottle – Vol. 3: 杜鵑Azalea – 30ml",
+  "link": "https://www.penboutique.com/products/lennon-tool-bar-2025-spring-ink-bottle-vol-3-%E6%9D%9C%E9%B5%91azalea-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Refill - Bottled Ink Price: 22.00 Let Your Words Bloom with the Beauty of Spring. Inspired by the graceful beauty of azalea blossoms, the Lennon Tool Bar Ink Pretty Vol. 3 – Azalea brings a touch of floral charm to everyday writing. Part of the…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Lennon-Tool-Bar-2025-Spring-Ink-Bottle-Vol_-3-Du-Juan-Azalea-30ml-Refill-Bottled-Ink-Lennon-Tool-Bar.jpg?v=1797461182",
+  "published": "2026-12-17T00:01:33+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-17T11:39:15.505252+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": true,
+  "dup_of": "e65421888c479bc4"
+ },
+ {
+  "uid": "fcce8c8664a48aee",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Sailor Ink Studio 2026 Bottled Ink - 20ml",
+  "link": "https://www.penboutique.com/products/sailor-ink-studio-2026-bottled-ink-20ml",
+  "summary": "Vendor: Sailor Pens Type: Refill - Bottled Ink Price: 20.00 50 Shades of Inspiration. One Ink Studio. Endless Ways to Create. Bring more color to every writing experience with the Sailor Ink Studio Bottled Ink collection. Featuring 50 distinctive shades, this collection invites…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/IMG_3208.heic?v=1797456890",
+  "published": "2026-12-16T21:16:38+00:00",
+  "date_kind": "published",
+  "snippet": "Type: Refill - Bottled Ink",
+  "hl": [],
+  "first_seen": "2026-12-17T11:39:15.505252+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "64a22da61a14e13f"
+ },
+ {
+  "uid": "e402c8cb4075c607",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Ink Studio Bottled Ink No. 964 - 20mL",
+  "link": "https://goldspot.com/products/sailor-ink-studio-bottled-ink-no-964-20ml-1",
+  "summary": "Vendor: Sailor Pens Type: Bottled Ink Price: 20.00 Sailor Ink Studio No. 964 is a rich, deep forest green with a beautiful medium purple sheen and medium shading properties. Its dark, nature-inspired green base is complemented by subtle purple sheen, creating an elegant contrast…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/a44a52d9-16b1-4945-a38d-22bb5171fda6.jpg?v=1797449179",
+  "published": "2026-12-16T19:26:20+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Ink Studio No. 964 is a rich, deep forest green with a beautiful medium purple sheen and medium shading properties.",
+  "hl": [],
+  "first_seen": "2026-12-17T11:39:15.505252+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "64a22da61a14e13f"
+ },
+ {
   "uid": "dc29c44ae17fcbea",
   "source": "Swastik Penn: Hongdian",
   "title": "HONGDIAN, Fountain Pen - M2 Mini BROWN.",
@@ -7299,6 +7396,10 @@
    {
     "source": "Goulet: New Arrivals",
     "link": "https://www.gouletpens.com/products/sailor-ink-studio-232-ink-sample"
+   },
+   {
+    "source": "Pen Boutique: New Arrivals",
+    "link": "https://www.penboutique.com/products/sailor-ink-studio-2026-bottled-ink-20ml"
    }
   ]
  },
