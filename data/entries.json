@@ -1,5 +1,769 @@
 [
  {
+  "uid": "bded52b9d2d367ca",
+  "source": "Stilo e Stile (limited edition)",
+  "title": "Pilot Kakuno Fountain Pen Tsuki-Yo Limited Edition",
+  "link": "https://www.stiloestile.com/en/fountain-pens/special-limited-edition/pilot-kakuno-fountain-pen-tsuki-yo-limited-edition",
+  "summary": "",
+  "image": "https://www.stiloestile.com/72149-large_default/pilot-kakuno-fountain-pen-tsuki-yo-limited-edition.jpg",
+  "published": "2026-12-18T11:16:30.295435+00:00",
+  "date_kind": "detected",
+  "snippet": "With Landscape Colours , Pilot reimagines its beloved Kakuno in a limited edition collection inspired by the natural landscapes evoked by Iroshizuku inks.",
+  "hl": [
+   "reimagines",
+   "limited edition"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Pilot"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "5b5c72076e4d256b",
+  "source": "Stilo e Stile (limited edition)",
+  "title": "Pilot Kakuno Fountain Pen Sui-Gyoku Limited Edition",
+  "link": "https://www.stiloestile.com/en/fountain-pens/special-limited-edition/pilot-kakuno-fountain-pen-sui-gyoku-limited-edition",
+  "summary": "",
+  "image": "https://www.stiloestile.com/72155-large_default/pilot-kakuno-fountain-pen-sui-gyoku-limited-edition.jpg",
+  "published": "2026-12-18T11:16:30.295435+00:00",
+  "date_kind": "detected",
+  "snippet": "With Landscape Colours , Pilot reimagines its beloved Kakuno in a limited edition collection inspired by the natural landscapes evoked by Iroshizuku inks.",
+  "hl": [
+   "reimagines",
+   "limited edition"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Pilot"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "881e9858843a07b3",
+  "source": "Stilo e Stile (limited edition)",
+  "title": "Pilot Kakuno Fountain Pen Fuyu-Syogun Limited Edition",
+  "link": "https://www.stiloestile.com/en/fountain-pens/special-limited-edition/pilot-kakuno-fountain-pen-fuyu-syogun-limited-edition",
+  "summary": "",
+  "image": "https://www.stiloestile.com/72161-large_default/pilot-kakuno-fountain-pen-fuyu-syogun-limited-edition.jpg",
+  "published": "2026-12-18T11:16:30.295435+00:00",
+  "date_kind": "detected",
+  "snippet": "With Landscape Colours , Pilot reimagines its beloved Kakuno in a limited edition collection inspired by the natural landscapes evoked by Iroshizuku inks.",
+  "hl": [
+   "reimagines",
+   "limited edition"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Pilot"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "4a0aa1f35d28cb64",
+  "source": "Swastik Penn: Hongdian",
+  "title": "HONGDIAN, Fountain Pen - C2 | YELLOW.",
+  "link": "https://www.swastikpenn.com/products/hongdian-fountain-pen-c2-yellow-fine",
+  "summary": "Vendor: HONGDIAN Type: FOUNTAIN PEN Price: 1750.00 Modern Meets Retro Aesthetics: This pen embodies a unique lifestyle aesthetic, blending modern materials with vintage design elements. It reflects the ethos of a minority lifestyle, offering an enduring exploration of timeless…",
+  "image": "https://cdn.shopify.com/s/files/1/0032/7365/4317/files/HONGDIAN-FOUNTAIN-PEN-C2-YELLOW-01.png?v=1782993834",
+  "published": "2026-12-18T10:15:18+00:00",
+  "date_kind": "published",
+  "snippet": "Modern Meets Retro Aesthetics: This pen embodies a unique lifestyle aesthetic, blending modern materials with vintage design elements.",
+  "hl": [],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "HongDian"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "6eb1e481ad65cfe2",
+  "source": "Cult Pens: What's New",
+  "title": "Namiki Yukari Wolf Moon Fountain Pen Limited Edition",
+  "link": "https://cultpens.com/products/namiki-yukari-wolf-moon-fountain-pen-limited-edition",
+  "summary": "Vendor: Namiki Type: Fountain Pens Price: 3500.00 The Namiki Yukari Wolf Moon is a limited-edition maki-e fountain pen named after the Wolf Moon, the first full moon of January. A white wolf stands in a moonlit winter forest, built up from silver powder and layered lacquers in…",
+  "image": "https://cdn.shopify.com/s/files/1/0659/6388/4787/files/NM00012-02.jpg?v=1797519233",
+  "published": "2026-12-18T09:33:25+00:00",
+  "date_kind": "published",
+  "snippet": "Limited edition of 300 pieces worldwide",
+  "hl": [
+   "Limited edition"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Namiki"
+  ],
+  "upcoming": false,
+  "dup_of": "293b9d28f413b114"
+ },
+ {
+  "uid": "0d16f95140f34aed",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Ferris Wheel Press x Demon Slayer Masque Fountain Pen and 38ml Ink Set - Tanjiro Kamado (Limited Edition)",
+  "link": "https://www.penboutique.com/products/ferris-wheel-press-demon-slayer-masque-gift-set-tanjiro-kamado-limited-edition",
+  "summary": "Vendor: Ferris Wheel Press Type: Fountain Pen Set Price: 190.00 Unwavering Resolve, Elegance in Every Stroke. Description Inspired by the courage and compassion of Tanjiro Kamado, the Ferris Wheel Press x Demon Slayer Masque Gift Set combines intricate Japanese anime artistry…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/8W6A3451_2.jpg?v=1797459364",
+  "published": "2026-12-18T01:40:25+00:00",
+  "date_kind": "published",
+  "snippet": "Officially licensed Demon Slayer limited edition, presented in an intricately decorated collectible gift box.",
+  "hl": [
+   "limited edition"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "upcoming": false,
+  "dup_of": "50799e694c776c44"
+ },
+ {
+  "uid": "c25eb483e08c8c90",
+  "source": "Pen Boutique: Limited Edition",
+  "title": "Ferris Wheel Press x Demon Slayer Masque Fountain Pen and 38ml Ink Set - Tanjiro Kamado (Limited Edition)",
+  "link": "https://www.penboutique.com/products/ferris-wheel-press-demon-slayer-masque-gift-set-tanjiro-kamado-limited-edition",
+  "summary": "Vendor: Ferris Wheel Press Type: Fountain Pen Set Price: 190.00 Unwavering Resolve, Elegance in Every Stroke. Description Inspired by the courage and compassion of Tanjiro Kamado, the Ferris Wheel Press x Demon Slayer Masque Gift Set combines intricate Japanese anime artistry…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/8W6A3451_2.jpg?v=1797459364",
+  "published": "2026-12-18T01:40:25+00:00",
+  "date_kind": "published",
+  "snippet": "Officially licensed Demon Slayer limited edition, presented in an intricately decorated collectible gift box.",
+  "hl": [
+   "limited edition"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "upcoming": false,
+  "dup_of": "50799e694c776c44"
+ },
+ {
+  "uid": "07a488c425d7c097",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Ferris Wheel Press x Demon Slayer Masque Fountain Pen and 38ml Ink Set - Nezuko Kamado (Limited Edition)",
+  "link": "https://www.penboutique.com/products/ferris-wheel-press-demon-slayer-masque-gift-set-nezuko-kamado-limited-edition",
+  "summary": "Vendor: Ferris Wheel Press Type: Fountain Pen Set Price: 190.00 Quiet Strength, Grace in Every Stroke. Description Inspired by the gentle spirit and unwavering resilience of Nezuko Kamado, the Ferris Wheel Press x Demon Slayer Masque Gift Set blends delicate Japanese anime…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/8W6A3457_2.jpg?v=1797529307",
+  "published": "2026-12-18T01:40:06+00:00",
+  "date_kind": "published",
+  "snippet": "Officially licensed Demon Slayer limited edition, presented in an intricately decorated collectible gift box.",
+  "hl": [
+   "limited edition"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "upcoming": false,
+  "dup_of": "50799e694c776c44"
+ },
+ {
+  "uid": "425a204edf463b4d",
+  "source": "Pen Boutique: Limited Edition",
+  "title": "Ferris Wheel Press x Demon Slayer Masque Fountain Pen and 38ml Ink Set - Nezuko Kamado (Limited Edition)",
+  "link": "https://www.penboutique.com/products/ferris-wheel-press-demon-slayer-masque-gift-set-nezuko-kamado-limited-edition",
+  "summary": "Vendor: Ferris Wheel Press Type: Fountain Pen Set Price: 190.00 Quiet Strength, Grace in Every Stroke. Description Inspired by the gentle spirit and unwavering resilience of Nezuko Kamado, the Ferris Wheel Press x Demon Slayer Masque Gift Set blends delicate Japanese anime…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/8W6A3457_2.jpg?v=1797529307",
+  "published": "2026-12-18T01:40:06+00:00",
+  "date_kind": "published",
+  "snippet": "Officially licensed Demon Slayer limited edition, presented in an intricately decorated collectible gift box.",
+  "hl": [
+   "limited edition"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "upcoming": false,
+  "dup_of": "50799e694c776c44"
+ },
+ {
+  "uid": "b7e1c5156fc7d1c2",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Ferris Wheel Press x Demon Slayer Masque Fountain Pen and 38ml Ink Set - Muzan Kibutsuji (Limited Edition)",
+  "link": "https://www.penboutique.com/products/ferris-wheel-press-demon-slayer-masque-fountain-pen-38ml-ink-set-muzan-kibutsuji-limited-edition",
+  "summary": "Vendor: Ferris Wheel Press Type: Fountain Pen Set Price: 190.00 Commanding Elegance, Shrouded in Darkness. Description Inspired by the formidable presence and tailored elegance of Muzan Kibutsuji, the Ferris Wheel Press x Demon Slayer Masque Fountain Pen and 38ml Ink Set…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/8W6A3477_2.jpg?v=1797545788",
+  "published": "2026-12-18T01:39:23+00:00",
+  "date_kind": "published",
+  "snippet": "Officially licensed Demon Slayer limited edition, presented in an intricately decorated collectible gift box.",
+  "hl": [
+   "limited edition"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "upcoming": false,
+  "dup_of": "50799e694c776c44"
+ },
+ {
+  "uid": "1ca74c5a68eadef9",
+  "source": "Pen Boutique: Limited Edition",
+  "title": "Ferris Wheel Press x Demon Slayer Masque Fountain Pen and 38ml Ink Set - Muzan Kibutsuji (Limited Edition)",
+  "link": "https://www.penboutique.com/products/ferris-wheel-press-demon-slayer-masque-fountain-pen-38ml-ink-set-muzan-kibutsuji-limited-edition",
+  "summary": "Vendor: Ferris Wheel Press Type: Fountain Pen Set Price: 190.00 Commanding Elegance, Shrouded in Darkness. Description Inspired by the formidable presence and tailored elegance of Muzan Kibutsuji, the Ferris Wheel Press x Demon Slayer Masque Fountain Pen and 38ml Ink Set…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/8W6A3477_2.jpg?v=1797545788",
+  "published": "2026-12-18T01:39:23+00:00",
+  "date_kind": "published",
+  "snippet": "Officially licensed Demon Slayer limited edition, presented in an intricately decorated collectible gift box.",
+  "hl": [
+   "limited edition"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "upcoming": false,
+  "dup_of": "50799e694c776c44"
+ },
+ {
+  "uid": "76b288583041ccd5",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Ferris Wheel Press x Demon Slayer Masque Fountain Pen and 10ml Ink Set - Nezuko Kamado (Limited Edition)",
+  "link": "https://www.penboutique.com/products/ferris-wheel-press-x-demon-slayer-masque-fountain-pen-and-10ml-ink-set-nezuko-kamado-limited-edition",
+  "summary": "Vendor: Ferris Wheel Press Type: Fountain Pen Set Price: 65.00 Gentle Spirit, Enduring Strength. Description Celebrate the quiet strength and resilience of Nezuko Kamado with the Ferris Wheel Press x Demon Slayer Masque Fountain Pen and 10ml Ink Set. Crafted from high-quality…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Ferris-Wheel-Press-x-Demon-Slayer-Masque-Fountain-Pen-and-10ml-Ink-Set-Nezuko-Kamado-Limited-Edition-Fountain-Pen-Set-Ferris-Wheel-Press.jpg?v=1797461186",
+  "published": "2026-12-17T23:16:08+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "2cbbfce14023984b"
+ },
+ {
+  "uid": "1e5bc999b7bc524d",
+  "source": "Pen Boutique: Limited Edition",
+  "title": "Ferris Wheel Press x Demon Slayer Masque Fountain Pen and 10ml Ink Set - Nezuko Kamado (Limited Edition)",
+  "link": "https://www.penboutique.com/products/ferris-wheel-press-x-demon-slayer-masque-fountain-pen-and-10ml-ink-set-nezuko-kamado-limited-edition",
+  "summary": "Vendor: Ferris Wheel Press Type: Fountain Pen Set Price: 65.00 Gentle Spirit, Enduring Strength. Description Celebrate the quiet strength and resilience of Nezuko Kamado with the Ferris Wheel Press x Demon Slayer Masque Fountain Pen and 10ml Ink Set. Crafted from high-quality…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Ferris-Wheel-Press-x-Demon-Slayer-Masque-Fountain-Pen-and-10ml-Ink-Set-Nezuko-Kamado-Limited-Edition-Fountain-Pen-Set-Ferris-Wheel-Press.jpg?v=1797461186",
+  "published": "2026-12-17T23:16:08+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "2cbbfce14023984b"
+ },
+ {
+  "uid": "f84105dbfebd8ccd",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Ferris Wheel Press x Demon Slayer Masque Fountain Pen and 10ml Ink Set - Tanjiro Kamado (Limited Edition)",
+  "link": "https://www.penboutique.com/products/ferris-wheel-press-x-demon-slayer-masque-fountain-pen-and-10ml-ink-set-tanjiro-kamado-limited-edition",
+  "summary": "Vendor: Ferris Wheel Press Type: Fountain Pen Set Price: 65.00 Ferris Wheel Press Gift Sets - Tanjiro Kamado (Demon Slayer Masque Fountain Pen & 10ml Ink Set) Honor the unwavering resolve and compassion of Demon Slayer: Kimetsu no Yaiba ’s hero with the officially licensed…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Ferris-Wheel-Press-x-Demon-Slayer-Masque-Fountain-Pen-and-10ml-Ink-Set-Tanjiro-Kamado-Limited-Edition-Fountain-Pen-Set-Ferris-Wheel-Press.jpg?v=1797547615",
+  "published": "2026-12-17T23:15:16+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "2cbbfce14023984b"
+ },
+ {
+  "uid": "bedd3a000b84bae2",
+  "source": "Pen Boutique: Limited Edition",
+  "title": "Ferris Wheel Press x Demon Slayer Masque Fountain Pen and 10ml Ink Set - Tanjiro Kamado (Limited Edition)",
+  "link": "https://www.penboutique.com/products/ferris-wheel-press-x-demon-slayer-masque-fountain-pen-and-10ml-ink-set-tanjiro-kamado-limited-edition",
+  "summary": "Vendor: Ferris Wheel Press Type: Fountain Pen Set Price: 65.00 Ferris Wheel Press Gift Sets - Tanjiro Kamado (Demon Slayer Masque Fountain Pen & 10ml Ink Set) Honor the unwavering resolve and compassion of Demon Slayer: Kimetsu no Yaiba ’s hero with the officially licensed…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Ferris-Wheel-Press-x-Demon-Slayer-Masque-Fountain-Pen-and-10ml-Ink-Set-Tanjiro-Kamado-Limited-Edition-Fountain-Pen-Set-Ferris-Wheel-Press.jpg?v=1797547615",
+  "published": "2026-12-17T23:15:16+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "2cbbfce14023984b"
+ },
+ {
+  "uid": "9263e8eae446566c",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Ferris Wheel Press Signature Ink Bottle - Demon Slayer Muzan Kibutsuji - 38ml",
+  "link": "https://www.penboutique.com/products/ferris-wheel-press-signature-ink-bottle-demon-slayer-muzan-kibutsuji-38ml",
+  "summary": "Vendor: Ferris Wheel Press Type: Refill - Bottled Ink Price: 49.00 Ferris Wheel Press Ink Bottle | Demon Slayer Muzan Kibutsuji (38ml) Write with the merciless presence of Demon Slayer: Kimetsu no Yaiba ’s ultimate antagonist with the officially licensed Ferris Wheel Press Demon…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Ferris-Wheel-Press-Signature-Ink-Bottle-Demon-Slayer-Muzan-Kibutsuji-38ml-Refill-Bottled-Ink-Ferris-Wheel-Press.jpg?v=1797547628",
+  "published": "2026-12-17T23:14:38+00:00",
+  "date_kind": "published",
+  "snippet": "Formulated as a saturated, cursed-black fountain pen ink, this original shade reveals a sinister red sheen across the page, capturing Muzan’s cold dominance and ruthless elegance.",
+  "hl": [
+   "reveals"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "upcoming": false,
+  "dup_of": "50799e694c776c44"
+ },
+ {
+  "uid": "912b95e95955f50f",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Ferris Wheel Press Signature Ink Bottle - Demon Slayer Nezuko Kamado - 38ml",
+  "link": "https://www.penboutique.com/products/ferris-wheel-press-signature-ink-bottle-demon-slayer-nezuko-kamado-38ml",
+  "summary": "Vendor: Ferris Wheel Press Type: Refill - Bottled Ink Price: 49.00 Ferris Wheel Press Ink Bottle | Demon Slayer Nezuko Kamado (38ml) Honor the quiet strength and unwavering devotion of Demon Slayer: Kimetsu no Yaiba ’s beloved heroine with the officially licensed Ferris Wheel…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Ferris-Wheel-Press-Signature-Ink-Bottle-Demon-Slayer-Nezuko-Kamado-38ml-Refill-Bottled-Ink-Ferris-Wheel-Press.jpg?v=1797547632",
+  "published": "2026-12-17T23:14:27+00:00",
+  "date_kind": "published",
+  "snippet": "Esterbrook Big Ink Show - Circus Edition is now available to buy Buy Now",
+  "hl": [
+   "now available"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "50799e694c776c44"
+ },
+ {
+  "uid": "1c481ac560a172a0",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Ferris Wheel Press Signature Ink Bottle - Demon Slayer Tanjiro Kamado - 38ml",
+  "link": "https://www.penboutique.com/products/ferris-wheel-press-signature-ink-bottle-demon-slayer-tanjiro-kamado-38ml",
+  "summary": "Vendor: Ferris Wheel Press Type: Refill - Bottled Ink Price: 49.00 Ferris Wheel Press Ink Bottle | Demon Slayer Tanjiro Kamado (38ml) Honor the courage and unwavering resolve of Demon Slayer: Kimetsu no Yaiba ’s hero with the officially licensed Ferris Wheel Press Demon Slayer…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Ferris-Wheel-Press-Signature-Ink-Bottle-Demon-Slayer-Tanjiro-Kamado-38ml-Refill-Bottled-Ink-Ferris-Wheel-Press.jpg?v=1797547636",
+  "published": "2026-12-17T23:14:04+00:00",
+  "date_kind": "published",
+  "snippet": "Esterbrook Big Ink Show - Circus Edition is now available to buy Buy Now",
+  "hl": [
+   "now available"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "50799e694c776c44"
+ },
+ {
+  "uid": "708100fe128ec49a",
+  "source": "Goldspot: New Releases",
+  "title": "Ferris Wheel Press Bottled Ink in Glistening Glass - 20 mL",
+  "link": "https://goldspot.com/products/ferris-wheel-press-bottled-ink-in-glistening-glass-20-ml",
+  "summary": "Vendor: Ferris Wheel Press Type: Bottled Ink Price: 22.00 Once Upon a Time | Glistening Glass From cinder to chandeliers, envelope your pages with a slate blue ink sprinkled with gold sparkle inspired by the magical charm of the Fairy Godmother. Bask in the revelry of clinking…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/979cf6b7-2bc1-4e16-8c42-279887d40c21.jpg?v=1797534508",
+  "published": "2026-12-17T19:08:30+00:00",
+  "date_kind": "published",
+  "snippet": "Re-imaging the tallest tales told through time, we inspire a new generation of writers and creatives with our most luxurious collection of fine fountain pen inks.",
+  "hl": [
+   "new generation"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "upcoming": false
+ },
+ {
+  "uid": "84b7fc336c081a17",
+  "source": "Pióromaniak (PL)",
+  "title": "Pelikan M200 Pyrite pióro wieczne - edycja specjalna 740,00 zł",
+  "link": "https://www.pioromaniak.pl/produkt/pelikan-m200-pyrite-pioro-wieczne/",
+  "summary": "",
+  "image": "https://www.pioromaniak.pl/wp-content/uploads/2026/12/Pelikan-M200-Pyrite-11-150x150.jpg",
+  "published": "2026-12-17T17:17:41+00:00",
+  "date_kind": "page",
+  "snippet": "Pelikan M200 Pyrite – piÃ³ro wieczne – edycja specjalna",
+  "hl": [
+   "edycja specjalna"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Pelikan"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "ee5438ad378f3bef",
+  "source": "Goulet: New Arrivals",
+  "title": "Diplomat Aero Fountain Pen - Plum (Special Edition)",
+  "link": "https://www.gouletpens.com/products/diplomat-aero-fountain-pen-plum-special-edition",
+  "summary": "Vendor: Diplomat Type: Fountain Pens Price: 196.00 This is a special edition, Goulet-exclusive color! This dark purple Diplomat Aero fountain pen, called Plum, features a lacquered Zeppelin-inspired body with groove-like depressions on the barrel and cap. It has a satisfying…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Diplomat-Aero-Plum-FP-3.jpg?v=1797447782",
+  "published": "2026-12-17T16:44:40+00:00",
+  "date_kind": "published",
+  "snippet": "This is a special edition, Goulet-exclusive color!",
+  "hl": [
+   "special edition",
+   "exclusive color"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Diplomat"
+  ],
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Goulet: Limited & Special Edition",
+    "link": "https://www.gouletpens.com/products/diplomat-aero-fountain-pen-plum-special-edition"
+   }
+  ]
+ },
+ {
+  "uid": "2ec8f255bf4c6ef1",
+  "source": "Goulet: Limited & Special Edition",
+  "title": "Diplomat Aero Fountain Pen - Plum (Special Edition)",
+  "link": "https://www.gouletpens.com/products/diplomat-aero-fountain-pen-plum-special-edition",
+  "summary": "Vendor: Diplomat Type: Fountain Pens Price: 196.00 This is a special edition, Goulet-exclusive color! This dark purple Diplomat Aero fountain pen, called Plum, features a lacquered Zeppelin-inspired body with groove-like depressions on the barrel and cap. It has a satisfying…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/Diplomat-Aero-Plum-FP-3.jpg?v=1797447782",
+  "published": "2026-12-17T16:44:40+00:00",
+  "date_kind": "published",
+  "snippet": "This is a special edition, Goulet-exclusive color!",
+  "hl": [
+   "special edition",
+   "exclusive color"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Diplomat"
+  ],
+  "upcoming": false,
+  "dup_of": "ee5438ad378f3bef"
+ },
+ {
+  "uid": "2f7c5ba9bdbe608d",
+  "source": "Goulet: Coming Soon",
+  "title": "SCRIBO LA DOTTA Fountain Pen - Pino (Limited Edition)",
+  "link": "https://www.gouletpens.com/products/scribo-la-dotta-fountain-pen-pino-limited-edition",
+  "summary": "Vendor: SCRIBO Type: Fountain Pens Price: 2750.00 In Japan, while homes are cleared of the traces of the past year, an ancient custom known as matsu-mukae involves gathering pine branches to welcome the New Year. Arranged into traditional compositions called kadomatsu, these…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/SCRIBOLADOTTAPinoStock-8.jpg?v=1797443944",
+  "published": "2026-12-17T16:12:37+00:00",
+  "date_kind": "published",
+  "snippet": "Following LA DOTTA Bamboo, introduced in 2025, SCRIBO continues the story of the Three Friends of Winter through the ancient Japanese art of lacquerwork.",
+  "hl": [
+   "introduced"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "upcoming": true,
+  "dup_of": "d4eecd5df3ffba53"
+ },
+ {
+  "uid": "197e00c574ae08db",
+  "source": "Goulet: Limited & Special Edition",
+  "title": "SCRIBO LA DOTTA Fountain Pen - Pino (Limited Edition)",
+  "link": "https://www.gouletpens.com/products/scribo-la-dotta-fountain-pen-pino-limited-edition",
+  "summary": "Vendor: SCRIBO Type: Fountain Pens Price: 2750.00 In Japan, while homes are cleared of the traces of the past year, an ancient custom known as matsu-mukae involves gathering pine branches to welcome the New Year. Arranged into traditional compositions called kadomatsu, these…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/SCRIBOLADOTTAPinoStock-8.jpg?v=1797443944",
+  "published": "2026-12-17T16:12:37+00:00",
+  "date_kind": "published",
+  "snippet": "Following LA DOTTA Bamboo, introduced in 2025, SCRIBO continues the story of the Three Friends of Winter through the ancient Japanese art of lacquerwork.",
+  "hl": [
+   "introduced"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "upcoming": false,
+  "dup_of": "d4eecd5df3ffba53"
+ },
+ {
+  "uid": "7fb329042fd69197",
+  "source": "Goulet: Coming Soon",
+  "title": "Sailor Pro Gear Fountain Pen Set - Celestial Temple (Limited Production)",
+  "link": "https://www.gouletpens.com/products/sailor-pro-gear-fountain-pen-set-celestial-temple-limited-production",
+  "summary": "Vendor: Sailor Type: Fountain Pens Price: 280.00 Announcing the arrival of the Sailor Dreamscape Trip Vol. 1: Celestial Temple fountain pen set, a limited production release! T his new Celestial Temple pen features a cap and barrel that are finished in a muted sage-teal, paired…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/SailorProGearDreamscapeTrip-setcontent_1_Stock.jpg?v=1797433450",
+  "published": "2026-12-17T16:11:10+00:00",
+  "date_kind": "published",
+  "snippet": "Announcing the arrival of the Sailor Dreamscape Trip Vol. 1: Celestial Temple fountain pen set, a limited production release!",
+  "hl": [
+   "Announcing"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Goulet: Limited & Special Edition",
+    "link": "https://www.gouletpens.com/products/sailor-pro-gear-fountain-pen-set-celestial-temple-limited-production"
+   }
+  ]
+ },
+ {
+  "uid": "47c5e2a378879ed3",
+  "source": "Goulet: Limited & Special Edition",
+  "title": "Sailor Pro Gear Fountain Pen Set - Celestial Temple (Limited Production)",
+  "link": "https://www.gouletpens.com/products/sailor-pro-gear-fountain-pen-set-celestial-temple-limited-production",
+  "summary": "Vendor: Sailor Type: Fountain Pens Price: 280.00 Announcing the arrival of the Sailor Dreamscape Trip Vol. 1: Celestial Temple fountain pen set, a limited production release! T his new Celestial Temple pen features a cap and barrel that are finished in a muted sage-teal, paired…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/SailorProGearDreamscapeTrip-setcontent_1_Stock.jpg?v=1797433450",
+  "published": "2026-12-17T16:11:10+00:00",
+  "date_kind": "published",
+  "snippet": "Announcing the arrival of the Sailor Dreamscape Trip Vol. 1: Celestial Temple fountain pen set, a limited production release!",
+  "hl": [
+   "Announcing"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "upcoming": false,
+  "dup_of": "7fb329042fd69197"
+ },
+ {
+  "uid": "a34c65380243830e",
+  "source": "Goulet: Coming Soon",
+  "title": "Visconti Hammurabi Fountain Pen (Limited Edition)",
+  "link": "https://www.gouletpens.com/products/visconti-hammurabi-fountain-pen-limited-edition",
+  "summary": "Vendor: Visconti Type: Fountain Pens Price: 5196.00 A tribute to cuneiform, one of the world’s first scripts, and to Hammurabi, the Babylonian king behind its most famous code of law. A king before the sun. Nearly 300 laws carved in stone. Today the stele stands in the Louvre –…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/ViscontiHammurabiLimitedEditionStock-1.jpg?v=1797435169",
+  "published": "2026-12-17T16:09:55+00:00",
+  "date_kind": "published",
+  "snippet": "This collection is limited to 88 pieces worldwide.",
+  "hl": [
+   "limited to 88"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Visconti"
+  ],
+  "upcoming": true,
+  "dup_of": "18cba68fc0b848ca"
+ },
+ {
+  "uid": "567c7bacb2105937",
+  "source": "Goulet: Limited & Special Edition",
+  "title": "Visconti Hammurabi Fountain Pen (Limited Edition)",
+  "link": "https://www.gouletpens.com/products/visconti-hammurabi-fountain-pen-limited-edition",
+  "summary": "Vendor: Visconti Type: Fountain Pens Price: 5196.00 A tribute to cuneiform, one of the world’s first scripts, and to Hammurabi, the Babylonian king behind its most famous code of law. A king before the sun. Nearly 300 laws carved in stone. Today the stele stands in the Louvre –…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/ViscontiHammurabiLimitedEditionStock-1.jpg?v=1797435169",
+  "published": "2026-12-17T16:09:55+00:00",
+  "date_kind": "published",
+  "snippet": "This collection is limited to 88 pieces worldwide.",
+  "hl": [
+   "limited to 88"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Visconti"
+  ],
+  "upcoming": false,
+  "dup_of": "18cba68fc0b848ca"
+ },
+ {
+  "uid": "42cf843c6860ef53",
+  "source": "The Pen Addict",
+  "title": "Re-Capping 2026",
+  "link": "https://www.penaddict.com/blog/2026/12/17/re-capping-2026",
+  "summary": "( Sarah Read is an author, editor, yarn artist, and pen/paper/ink addict. You can find more about her at her website and on Bluesky . And her latest book, The Atropine Tree , is now available! ) Well, this year flew by, and it was a wild one. It was another year where I didn't…",
+  "image": "https://images.squarespace-cdn.com/content/v1/5005c8fc84ae929b37214ebd/d26bad22-dc41-48ba-af00-cebd0d890b18/Esterbrook%2BEstie%2BBack%2Bto%2Bthe%2BLand.jpeg?format=1000w",
+  "published": "2026-12-17T14:00:00+00:00",
+  "date_kind": "published",
+  "snippet": "My favorite ink of the year was Wearingeul The Autumn Night After a Thousand Years because that COLOR. This is actually my favorite ink right now, period--not just 2026.",
+  "hl": [
+   "ink of the year"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": false,
+  "release": true,
+  "brands": [],
+  "upcoming": false
+ },
+ {
+  "uid": "a31ce0849aff6205",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Sailor Professional Gear Standard Fountain Pen - Dreamscape Trip Vol. 1 Celestial Temple",
+  "link": "https://www.penboutique.com/products/sailor-professional-gear-standard-fountain-pen-dreamscape-trip-vol-1-celestial-temple",
+  "summary": "Vendor: Sailor Pens Type: Fountain Price: 280.00 Let Your Imagination Take Flight, One Stroke at a Time. Inspired by the idea of a writing companion that takes you on new adventures, Sailor introduces the DREAMSCAPE TRIP Vol. 1: CELESTIAL TEMPLE. It brings an imaginative…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Sailor-Professional-Gear-Fountain-Pen-Dreamscape-Trip-Vol_-1-Celestial-Temple-Blue-Fountain-Sailor-Pens-Fine.jpg?v=1797548947",
+  "published": "2026-12-17T13:10:19+00:00",
+  "date_kind": "published",
+  "snippet": "Inspired by the idea of a writing companion that takes you on new adventures, Sailor introduces the DREAMSCAPE TRIP Vol.",
+  "hl": [
+   "introduces"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "upcoming": true
+ },
+ {
   "uid": "f6f4ee9518179f40",
   "source": "Pen Boutique: New Arrivals",
   "title": "Diplomat Aero Fountain Pen - Peach Taffy (Pen Boutique Exclusive)",
@@ -97,6 +861,29 @@
   "dup_of": "64a22da61a14e13f"
  },
  {
+  "uid": "66a264dc618a4845",
+  "source": "Goldspot: New Releases",
+  "title": "Noodler's Ahab Fountain Pen in Southwest Tortoise - Flex Nib",
+  "link": "https://goldspot.com/products/noodlers-ahab-fountain-pen-in-southwest-tortoise-flex-nib",
+  "summary": "Vendor: Noodler's Inks Type: Fountain Pen Price: 27.75 The Noodler's Ahab flex pen is crafted from a vegetal resin material with a distinctive tortoiseshell-inspired finish. Its profile is inspired by the shape of Ahab's Great White Whale, giving the pen a comfortable size and…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/3de5235b-e43a-40fa-9b40-5e47b0ea6f10.png?v=1797592491",
+  "published": "2026-12-16T19:24:33+00:00",
+  "date_kind": "published",
+  "snippet": "Vendor: Noodler's Inks",
+  "hl": [],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Noodler's"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
   "uid": "dc29c44ae17fcbea",
   "source": "Swastik Penn: Hongdian",
   "title": "HONGDIAN, Fountain Pen - M2 Mini BROWN.",
@@ -117,6 +904,28 @@
    "HongDian"
   ],
   "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "272f4a4e37a1c8f8",
+  "source": "Goldspot: New Releases",
+  "title": "Jacques Herbin 1798 Anniversary Bottled Ink in Diamant Bleu",
+  "link": "https://goldspot.com/products/jacques-herbin-1798-anniversary-bottled-ink-in-diamant-bleu",
+  "summary": "Vendor: J. Herbin Type: Bottled Ink Price: 16.50 - 36.00 (2 variants) Step into history with Jacques Herbin 1798 Diamant Bleu, a deep, shimmering blue ink inspired by the rare blue diamond. In 1798, as the French Revolution drew to a close and modern ideas reshaped France,…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/a0ff4e78-f4bd-4f53-a04b-fe99aa8c59cf.jpg?v=1796680325",
+  "published": "2026-12-15T22:59:25+00:00",
+  "date_kind": "published",
+  "snippet": "Jacques Herbin 1798 Anniversary Bottled Ink in Diamant Bleu Specifications",
+  "hl": [
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
   "upcoming": false
  },
  {
@@ -583,6 +1392,10 @@
    {
     "source": "Goulet: Limited & Special Edition",
     "link": "https://www.gouletpens.com/products/namiki-chinkin-fountain-pen-wolf-moon-limited-edition"
+   },
+   {
+    "source": "Cult Pens: What's New",
+    "link": "https://cultpens.com/products/namiki-yukari-wolf-moon-fountain-pen-limited-edition"
    }
   ]
  },
@@ -3259,7 +4072,17 @@
   "brands": [
    "Visconti"
   ],
-  "upcoming": true
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Goulet: Coming Soon",
+    "link": "https://www.gouletpens.com/products/visconti-hammurabi-fountain-pen-limited-edition"
+   },
+   {
+    "source": "Goulet: Limited & Special Edition",
+    "link": "https://www.gouletpens.com/products/visconti-hammurabi-fountain-pen-limited-edition"
+   }
+  ]
  },
  {
   "uid": "f08cc9058bcdc969",
@@ -4415,6 +5238,56 @@
   "dup_of": "e45a715c983c6142"
  },
  {
+  "uid": "1229a44b7f5bfb04",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Compass Tuzu Fountain Pen in Furin - Kingyo (Goldfish)",
+  "link": "https://goldspot.com/products/sailor-compass-tuzu-fountain-pen-in-furin-kingyo-goldfish",
+  "summary": "Vendor: Sailor Pens Type: Fountain Pen Price: 52.00 Introducing the limited-edition Sailor Compass Tuzu Fountain Pen in Furin Kingyo (Goldfish), inspired by furin, traditional Japanese glass wind chimes that symbolize summer. Featuring a crystal-clear transparent body adorned…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/9dfda462-5783-4ff6-a9fc-ab1ffd8fd63c.png?v=1797592302",
+  "published": "2026-12-07T21:04:11+00:00",
+  "date_kind": "published",
+  "snippet": "Introducing the limited-edition Sailor Compass Tuzu Fountain Pen in Furin Kingyo (Goldfish), inspired by furin, traditional Japanese glass wind chimes that symbolize summer.",
+  "hl": [
+   "Introducing"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "upcoming": false,
+  "dup_of": "21b718a365cc696e"
+ },
+ {
+  "uid": "dacf700d548bd230",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Compass Tuzu Fountain Pen in Furin - Hanabi (Fireworks)",
+  "link": "https://goldspot.com/products/sailor-compass-tuzu-fountain-pen-in-furin-hanabi-fireworks",
+  "summary": "Vendor: Sailor Pens Type: Fountain Pen Price: 52.00 Introducing the limited-edition Sailor Compass Tuzu Fountain Pen in Furin Hanabi (Fireworks), inspired by furin, traditional Japanese glass wind chimes that symbolize summer. Featuring a smoky transparent grey body decorated…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/180aeec1-484e-42f9-9aec-ad17ee7b0098.png?v=1797592095",
+  "published": "2026-12-07T21:02:10+00:00",
+  "date_kind": "published",
+  "snippet": "Introducing the limited-edition Sailor Compass Tuzu Fountain Pen in Furin Hanabi (Fireworks), inspired by furin, traditional Japanese glass wind chimes that symbolize summer.",
+  "hl": [
+   "Introducing"
+  ],
+  "first_seen": "2026-12-18T11:16:30.295435+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "upcoming": false,
+  "dup_of": "6889f6161e17c313"
+ },
+ {
   "uid": "9296247b55cd38e8",
   "source": "Goldspot: New Releases",
   "title": "Wearingeul Preface Fountain Pen in The Phantom of the Opera with Silver Trim",
@@ -4613,6 +5486,14 @@
    {
     "source": "Goulet: New Arrivals",
     "link": "https://www.gouletpens.com/products/ferris-wheel-press-demon-slayer-nezuko-kamado-38ml-bottled-ink"
+   },
+   {
+    "source": "Pen Boutique: New Arrivals",
+    "link": "https://www.penboutique.com/products/ferris-wheel-press-signature-ink-bottle-demon-slayer-tanjiro-kamado-38ml"
+   },
+   {
+    "source": "Pen Boutique: Limited Edition",
+    "link": "https://www.penboutique.com/products/ferris-wheel-press-demon-slayer-masque-fountain-pen-38ml-ink-set-muzan-kibutsuji-limited-edition"
    }
   ]
  },
@@ -4670,6 +5551,14 @@
    {
     "source": "Goulet: New Arrivals",
     "link": "https://www.gouletpens.com/products/ferris-wheel-press-demon-slayer-masque-resin-fountain-pen-10ml-ink-set-muzan-kibutsuji"
+   },
+   {
+    "source": "Pen Boutique: New Arrivals",
+    "link": "https://www.penboutique.com/products/ferris-wheel-press-x-demon-slayer-masque-fountain-pen-and-10ml-ink-set-tanjiro-kamado-limited-edition"
+   },
+   {
+    "source": "Pen Boutique: Limited Edition",
+    "link": "https://www.penboutique.com/products/ferris-wheel-press-x-demon-slayer-masque-fountain-pen-and-10ml-ink-set-tanjiro-kamado-limited-edition"
    }
   ]
  },
@@ -4985,7 +5874,17 @@
   "release": true,
   "brands": [],
   "enrich_tries": 9,
-  "upcoming": false
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Goulet: Coming Soon",
+    "link": "https://www.gouletpens.com/products/scribo-la-dotta-fountain-pen-pino-limited-edition"
+   },
+   {
+    "source": "Goulet: Limited & Special Edition",
+    "link": "https://www.gouletpens.com/products/scribo-la-dotta-fountain-pen-pino-limited-edition"
+   }
+  ]
  },
  {
   "uid": "d531c0003ab1ddf3",
@@ -7984,6 +8883,10 @@
   "upcoming": false,
   "also": [
    {
+    "source": "Goldspot: New Releases",
+    "link": "https://goldspot.com/products/sailor-compass-tuzu-fountain-pen-in-furin-kingyo-goldfish"
+   },
+   {
     "source": "Cult Pens: What's New",
     "link": "https://cultpens.com/products/sailor-tuzu-adjust-fountain-pen-furin-wind-chime-limited-edition-kingyo"
    }
@@ -8013,6 +8916,10 @@
   ],
   "upcoming": false,
   "also": [
+   {
+    "source": "Goldspot: New Releases",
+    "link": "https://goldspot.com/products/sailor-compass-tuzu-fountain-pen-in-furin-hanabi-fireworks"
+   },
    {
     "source": "Cult Pens: What's New",
     "link": "https://cultpens.com/products/sailor-tuzu-adjust-fountain-pen-furin-wind-chime-limited-edition-hanabi"
