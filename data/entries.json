@@ -1,5 +1,296 @@
 [
  {
+  "uid": "7de329445bdfee22",
+  "source": "epiora.pl (PL)",
+  "title": "Kredki Faber-Castell zamek 24 szt. + 3 kredki dwustronne Wawel edycja specjalna",
+  "link": "https://epiora.pl/pl/p/Kredki-Faber-Castell-zamek-24-szt.-3-kredki-dwustronne-Wawel-edycja-specjalna/5915",
+  "summary": "",
+  "image": "https://epiora.pl/environment/cache/images/productGfx_15573_300_300/Kredki-Faber-Castell-Zamek-24-szt.---3-kredki-dwustronne-Wawel-edycja-specjalna.webp?overlay=1",
+  "published": "2026-12-19T10:44:44.800389+00:00",
+  "date_kind": "detected",
+  "snippet": "+ 3 kredki dwustronne Wawel edycja specjalna",
+  "hl": [
+   "edycja specjalna"
+  ],
+  "first_seen": "2026-12-19T10:44:44.800389+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Faber-Castell"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "0abe4f365f32a853",
+  "source": "epiora.pl (PL)",
+  "title": "Notatnik Moleskine L Alicja w Krainie czarów edycja specjalna",
+  "link": "https://epiora.pl/pl/p/Notatnik-Moleskine-L-Alicja-w-Krainie-czarow-edycja-specjalna-/6130",
+  "summary": "",
+  "image": "https://epiora.pl/environment/cache/images/productGfx_16242_300_300/Notatnik-Moleskine-L-Alicja-w-Krainie-czarow-edycja-specjalna.webp?overlay=1",
+  "published": "2026-12-19T10:44:44.800389+00:00",
+  "date_kind": "detected",
+  "snippet": "Notatnik Moleskine L Alicja w Krainie czarów edycja specjalna w linie",
+  "hl": [
+   "edycja specjalna"
+  ],
+  "first_seen": "2026-12-19T10:44:44.800389+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "also": []
+ },
+ {
+  "uid": "cb12e65d044e01cf",
+  "source": "epiora.pl (PL)",
+  "title": "Notatnik Moleskine L Alicja w Krainie czarów edycja specjalna",
+  "link": "https://epiora.pl/pl/p/Notatnik-Moleskine-L-Alicja-w-Krainie-czarow-edycja-specjalna/6131",
+  "summary": "",
+  "image": "https://epiora.pl/environment/cache/images/productGfx_16247_300_300/Notatnik-Moleskine-L-Alicja-w-Krainie-czarow-edycja-specjalna-gladki.webp?overlay=1",
+  "published": "2026-12-19T10:44:44.800389+00:00",
+  "date_kind": "detected",
+  "snippet": "Notatnik Moleskine L Alicja w Krainie czarów edycja specjalna gładki",
+  "hl": [
+   "edycja specjalna"
+  ],
+  "first_seen": "2026-12-19T10:44:44.800389+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "0abe4f365f32a853"
+ },
+ {
+  "uid": "246888d35599426f",
+  "source": "Bazarnik: Kaweco (PL)",
+  "title": "PIÓRO WIECZNE KAWECO COLLECTION SMOOTH SAGE",
+  "link": "https://www.bazarnik.pl/art-pismienne/marki/kaweco/piora-wieczne/kolekcja-collection/pioro-wieczne-kaweco-collection-smooth-sage,p1037717374",
+  "summary": "",
+  "image": "https://www.bazarnik.pl/files/883681440/b8ljwbcy---w-242-h-170-wo-242-ho-170.jpg",
+  "published": "2026-12-19T10:44:44.800389+00:00",
+  "date_kind": "detected",
+  "snippet": "PIÓRO WIECZNE KAWECO COLLECTION SMOOTH SAGE Jeśli lubisz pióro z klipem, możesz dokupić go oddzielnie w ulubionym",
+  "hl": [
+   "KAWECO COLLECTION"
+  ],
+  "first_seen": "2026-12-19T10:44:44.800389+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Kaweco"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "7574c7deb5157939",
+  "source": "Bazarnik: Kaweco (PL)",
+  "title": "PIÓRO WIECZNE KAWECO COLLECTION HONEY",
+  "link": "https://www.bazarnik.pl/art-pismienne/marki/kaweco/piora-wieczne/kolekcja-collection/pioro-wieczne-kaweco-collection-honey,p2114893117",
+  "summary": "",
+  "image": "https://www.bazarnik.pl/files/883681440/kawecocollectionhoneyfpwebs---w-242-h-170-wo-242-ho-170.jpg",
+  "published": "2026-12-19T10:44:44.800389+00:00",
+  "date_kind": "detected",
+  "snippet": "Pióro wieczne Kaweco Collection Honey, wykonane z wysokiej jakości tworzywa sztucznego, łączy ciepły odcień słonecznikowego miodu z subtelnymi złotymi akcentami, nadając mu",
+  "hl": [
+   "Kaweco Collection"
+  ],
+  "first_seen": "2026-12-19T10:44:44.800389+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Kaweco"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "dd7585ee7b73addd",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Zek Pens Tezhip Fountain Pen - Metallic Pearlescent Ft. Hendese & Şemse",
+  "link": "https://www.penboutique.com/products/zek-pens-tezhip-fountain-pen-metallic-pearlescent-ft-hendese-semse",
+  "summary": "Vendor: Zek Pens Type: Fountain Price: 530.00 Zek Pens Fountain Pen | Turkish Handpainted - Hendese & Şemse on Metallic Pearlescent Barrel Bring luminous, metallic shimmer and classical Ottoman book arts to your desk with the Zek Pens Turkish Handpainted Hendese & Şemse on…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Zek_Pens_Tezhip_Fountain_Pen_-_Metallic_Pearlescent_Ft._Hendese_Semse.png?v=1797654163",
+  "published": "2026-12-19T04:41:35+00:00",
+  "date_kind": "published",
+  "snippet": "Zek Pens Fountain Pen | Turkish Handpainted - Hendese & Şemse on Metallic Pearlescent Barrel",
+  "hl": [],
+  "first_seen": "2026-12-19T10:44:44.800389+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
+  "uid": "644e67945058bc26",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Zek Pens Tezhip Fountain Pen - Silver Ft. Hendese & Şemse",
+  "link": "https://www.penboutique.com/products/zek-pens-tezhip-fountain-pen-silver-ft-hendese-semse",
+  "summary": "Vendor: Zek Pens Type: Fountain Price: 530.00 Zek Pens Fountain Pen | Turkish Handpainted - Hendese & Şemse on Silver Barrel Bring luminous, metallic contrast and classical Ottoman book arts to your desk with the Zek Pens Turkish Handpainted Hendese & Şemse on Silver Barrel…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/ZekPensTezhipFountainPen-SilverFt.Hendese_Semse01.png?v=1797647695",
+  "published": "2026-12-19T02:45:39+00:00",
+  "date_kind": "published",
+  "snippet": "Esterbrook Big Ink Show - Circus Edition is now available to buy Buy Now",
+  "hl": [
+   "now available"
+  ],
+  "first_seen": "2026-12-19T10:44:44.800389+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": true
+ },
+ {
+  "uid": "f433b1a09d4835ad",
+  "source": "Fountain Pen Revolution (blog)",
+  "title": "Fountain Pen Maintenance Kit: Cleaning & Tuning",
+  "link": "https://fprevolutionusa.com/blogs/news/fountain-pen-maintenance-kit-cleaning-tuning",
+  "summary": "A fountain pen that skips or feels scratchy does not automatically need a new nib. The problem might be dried ink, a paper fiber, or a mismatch between ink and paper. The challenge is knowing which issue you have before reaching for a tool that changes the pen. In Fountain Pen…",
+  "image": "http://fprevolutionusa.com/cdn/shop/articles/6b25a9e98410b8b5a9e630a2-1797630500584.jpg?crop=center&height=1200&v=1797632175&width=1200",
+  "published": "2026-12-18T21:47:21+00:00",
+  "date_kind": "published",
+  "snippet": "A fountain pen that skips or feels scratchy does not automatically need a new nib. The problem might be dried ink, a paper fiber, or a mismatch between ink and paper.",
+  "hl": [
+   "new nib"
+  ],
+  "first_seen": "2026-12-19T10:44:44.800389+00:00",
+  "tier": "stock",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": false,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "1dcc7ae722772aed",
+  "source": "Goldspot: Limited Edition Fountain Pens",
+  "title": "Sailor Bespoke Pro Gear Maki-e Fountain Pen in Classic Ko Laurel - Fine Nib",
+  "link": "https://goldspot.com/products/sailor-classic-ko-pro-gear-maki-e-fountain-pen-in-laurel-fine-nib",
+  "summary": "Vendor: Sailor Pens Type: Fountain Pen Price: 550.00 The Sailor Classic Ko Maki-e Fountain Pen in Laurel joins Sailor's acclaimed Classic Ko series. It was created with the Japanese Kaga Maki-e workshop Oshita Kosen Kobo. Operating in Ishikawa Prefecture since 1894, the workshop…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/d99e2bf5-4cf8-48dc-800c-31cfc21a403f.jpg?v=1797612999",
+  "published": "2026-12-18T16:56:42+00:00",
+  "date_kind": "published",
+  "snippet": "The Sailor Classic Ko Maki-e Fountain Pen in Laurel joins Sailor's acclaimed Classic Ko series. It was created with the Japanese Kaga Maki-e workshop Oshita Kosen Kobo.",
+  "hl": [],
+  "first_seen": "2026-12-19T10:44:44.800389+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "9063b308a604d7a1",
+  "source": "Pen Boutique: Coming Soon",
+  "title": "Sailor Professional Gear Fountain Pen - Standard - Classic Ko Laurel (Bespoke Dealer & North America Exclusive)",
+  "link": "https://www.penboutique.com/products/sailor-professional-gear-standard-classic-ko-laurel-fountain-pen",
+  "summary": "Vendor: Sailor Pens Type: Fountain Price: 550.00 Timeless Honor, Captured in Japanese Artistry. Description The Sailor Professional Gear Classic Ko Laurel Fountain Pen brings together traditional Japanese Maki-e craftsmanship and refined modern elegance. Created in collaboration…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Sailor-Professional-Gear-Fountain-Pen-Standard-Classic-Ko-Laurel-Bespoke-Dealer-North-America-Exclusive-Fountain-Sailor-Pens-Fine.png?v=1797636545",
+  "published": "2026-12-18T16:54:20+00:00",
+  "date_kind": "published",
+  "snippet": "Created in collaboration with the renowned Kaga Maki-e workshop Oshita Kosen Kobo, its translucent ivory resin body features intricate lacquer artwork, elegant gold IP trim, and a hand-finished Sailor F3 stainless steel Fine nib for a smooth writing experience.",
+  "hl": [
+   "collaboration"
+  ],
+  "first_seen": "2026-12-19T10:44:44.800389+00:00",
+  "tier": "release",
+  "upcoming_own": true,
+  "ttl_days": 75,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "upcoming": true
+ },
+ {
+  "uid": "dd17eb2d843a4de5",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Ferris Wheel Press x Demon Slayer Masque Fountain Pen and 10ml Ink Set - Muzan Kibutsuji (Limited Edition)",
+  "link": "https://www.penboutique.com/products/ferris-wheel-press-demon-slayer-masque-fountain-pen-10ml-ink-set-muzan-kibutsuji",
+  "summary": "Vendor: Ferris Wheel Press Type: Fountain Pen Set Price: 65.00 Commanding Presence, Timeless Dark Elegance. Description Inspired by the formidable presence and tailored elegance of Muzan Kibutsuji, the Ferris Wheel Press x Demon Slayer Masque Fountain Pen and 10ml Ink Set…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/8W6A3500_2.jpg?v=1797635133",
+  "published": "2026-12-18T14:19:23+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-19T10:44:44.800389+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "2cbbfce14023984b"
+ },
+ {
+  "uid": "c921a38906c15729",
+  "source": "Pen Boutique: Limited Edition",
+  "title": "Ferris Wheel Press x Demon Slayer Masque Fountain Pen and 10ml Ink Set - Muzan Kibutsuji (Limited Edition)",
+  "link": "https://www.penboutique.com/products/ferris-wheel-press-demon-slayer-masque-fountain-pen-10ml-ink-set-muzan-kibutsuji",
+  "summary": "Vendor: Ferris Wheel Press Type: Fountain Pen Set Price: 65.00 Commanding Presence, Timeless Dark Elegance. Description Inspired by the formidable presence and tailored elegance of Muzan Kibutsuji, the Ferris Wheel Press x Demon Slayer Masque Fountain Pen and 10ml Ink Set…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/8W6A3500_2.jpg?v=1797635133",
+  "published": "2026-12-18T14:19:23+00:00",
+  "date_kind": "published",
+  "snippet": "Sailor Fountain Pen - Commemorative - 115th Anniversary Hiroshima Momiji",
+  "hl": [
+   "Commemorative",
+   "Anniversary"
+  ],
+  "first_seen": "2026-12-19T10:44:44.800389+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Ferris Wheel Press"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "2cbbfce14023984b"
+ },
+ {
   "uid": "bded52b9d2d367ca",
   "source": "Stilo e Stile (limited edition)",
   "title": "Pilot Kakuno Fountain Pen Tsuki-Yo Limited Edition",
@@ -761,7 +1052,38 @@
   "brands": [
    "Sailor"
   ],
-  "upcoming": true
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Pen Boutique: New Arrivals",
+    "link": "https://www.penboutique.com/products/sailor-professional-gear-standard-fountain-pen-dreamscape-trip-vol-1-celestial-temple"
+   }
+  ]
+ },
+ {
+  "uid": "3a5ad352db38a474",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Sailor Professional Gear Standard Fountain Pen - Dreamscape Trip Vol. 1 Celestial Temple",
+  "link": "https://www.penboutique.com/products/sailor-professional-gear-standard-fountain-pen-dreamscape-trip-vol-1-celestial-temple",
+  "summary": "Vendor: Sailor Pens Type: Fountain Price: 280.00 Let Your Imagination Take Flight, One Stroke at a Time. Inspired by the idea of a writing companion that takes you on new adventures, Sailor introduces the DREAMSCAPE TRIP Vol. 1: CELESTIAL TEMPLE. It brings an imaginative…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Sailor-Professional-Gear-Fountain-Pen-Dreamscape-Trip-Vol_-1-Celestial-Temple-Blue-Fountain-Sailor-Pens-Fine.jpg?v=1797548947",
+  "published": "2026-12-17T13:10:19+00:00",
+  "date_kind": "published",
+  "snippet": "Inspired by the idea of a writing companion that takes you on new adventures, Sailor introduces the DREAMSCAPE TRIP Vol.",
+  "hl": [
+   "introduces"
+  ],
+  "first_seen": "2026-12-19T10:44:44.800389+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "upcoming": false,
+  "dup_of": "a31ce0849aff6205"
  },
  {
   "uid": "f6f4ee9518179f40",
@@ -24394,28 +24716,6 @@
   "snippet": "Five years after the first edition was introduced, Sailor brings the elephant into focus, placing it under the same idyllic moonlight that h…",
   "hl": [
    "introduced"
-  ],
-  "upcoming": false
- },
- {
-  "uid": "654a5e78d94b37e5",
-  "source": "Inkstable",
-  "title": "A Closer Look at the First-Ever Montblanc Patron of Art, More Than 30 Years Later",
-  "link": "https://inkstable.com/a-closer-look-at-the-first-ever-montblanc-patron-of-art-more-than-30-years-later/",
-  "summary": "It’s 1992. Smartphones are still science fiction, CDs are playing in car stereos, paper maps live in glove compartments, and the Porsche 911 is still air-cooled. For analog purists, it’s hard to imagine a better time. Rolex introduces the Yacht-Master in solid 18k yellow gold,…",
-  "image": "https://i0.wp.com/inkstable.com/wp-content/uploads/2026/08/2.png?fit=1024%2C682&amp;ssl=1",
-  "published": "2026-08-20T12:26:54+00:00",
-  "first_seen": "2026-10-18T05:37:54.493380+00:00",
-  "tier": "release",
-  "release": true,
-  "brands": [
-   "Montblanc"
-  ],
-  "retailer_src": false,
-  "enrich_tries": 9,
-  "snippet": "Rolex introduces the Yacht-Master in solid 18k yellow gold, while Montblanc opens the first chapter of what would become its 30-year Patron of Art series.",
-  "hl": [
-   "introduces"
   ],
   "upcoming": false
  }
