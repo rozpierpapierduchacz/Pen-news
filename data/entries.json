@@ -1,5 +1,30 @@
 [
  {
+  "uid": "d0fa493ef76ab6ac",
+  "source": "epiora.pl (PL)",
+  "title": "Pióro wieczne Caran d'Ache Leman Toile de Jouy edycja specjalna",
+  "link": "https://epiora.pl/pl/p/Pioro-wieczne-Caran-dAche-Leman-Toile-de-Jouy-edycja-specjalna/6079",
+  "summary": "",
+  "image": "https://epiora.pl/environment/cache/images/productGfx_16061_300_300/Pioro-wieczne-Caran-dAche-Leman-Toile-de-Jouy-edycja-specjalna.webp?overlay=1",
+  "published": "2026-12-20T10:47:53.177304+00:00",
+  "date_kind": "detected",
+  "snippet": "Pióro wieczne Caran d'Ache Leman Toile de Jouy edycja specjalna",
+  "hl": [
+   "edycja specjalna"
+  ],
+  "first_seen": "2026-12-20T10:47:53.177304+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Caran d'Ache"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
   "uid": "7de329445bdfee22",
   "source": "epiora.pl (PL)",
   "title": "Kredki Faber-Castell zamek 24 szt. + 3 kredki dwustronne Wawel edycja specjalna",
@@ -390,6 +415,50 @@
   ],
   "enrich_tries": 9,
   "upcoming": false
+ },
+ {
+  "uid": "5732728af8b18497",
+  "source": "Goldspot: nowe kolekcje",
+  "title": "Consul Guardian",
+  "link": "https://goldspot.com/collections/consul-guardian",
+  "summary": "",
+  "image": "http://goldspot.com/cdn/shop/files/Goldspot-walmart-logo.jpg?v=1658258454",
+  "published": "2026-12-18T09:40:15+00:00",
+  "date_kind": "page",
+  "snippet": "Consul Guardian pairs marbled resin finishes, angled finials, and mirror-polished accents with smooth JoWo #6 nibs for substantial, architectural everyday writing.",
+  "hl": [],
+  "first_seen": "2026-12-20T10:47:53.177304+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "6d7598d2df0051cf"
+ },
+ {
+  "uid": "9df8516997c61b06",
+  "source": "Goldspot: nowe kolekcje",
+  "title": "Consul Elan",
+  "link": "https://goldspot.com/collections/consul-elan",
+  "summary": "",
+  "image": "http://goldspot.com/cdn/shop/files/Goldspot-walmart-logo.jpg?v=1658258454",
+  "published": "2026-12-18T09:37:42+00:00",
+  "date_kind": "page",
+  "snippet": "Consul Elan pairs faceted marbled resin silhouettes, matching grip sections, and mirror-polished trim with smooth JoWo #6 nibs for effortless everyday elegance.",
+  "hl": [],
+  "first_seen": "2026-12-20T10:47:53.177304+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "a90a0e60f8a86de7"
  },
  {
   "uid": "6eb1e481ad65cfe2",
@@ -1009,6 +1078,28 @@
   "dup_of": "18cba68fc0b848ca"
  },
  {
+  "uid": "c9fc9fb9a7fa6332",
+  "source": "Goldspot: nowe kolekcje",
+  "title": "Consul Origin",
+  "link": "https://goldspot.com/collections/consul-origin",
+  "summary": "",
+  "image": "http://goldspot.com/cdn/shop/files/Goldspot-walmart-logo.jpg?v=1658258454",
+  "published": "2026-12-17T14:40:23+00:00",
+  "date_kind": "page",
+  "snippet": "Consul Origin pairs luminous acrylic resin finishes with a smooth JoWo #6 stainless steel nib and a postable 1.25-turn cap for understated, everyday writing.",
+  "hl": [],
+  "first_seen": "2026-12-20T10:47:53.177304+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "e08bc5d58e26b619"
+ },
+ {
   "uid": "42cf843c6860ef53",
   "source": "The Pen Addict",
   "title": "Re-Capping 2026",
@@ -1028,6 +1119,27 @@
   "retailer_src": false,
   "release": true,
   "brands": [],
+  "upcoming": false
+ },
+ {
+  "uid": "5823da92d3cd0aac",
+  "source": "Goldspot: nowe kolekcje",
+  "title": "Consul Pens",
+  "link": "https://goldspot.com/collections/consul-products",
+  "summary": "",
+  "image": "http://goldspot.com/cdn/shop/collections/Screenshot_2026-12-18_093312.jpg?v=1797604403",
+  "published": "2026-12-17T13:25:07+00:00",
+  "date_kind": "page",
+  "snippet": "Handcrafted in Yerevan, Armenia by the creators of BENU, Consul brings timeless silhouettes, vibrant resin swirls, and smooth JoWo #6 nibs to everyday writing.",
+  "hl": [],
+  "first_seen": "2026-12-20T10:47:53.177304+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
   "upcoming": false
  },
  {
@@ -17373,6 +17485,10 @@
    {
     "source": "Goulet: New Arrivals",
     "link": "https://www.gouletpens.com/products/consul-guardian-fountain-pen-oyster"
+   },
+   {
+    "source": "Goldspot: nowe kolekcje",
+    "link": "https://goldspot.com/collections/consul-guardian"
    }
   ]
  },
@@ -17642,6 +17758,10 @@
    {
     "source": "Goulet: New Arrivals",
     "link": "https://www.gouletpens.com/products/consul-elan-fountain-pen-sage"
+   },
+   {
+    "source": "Goldspot: nowe kolekcje",
+    "link": "https://goldspot.com/collections/consul-elan"
    }
   ]
  },
@@ -17720,6 +17840,10 @@
    {
     "source": "Goulet: New Arrivals",
     "link": "https://www.gouletpens.com/products/consul-origin-fountain-pen-alabaster"
+   },
+   {
+    "source": "Goldspot: nowe kolekcje",
+    "link": "https://goldspot.com/collections/consul-origin"
    }
   ]
  },
