@@ -1,5 +1,110 @@
 [
  {
+  "uid": "098caff5884708c9",
+  "source": "Stilo e Stile (limited edition)",
+  "title": "Twsbi Eco Fountain Pen Creme Goat",
+  "link": "https://www.stiloestile.com/en/fountain-pens/special-limited-edition/twsbi-eco-fountain-pen-creme-goat",
+  "summary": "",
+  "image": "https://www.stiloestile.com/72296-large_default/twsbi-eco-fountain-pen-creme-goat.jpg",
+  "published": "2026-12-21T12:56:55.386462+00:00",
+  "date_kind": "detected",
+  "snippet": "The Twsbi Eco Creme Goat fountain pen continues the creative journey introduced with the White Horse, enhancing one of Twsbi's most beloved fountain pens with artistic decorations applied to both the barrel and the cap.",
+  "hl": [
+   "introduced"
+  ],
+  "first_seen": "2026-12-21T12:56:55.386462+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "TWSBI"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "09fd15d3b34b4917"
+ },
+ {
+  "uid": "7290e83acb95c253",
+  "source": "epiora.pl (PL)",
+  "title": "Notatnik Moleskine L Lord of the Rings edycja specjalna",
+  "link": "https://epiora.pl/pl/p/Notatnik-Moleskine-L-Lord-of-the-Rings-edycja-specjalna/6132",
+  "summary": "",
+  "image": "https://epiora.pl/environment/cache/images/productGfx_16250_300_300/Notatnik-Moleskine-L-Lord-of-the-Rings-edycja-specjalna.webp?overlay=1",
+  "published": "2026-12-21T12:56:55.386462+00:00",
+  "date_kind": "detected",
+  "snippet": "Notatnik Moleskine L Lord of the Rings edycja specjalna w linie",
+  "hl": [
+   "edycja specjalna"
+  ],
+  "first_seen": "2026-12-21T12:56:55.386462+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "4430f69c074d1e02",
+  "source": "epiora.pl (PL)",
+  "title": "Pióro wieczne Montblanc Masters of Art Pierre-Auguste Renoir 4810 edycja limitowana",
+  "link": "https://epiora.pl/pl/p/Pioro-wieczne-Montblanc-Masters-of-Art-Pierre-Auguste-Renoir-4810-edycja-limitowana/5259",
+  "summary": "",
+  "image": "https://epiora.pl/environment/cache/images/productGfx_13883_500_500/Pioro-wieczne-Montblanc-Masters-of-Art-Pierre-Auguste-Renoir-4810-edycja-limitowana.webp",
+  "published": "2026-12-21T12:56:55.386462+00:00",
+  "date_kind": "detected",
+  "snippet": "Pióro wieczne Montblanc Masters of Art Pierre-Auguste Renoir 4810 edycja limitowana",
+  "hl": [
+   "edycja limitowana"
+  ],
+  "first_seen": "2026-12-21T12:56:55.386462+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Montblanc"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "239c8b4c72dfb4b4"
+ },
+ {
+  "uid": "09fd15d3b34b4917",
+  "source": "Cult Pens: What's New",
+  "title": "TWSBI Eco Fountain Pen Creme Year of The Goat",
+  "link": "https://cultpens.com/products/twsbi-eco-fountain-pen-creme-year-of-the-goat",
+  "summary": "Vendor: TWSBI Type: Fountain Pens Price: 50.00 Coming Soon! Pre-order from the 8th of January for dispatch on the 11th of January. Please note: orders containing pre-orders will be shipped when all items on the order are available. The TWSBI Eco Crème Year of the Goat celebrates…",
+  "image": "https://cdn.shopify.com/s/files/1/0659/6388/4787/files/TW00048-01.jpg?v=1797848032",
+  "published": "2026-12-21T12:04:15+00:00",
+  "date_kind": "published",
+  "snippet": "Pre-order from the 8th of January for dispatch on the 11th of January.",
+  "hl": [
+   "Pre-order"
+  ],
+  "first_seen": "2026-12-21T12:56:55.386462+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "TWSBI"
+  ],
+  "upcoming": false,
+  "also": [
+   {
+    "source": "Stilo e Stile (limited edition)",
+    "link": "https://www.stiloestile.com/en/fountain-pens/special-limited-edition/twsbi-eco-fountain-pen-creme-goat"
+   }
+  ]
+ },
+ {
   "uid": "d0fa493ef76ab6ac",
   "source": "epiora.pl (PL)",
   "title": "Pióro wieczne Caran d'Ache Leman Toile de Jouy edycja specjalna",
@@ -9146,7 +9251,8 @@
    "Montblanc"
   ],
   "enrich_tries": 9,
-  "upcoming": false
+  "upcoming": false,
+  "also": []
  },
  {
   "uid": "ddad3302a9c6e421",
