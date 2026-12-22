@@ -1,5 +1,54 @@
 [
  {
+  "uid": "90db8036afb67424",
+  "source": "Goldspot: Limited Edition Fountain Pens",
+  "title": "Dominant Industry Keyno Fountain Pen in Clarity with Floating Cap",
+  "link": "https://goldspot.com/products/dominant-industry-keyno-fountain-pen-in-clarity-with-floating-cap",
+  "summary": "Vendor: Dominant Industry Type: Fountain Pen Price: 171.00 The Dominant Industry Keyno Fountain Pen in Clarity with Floating Cap is a limited production edition of Room No. 013. Inspired by crisp winter air and the 013Hz alpha wave frequency, it is made for calm, focused…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/Screenshot_2026-12-11_131229_21a71663-e61f-4362-8a51-e6195422cffc.png?v=1797012985",
+  "published": "2026-12-22T05:00:06+00:00",
+  "date_kind": "published",
+  "snippet": "This special edition features a Floating Cap finial created with a specialized printing technique. The design gives the illusion of a winter snowflake suspended just above the cap top.",
+  "hl": [
+   "special edition"
+  ],
+  "first_seen": "2026-12-22T12:39:51.550450+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "upcoming": false,
+  "dup_of": "7ba7e5f2ae472200"
+ },
+ {
+  "uid": "83b5e7da4f65f779",
+  "source": "Goldspot: New Releases",
+  "title": "PLUS x Sailor Pro Gear Casual L Fountain Pen Vol. 10 mizutama 20th Anniversary Set - Limited Edition",
+  "link": "https://goldspot.com/products/plus-x-sailor-pro-gear-casual-l-fountain-pen-vol-10-mizutama-20th-anniversary-set-limited-edition",
+  "summary": "Vendor: Sailor Pens Type: Fountain Pen Price: 280.00 Celebrating the 10th milestone collaboration between PLUS and Sailor Pen Co., the PLUS x Sailor Pro Gear Casual L Fountain Pen Vol. 10 mizutama 20th Anniversary Set - Limited Edition honors the 20th career anniversary of…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/6b56d5ff-8c62-4272-8f62-1516887f872d.png?v=1797940015",
+  "published": "2026-12-21T20:42:44+00:00",
+  "date_kind": "published",
+  "snippet": "10 mizutama 20th Anniversary Set - Limited Edition honors the 20th career anniversary of beloved Japanese illustrator mizutama.",
+  "hl": [
+   "Anniversary",
+   "Limited Edition"
+  ],
+  "first_seen": "2026-12-22T12:39:51.550450+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "upcoming": false,
+  "dup_of": "dcc1f09104a670ad"
+ },
+ {
   "uid": "098caff5884708c9",
   "source": "Stilo e Stile (limited edition)",
   "title": "Twsbi Eco Fountain Pen Creme Goat",
@@ -2510,6 +2559,10 @@
    {
     "source": "Pen Boutique: Limited Edition",
     "link": "https://www.penboutique.com/products/dominant-industry-keyno-013-fountain-pen-clarity-limited-edition"
+   },
+   {
+    "source": "Goldspot: Limited Edition Fountain Pens",
+    "link": "https://goldspot.com/products/dominant-industry-keyno-fountain-pen-in-clarity-with-floating-cap"
    }
   ]
  },
@@ -7153,6 +7206,10 @@
    {
     "source": "Stilo e Stile (limited edition)",
     "link": "https://www.stiloestile.com/en/fountain-pens/special-limited-edition/sailor-x-plus-professional-gear-fountain-pen-mizutama-20th-anniversary"
+   },
+   {
+    "source": "Goldspot: New Releases",
+    "link": "https://goldspot.com/products/plus-x-sailor-pro-gear-casual-l-fountain-pen-vol-10-mizutama-20th-anniversary-set-limited-edition"
    }
   ]
  },
