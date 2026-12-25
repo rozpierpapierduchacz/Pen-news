@@ -5685,6 +5685,29 @@
   "upcoming": false
  },
  {
+  "uid": "ef294e4a3f6078d6",
+  "source": "Goldspot: New Releases",
+  "title": "Lennon Tool Bar Winter 2026 Fountain Pen Ink in Mullet Roe - 30ml",
+  "link": "https://goldspot.com/products/lennon-tool-bar-winter-2026-fountain-pen-ink-in-mullet-roe-30ml",
+  "summary": "Vendor: Lennon Tool Bar Type: Bottled Ink Price: 24.00 Lennon Tool Bar Winter 2026 Fountain Pen Ink in Mullet Roe is inspired by the warmth of Taiwanese Lunar New Year feasts, celebrated between winter and spring. A prized holiday delicacy, mullet roe symbolizes abundance and…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/28825a2d-ce6e-4576-a199-4625ddb9e377.jpg?v=1796757319",
+  "published": "2026-12-08T19:15:21+00:00",
+  "date_kind": "published",
+  "snippet": "Lennon Tool Bar Winter 2026 Fountain Pen Ink in Mullet Roe is inspired by the warmth of Taiwanese Lunar New Year feasts, celebrated between winter and spring.",
+  "hl": [
+   "Winter 2026"
+  ],
+  "first_seen": "2026-12-25T12:10:41.515736+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "upcoming": false,
+  "dup_of": "5dd883f330e56624"
+ },
+ {
   "uid": "801ae7fef4ae984d",
   "source": "Goulet: New Arrivals",
   "title": "Delta Gladiator Fountain Pen - Red/Black (Limited Edition)",
@@ -9985,6 +10008,10 @@
    {
     "source": "Pen Boutique: Coming Soon",
     "link": "https://www.penboutique.com/products/lennon-tool-bar-2026-winter-tonics-in-taiwan-ink-bottle-vol-5-longevity-greens-30ml"
+   },
+   {
+    "source": "Goldspot: New Releases",
+    "link": "https://goldspot.com/products/lennon-tool-bar-winter-2026-fountain-pen-ink-in-mullet-roe-30ml"
    }
   ]
  },
