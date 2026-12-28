@@ -1,5 +1,28 @@
 [
  {
+  "uid": "d50807aefd8e4de4",
+  "source": "Sheaffer (sklep producenta)",
+  "title": "Sheaffer® 300 Glossy Black Fountain Pen With Gold Trims",
+  "link": "https://sheaffer.com/products/sheaffer-300-e9325-glossy-black-with-gold-tone-trims-fountain-pen",
+  "summary": "",
+  "image": "https://sheaffer.com/cdn/shop/products/WP08200_1.webp?v=1664265803&amp;width=1200",
+  "published": "2026-12-28T14:13:22.542279+00:00",
+  "date_kind": "detected",
+  "snippet": "TAKE A STRONG STANCE Writers who take a strong position prefer a pen that takes a strong stance. Sheaffer 300 makes its presence known with a commanding, structured profile and excellence in writing performance.",
+  "hl": [],
+  "first_seen": "2026-12-28T14:13:22.542279+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": false,
+  "release": true,
+  "brands": [
+   "Sheaffer"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
   "uid": "a92cfedc48e962d6",
   "source": "Makoba: Hongdian",
   "title": "Hongdian N8S Fountain Pen - Green GT",
