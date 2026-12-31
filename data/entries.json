@@ -1,5 +1,122 @@
 [
  {
+  "uid": "b6467936d4316e53",
+  "source": "Pen Boutique: New Arrivals",
+  "title": "Ink Sampling 27’ Vol.1",
+  "link": "https://www.penboutique.com/products/ink-sampling-27-vol-1",
+  "summary": "Vendor: Pen Boutique Ltd Type: Price: 5.00 Bring your favorite inks to share, discover new colors from fellow ink lovers, and spend some time swatching, testing and comparing inks 🖋️✨ 🗓️ JANUARY 9TH, 2027 ⏰ 2PM-3:30PM 🖋️ REGISTER VIA PENBOUTIQUE.COM 📍 SUITE 104 Please feel free…",
+  "image": "https://cdn.shopify.com/s/files/1/0046/3421/4518/files/Start-2027-the-WRITE-Way-Pen-Boutique-Ltd.png?v=1798670816",
+  "published": "2026-12-30T21:06:22+00:00",
+  "date_kind": "published",
+  "snippet": "Bring your favorite inks to share, discover new colors from fellow ink lovers, and spend some time swatching, testing and comparing inks 🖋️✨",
+  "hl": [
+   "new colors"
+  ],
+  "first_seen": "2026-12-31T13:03:56.282126+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [],
+  "upcoming": false
+ },
+ {
+  "uid": "b872edb4be18013a",
+  "source": "Goldspot: New Releases",
+  "title": "Waldmann Concorde Fountain Pen in Silver with Square Pattern, 18kt Gold Nib",
+  "link": "https://goldspot.com/products/waldmann-concorde-fountain-pen-in-silver-with-square-pattern-18kt-gold-nib",
+  "summary": "Vendor: Waldmann Pens Type: Fountain Pen Price: 270.00 The Waldmann Concorde Fountain Pen with 18kt Gold Nib represents the height of elegance and performance. Crafted from solid 925 sterling silver, the cap and barrel are adorned with a distinctive deep square-line pattern,…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/3fe2c9ab-c61a-4c5b-9691-1e714b1bbc4f.png?v=1798651087",
+  "published": "2026-12-30T17:18:08+00:00",
+  "date_kind": "published",
+  "snippet": "Vendor: Waldmann Pens",
+  "hl": [],
+  "first_seen": "2026-12-31T13:03:56.282126+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Waldmann"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
+  "uid": "e8e5b0d54ef79e02",
+  "source": "Goulet: New Arrivals",
+  "title": "BENU Tribute Fountain Pen - Fire Goat",
+  "link": "https://www.gouletpens.com/products/benu-tribute-fountain-pen-fire-goat",
+  "summary": "Vendor: BENU Type: Fountain Pens Price: 330.00 BENU introduces Fire Goat, a new addition to the Tribute Collection, celebrating the Year of the Fire Goat in the Chinese zodiac. Beginning on February 6, 2027, the Year of the Fire Goat brings together two traditional symbols: the…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/BENUTributeFireGoatStock-6.jpg?v=1796832870",
+  "published": "2026-12-30T13:57:32+00:00",
+  "date_kind": "published",
+  "snippet": "BENU introduces Fire Goat, a new addition to the Tribute Collection, celebrating the Year of the Fire Goat in the Chinese zodiac.",
+  "hl": [
+   "introduces"
+  ],
+  "first_seen": "2026-12-31T13:03:56.282126+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Benu"
+  ],
+  "upcoming": false,
+  "dup_of": "889b660834382038"
+ },
+ {
+  "uid": "9505c52b90a6eef1",
+  "source": "Goulet: New Arrivals",
+  "title": "BENU Talisman Fountain Pen - Paraiba",
+  "link": "https://www.gouletpens.com/products/benu-talisman-fountain-pen-paraiba",
+  "summary": "Vendor: BENU Type: Fountain Pens Price: 182.00 BENU introduces Paraiba, a new addition to the Talisman Collection, inspired by the striking beauty of Paraiba tourmaline. Known for its vivid electric blue and turquoise colors, Paraiba is one of the most distinctive varieties of…",
+  "image": "https://cdn.shopify.com/s/files/1/2603/2528/files/BENUTalismanParaibastock-7.jpg?v=1796745615",
+  "published": "2026-12-30T13:57:10+00:00",
+  "date_kind": "published",
+  "snippet": "BENU introduces Paraiba, a new addition to the Talisman Collection, inspired by the striking beauty of Paraiba tourmaline.",
+  "hl": [
+   "introduces"
+  ],
+  "first_seen": "2026-12-31T13:03:56.282126+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Benu"
+  ],
+  "upcoming": false,
+  "dup_of": "91149d9c28bdc1fc"
+ },
+ {
+  "uid": "531d115363168e40",
+  "source": "Inkstable",
+  "title": "A Handwritten Thank You to Our Readers",
+  "link": "https://inkstable.com/a-handwritten-thank-you-to-our-readers/",
+  "summary": "Dear Reader, Here we are. 2026 is almost over, and it won’t be long before we step into the new year with a renewed commitment to all things writing. For us at Inkstable, it’s been a year full of adventure, unexpected launches and pleasant surprises. We’ve also seen more and…",
+  "image": "https://i0.wp.com/inkstable.com/wp-content/uploads/2026/12/198A9986.jpg?fit=771%2C1024&ssl=1",
+  "published": "2026-12-30T13:07:15+00:00",
+  "date_kind": "published",
+  "snippet": "For us at Inkstable, it’s been a year full of adventure, unexpected launches and pleasant surprises. We’ve also seen more and more people choosing to write […]",
+  "hl": [
+   "launches"
+  ],
+  "first_seen": "2026-12-31T13:03:56.282126+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": false,
+  "release": true,
+  "brands": [],
+  "upcoming": false
+ },
+ {
   "uid": "ef14c9d8bd2abd7b",
   "source": "Goulet: Coming Soon",
   "title": "Sailor Pro Gear Classic Ko Fountain Pen - Laurel (Limited Edition)",
@@ -9585,6 +9702,10 @@
    {
     "source": "Goulet: Coming Soon",
     "link": "https://www.gouletpens.com/products/benu-tribute-fountain-pen-fire-goat"
+   },
+   {
+    "source": "Goulet: New Arrivals",
+    "link": "https://www.gouletpens.com/products/benu-tribute-fountain-pen-fire-goat"
    }
   ]
  },
@@ -9614,6 +9735,10 @@
   "also": [
    {
     "source": "Goulet: Coming Soon",
+    "link": "https://www.gouletpens.com/products/benu-talisman-fountain-pen-paraiba"
+   },
+   {
+    "source": "Goulet: New Arrivals",
     "link": "https://www.gouletpens.com/products/benu-talisman-fountain-pen-paraiba"
    }
   ]
@@ -26356,30 +26481,6 @@
   "release": true,
   "brands": [
    "Conklin"
-  ],
-  "upcoming": false
- },
- {
-  "uid": "c4f4ee9aedcce20c",
-  "source": "Goldspot: Exclusives",
-  "title": "Opus 88 Mini Fountain Pen in Matcha Kawaii",
-  "link": "https://goldspot.com/products/opus-88-mini-fountain-pen-in-matcha-kawaii",
-  "summary": "Vendor: Opus 88 Pens Type: Fountain Pen Price: 89.00 Settle into your favorite cozy spot with a fresh cuppa and a matching pen in hand. It’s time to take a refreshing, tea-time dip into our latest pocket fountain pen collaboration. Step into your favorite neighborhood café every…",
-  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/0aef297a-e79b-4173-8018-07837dcb51d2.jpg?v=1787935964",
-  "published": "2026-09-01T13:24:20+00:00",
-  "date_kind": "published",
-  "snippet": "It’s time to take a refreshing, tea-time dip into our latest pocket fountain pen collaboration.",
-  "hl": [
-   "collaboration"
-  ],
-  "first_seen": "2026-10-30T18:29:46.824830+00:00",
-  "tier": "release",
-  "upcoming_own": false,
-  "ttl_days": null,
-  "retailer_src": true,
-  "release": true,
-  "brands": [
-   "Opus 88"
   ],
   "upcoming": false
  }
