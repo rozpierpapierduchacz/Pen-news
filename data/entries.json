@@ -1,5 +1,27 @@
 [
  {
+  "uid": "9072a3f17c838489",
+  "source": "The Pen Addict",
+  "title": "Stationery Lineup and Goals for 2027",
+  "link": "https://www.penaddict.com/blog/2026/12/31/stationery-lineup-and-goals-for-2027",
+  "summary": "( Sarah Read is an author, editor, yarn artist, and pen/paper/ink addict. You can find more about her at her website and on Bluesky . And her latest book, The Atropine Tree , is now available! ) 2027 doesn't even look like a real date. That looks too futuristic. It can't…",
+  "image": "https://images.squarespace-cdn.com/content/v1/5005c8fc84ae929b37214ebd/93959b2e-805d-4d63-8db4-fba01af9e5bb/Notebook+Lineup?format=1000w",
+  "published": "2026-12-31T14:00:00+00:00",
+  "date_kind": "published",
+  "snippet": "And her latest book, The Atropine Tree , is now available!",
+  "hl": [
+   "now available"
+  ],
+  "first_seen": "2027-01-01T13:38:04.958652+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": false,
+  "release": true,
+  "brands": [],
+  "upcoming": false
+ },
+ {
   "uid": "b6467936d4316e53",
   "source": "Pen Boutique: New Arrivals",
   "title": "Ink Sampling 27’ Vol.1",
@@ -1676,6 +1698,30 @@
   "dup_of": "9063b308a604d7a1"
  },
  {
+  "uid": "7993a44f570be017",
+  "source": "Goldspot: New Releases",
+  "title": "Sailor Bespoke Pro Gear Maki-e Fountain Pen in Classic Ko Laurel - Fine Nib",
+  "link": "https://goldspot.com/products/sailor-classic-ko-pro-gear-maki-e-fountain-pen-in-laurel-fine-nib",
+  "summary": "Vendor: Sailor Pens Type: Fountain Pen Price: 550.00 The Sailor Classic Ko Maki-e Fountain Pen in Laurel joins Sailor's acclaimed Classic Ko series. It was created with the Japanese Kaga Maki-e workshop Oshita Kosen Kobo. Operating in Ishikawa Prefecture since 1894, the workshop…",
+  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/d99e2bf5-4cf8-48dc-800c-31cfc21a403f.jpg?v=1797612999",
+  "published": "2026-12-18T16:56:42+00:00",
+  "date_kind": "published",
+  "snippet": "The Sailor Classic Ko Maki-e Fountain Pen in Laurel joins Sailor's acclaimed Classic Ko series. It was created with the Japanese Kaga Maki-e workshop Oshita Kosen Kobo.",
+  "hl": [],
+  "first_seen": "2027-01-01T13:38:04.958652+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Sailor"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false,
+  "dup_of": "9063b308a604d7a1"
+ },
+ {
   "uid": "9063b308a604d7a1",
   "source": "Pen Boutique: Coming Soon",
   "title": "Sailor Professional Gear Fountain Pen - Standard - Classic Ko Laurel (Bespoke Dealer & North America Exclusive)",
@@ -1701,6 +1747,10 @@
   "also": [
    {
     "source": "Goldspot: Limited Edition Fountain Pens",
+    "link": "https://goldspot.com/products/sailor-classic-ko-pro-gear-maki-e-fountain-pen-in-laurel-fine-nib"
+   },
+   {
+    "source": "Goldspot: New Releases",
     "link": "https://goldspot.com/products/sailor-classic-ko-pro-gear-maki-e-fountain-pen-in-laurel-fine-nib"
    },
    {
@@ -26456,31 +26506,6 @@
   "snippet": "The Montblanc Meisterstück has gone pastel, as the Hamburg-based manufacturer unveiled its latest collection, the Meisterstück Bloom.After seeing the iconic Meisterstück mostly in black with gold o…",
   "hl": [
    "unveiled"
-  ],
-  "upcoming": false
- },
- {
-  "uid": "7cfcd9e5da2ae1f0",
-  "source": "Goldspot: Limited Edition Fountain Pens",
-  "title": "Conklin Mark Twain Crescent Fountain Pen in USA 250 - Limited Edition",
-  "link": "https://goldspot.com/products/conklin-mark-twain-crescent-fountain-pen-in-usa-250-limited-edition",
-  "summary": "Vendor: Conklin Pens Type: Fountain Pen Price: 197.50 Celebrate America’s 250th Anniversary with the Conklin Mark Twain 250th Anniversary Crescent Filler Limited Edition, a tribute to American literary heritage and Conklin’s pioneering fountain pen history. In 1897, Conklin…",
-  "image": "https://cdn.shopify.com/s/files/1/1693/8459/files/938b44a2-6031-4259-ba1e-2894412afaf3.jpg?v=1789648477",
-  "published": "2026-09-02T19:29:05+00:00",
-  "date_kind": "published",
-  "snippet": "Celebrate America’s 250th Anniversary with the Conklin Mark Twain 250th Anniversary Crescent Filler Limited Edition, a tribute to American literary heritage and Conklin’s pioneering fountain pen history.",
-  "hl": [
-   "Anniversary",
-   "Limited Edition"
-  ],
-  "first_seen": "2026-10-30T18:29:46.824830+00:00",
-  "tier": "release",
-  "upcoming_own": false,
-  "ttl_days": null,
-  "retailer_src": true,
-  "release": true,
-  "brands": [
-   "Conklin"
   ],
   "upcoming": false
  }
