@@ -239,6 +239,29 @@
   "dup_of": "09fd15d3b34b4917"
  },
  {
+  "uid": "e97c0fe44fae9b58",
+  "source": "Goldspot: nowe kolekcje",
+  "title": "Benu Color Muse",
+  "link": "https://goldspot.com/collections/benu-color-muse",
+  "summary": "",
+  "image": "http://goldspot.com/cdn/shop/files/Goldspot-walmart-logo.jpg?v=1658258454",
+  "published": "2026-12-29T15:08:36+00:00",
+  "date_kind": "page",
+  "snippet": "Benu Color Muse is a 30ml bottled fountain pen ink collection made in Armenia, featuring shades across shimmer, sheen, and shading finishes.",
+  "hl": [],
+  "first_seen": "2027-01-02T12:11:06.559272+00:00",
+  "tier": "release",
+  "upcoming_own": false,
+  "ttl_days": null,
+  "retailer_src": true,
+  "release": true,
+  "brands": [
+   "Benu"
+  ],
+  "enrich_tries": 9,
+  "upcoming": false
+ },
+ {
   "uid": "1772a432bea9f2eb",
   "source": "Goulet: New Arrivals",
   "title": "Visconti Hammurabi Fountain Pen (Limited Edition)",
